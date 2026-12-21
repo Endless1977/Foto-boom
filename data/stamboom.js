@@ -192,7 +192,7 @@ window.STAMBOOM = {
    "geslacht": "v",
    "geb": "19-07-1900",
    "gebplaats": "Woithal (nu Wojtal, Polen)",
-   "notitie": "Verteld door haar kleindochter: als kind woonde zij op het riddergoed (Rittergut) van Paul von Hindenburg, voluit Von Beneckendorff und von Hindenburg, waar haar vader knecht was. Alma noemde die naam zelf. Volgens haar kleindochter is het zeker om dit landgoed gegaan en bestaat het herenhuis niet meer.\n\nDat past bij het riddergoed Neudeck in de Kreis Rosenberg, nu Ogrodzieniec in Polen. Het was van de familie Von Hindenburg: eerst van Pauls broer Otto (overleden in 1908) en diens vrouw Lina, en vanaf 1927 van Paul zelf. Het herenhuis werd in 1945 in brand gestoken en rond 1950 gesloopt. Een akte of lijst waarop het gezin Müller in Neudeck voorkomt, is nog niet gevonden.\n\nAlma vertelde dat het gezin op het goed zonder loon werkte. Ze kregen wel onderdak en verbouwden hun eigen groente. Haar eerste schoenen kreeg ze toen ze 13 was. Rond 1913 of 1914 trok ze met haar moeder en haar broers Gustaf en Adrian weg, in de winter over een bevroren rivier: de Weichsel of de Oder. Ze vestigden zich in het Ruhrgebied, in de buurt van Wuppertal, omdat daar werk was. Gustaf woonde in Vohwinkel bij Wuppertal. Adrian werkte bij het spoor en kwam jong om het leven bij een treinongeluk.\n\nIn de Tweede Wereldoorlog woonde zij als Duitse in Rotterdam. Haar man en haar oudste zoon moesten weg voor de Arbeitseinsatz, en er was honger. Op haar gehuurde etagewoning met één koudwaterkraan was ze trots. Ze is ongeveer 89 jaar geworden.\n\nDe geboorteplaats is ook door haar kleindochter verteld, als Woital of Wojtal in Oost-Pruisen, tussen Königsberg en Danzig. Er bestaat een dorp waarvan beide spellingen voorkomen: Woithal, nu Wojtal bij Czersk in Polen. Het viel in 1900 onder de Kreis Berent in het Regierungsbezirk Danzig, dus West-Pruisen, en onder het Standesamt Grenzort. De geboorteakte moet dit nog bevestigen en noemt dan ook haar ouders.",
+   "notitie": "Verteld door haar kleindochter: als kind woonde zij op het riddergoed (Rittergut) van Paul von Hindenburg, voluit Von Beneckendorff und von Hindenburg, waar haar vader knecht was. Alma noemde die naam zelf. Volgens haar kleindochter is het zeker om dit landgoed gegaan en bestaat het herenhuis niet meer.\n\nDat past bij het riddergoed Neudeck in de Kreis Rosenberg, nu Ogrodzieniec in Polen. Het was van de familie Von Hindenburg: eerst van Pauls broer Otto (overleden in 1908) en diens vrouw Lina, en vanaf 1927 van Paul zelf. Het herenhuis werd in 1945 in brand gestoken en rond 1950 gesloopt. Een akte of lijst waarop het gezin Müller in Neudeck voorkomt, is nog niet gevonden.\n\n\"We waren slaven\", zei Alma zelf over die tijd: het gezin werkte op het goed zonder loon. Ze kregen wel onderdak en verbouwden hun eigen groente. Haar eerste schoenen kreeg ze toen ze 13 was. Rond 1913 of 1914 trok ze met haar moeder en haar broers Gustaf en Adrian weg, in de winter over een bevroren rivier: de Weichsel of de Oder. Ze vestigden zich in het Ruhrgebied, in de buurt van Wuppertal, omdat daar werk was. Gustaf woonde in Vohwinkel bij Wuppertal. Adrian werkte bij het spoor en kwam jong om het leven bij een treinongeluk.\n\nIn de Tweede Wereldoorlog woonde zij als Duitse in Rotterdam. Haar man en haar oudste zoon moesten weg voor de Arbeitseinsatz, en er was honger. Op haar gehuurde etagewoning met één koudwaterkraan was ze trots. Ze is ongeveer 89 jaar geworden.\n\nDe geboorteplaats is ook door haar kleindochter verteld, als Woital of Wojtal in Oost-Pruisen, tussen Königsberg en Danzig. Er bestaat een dorp waarvan beide spellingen voorkomen: Woithal, nu Wojtal bij Czersk in Polen. Het viel in 1900 onder de Kreis Berent in het Regierungsbezirk Danzig, dus West-Pruisen, en onder het Standesamt Grenzort. In een ander bericht noemde haar kleindochter Neudeck zelf als geboorteplaats. De geboorteakte moet uitwijzen welke van de twee klopt en noemt dan ook haar ouders.",
    "bronnen": [
     {
      "soort": "akte",
@@ -1460,12 +1460,13 @@ window.STAMBOOM = {
    "voornamen": "Dirck",
    "achternaam": "van Zeeland",
    "geslacht": "m",
+   "vader": "k3072",
    "huwelijken": [
     {
      "partner": "k1537"
     }
    ],
-   "notitie": "Hier stopt ook de online stamboom. Volgens de familie bestaat er een kwartierstaat die doorloopt tot een Diederik van Seeland, rond 1300 in Brabant. Een verbinding daarmee is niet gevonden.",
+   "notitie": "Hier stopt de online stamboom. Volgens de familie bestaat er een kwartierstaat die doorloopt tot een Diederik van Seeland, rond 1300 in Brabant. Alles hierboven is een mogelijke lijn die nog bewezen moet worden.",
    "bronnen": [
     {
      "soort": "stamboom",
@@ -1499,6 +1500,311 @@ window.STAMBOOM = {
      "url": "https://www.genealogieonline.nl/kwartierstaat-lieke-van-driel/I34375.php"
     }
    ]
+  },
+  {
+   "id": "k3072",
+   "voornamen": "",
+   "achternaam": "",
+   "geslacht": "m",
+   "schakel": "Ontbrekende schakel, ca. 1600-1640",
+   "vader": "k6144",
+   "notitie": "Hier ontbreekt minstens een generatie. Er is geen bron die Dirck van Zeeland, de vader van Gerrit (1662), verbindt met de familie in Gemert.\n\nEr is ook een andere mogelijkheid: de familie Van (Op)Zeeland in Vlijmen, Drunen en Nieuwkuijk. Dat past beter bij het huwelijk dat Gerrit in 1685 in Nieuwkuijk zou hebben gesloten. Ook die lijn wordt in online stambomen teruggevoerd op Gerard van Zeeland, ca. 1230.\n\nUit te zoeken: de doop van Gerrit rond 1662 en het huwelijk van Dirck met Jenneke Jansen.",
+   "onzeker": true
+  },
+  {
+   "id": "k6144",
+   "voornamen": "Dirk Peter Willem",
+   "achternaam": "van Zeelant",
+   "geslacht": "m",
+   "geb": "voor 1590",
+   "gebplaats": "Gemert",
+   "ovl": "1636",
+   "ovlplaats": "Gemert",
+   "beroep": "Schepen van Gemert (1635-1636)",
+   "vader": "k12288",
+   "moeder": "k12289",
+   "huwelijken": [
+    {
+     "partner": "k6145"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Stamboom Van den Eijnde(n), Sanne van den Eijnde",
+     "url": "https://www.genealogieonline.nl/stamboom-van-den-eijnde/I83989232.php"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Stamboom der Van Zeelanden (vzeeland.nl)",
+     "url": "https://www.vzeeland.nl/pmwiki/Genealogie/Stamboom"
+    }
+   ],
+   "onzeker": true
+  },
+  {
+   "id": "k6145",
+   "voornamen": "Maria Cornelis Leonard",
+   "achternaam": "van den Heuvel",
+   "geslacht": "v",
+   "ovl": "1636",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Stamboom Van den Eijnde(n), Sanne van den Eijnde",
+     "url": "https://www.genealogieonline.nl/stamboom-van-den-eijnde/I83989232.php"
+    }
+   ],
+   "onzeker": true
+  },
+  {
+   "id": "k12288",
+   "voornamen": "Peter Willems",
+   "achternaam": "van Seelandt",
+   "geslacht": "m",
+   "geb": "ca. 1546",
+   "ovl": "voor 1623",
+   "vader": "k24576",
+   "moeder": "k24577",
+   "huwelijken": [
+    {
+     "partner": "k12289"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Stamboom Van den Eijnde(n), Sanne van den Eijnde",
+     "url": "https://www.genealogieonline.nl/stamboom-van-den-eijnde/I83989232.php"
+    }
+   ],
+   "onzeker": true
+  },
+  {
+   "id": "k12289",
+   "voornamen": "Luitgardis Lenarts",
+   "achternaam": "van Boekel",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Stamboom Van den Eijnde(n), Sanne van den Eijnde",
+     "url": "https://www.genealogieonline.nl/stamboom-van-den-eijnde/I83989232.php"
+    }
+   ],
+   "onzeker": true
+  },
+  {
+   "id": "k24576",
+   "voornamen": "Willem Dirk",
+   "achternaam": "van Seelandt",
+   "geslacht": "m",
+   "geb": "voor 1510",
+   "ovl": "ca. 1566",
+   "ovlplaats": "Gemert",
+   "beroep": "Schepen van Gemert (1537-1566), brouwer en herbergier",
+   "vader": "k49152",
+   "moeder": "k49153",
+   "huwelijken": [
+    {
+     "partner": "k24577"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Stamboom Van den Eijnde(n), Sanne van den Eijnde",
+     "url": "https://www.genealogieonline.nl/stamboom-van-den-eijnde/I49986854.php"
+    }
+   ],
+   "onzeker": true
+  },
+  {
+   "id": "k24577",
+   "voornamen": "Elisabeth Jan",
+   "achternaam": "Yewens",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Stamboom Van den Eijnde(n), Sanne van den Eijnde",
+     "url": "https://www.genealogieonline.nl/stamboom-van-den-eijnde/I83989232.php"
+    }
+   ],
+   "onzeker": true
+  },
+  {
+   "id": "k49152",
+   "voornamen": "Dirk Joannes",
+   "achternaam": "van Seelandt",
+   "geslacht": "m",
+   "geb": "voor 1474",
+   "gebplaats": "Gemert",
+   "ovl": "07-09-1544",
+   "ovlplaats": "Gemert",
+   "beroep": "Schepen van Gemert (1492-1514)",
+   "vader": "k98304",
+   "huwelijken": [
+    {
+     "partner": "k49153"
+    }
+   ],
+   "notitie": "Ook genoemd als Dirk van den Wouwer, \"die men heyt Van Seelandt\". Hij bezat twee huizen in Gemert.",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Stamboom Van den Eijnde(n), Sanne van den Eijnde",
+     "url": "https://www.genealogieonline.nl/stamboom-van-den-eijnde/I7189662.php"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Stamboom der Van Zeelanden (vzeeland.nl)",
+     "url": "https://www.vzeeland.nl/pmwiki/Genealogie/Stamboom"
+    }
+   ],
+   "onzeker": true
+  },
+  {
+   "id": "k49153",
+   "voornamen": "Elisabeth",
+   "achternaam": "",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Stamboom Van den Eijnde(n), Sanne van den Eijnde",
+     "url": "https://www.genealogieonline.nl/stamboom-van-den-eijnde/I7189662.php"
+    }
+   ],
+   "onzeker": true
+  },
+  {
+   "id": "k98304",
+   "voornamen": "Joannes",
+   "achternaam": "van Seelant",
+   "geslacht": "m",
+   "geb": "voor 1444",
+   "gebplaats": "Zeeland (Noord-Brabant)",
+   "vader": "k196608",
+   "notitie": "Kwam tussen 1440 en 1460 van het dorp Zeeland naar Gemert. Zijn ouders zijn niet bekend.",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Stamboom Van den Eijnde(n), Sanne van den Eijnde",
+     "url": "https://www.genealogieonline.nl/stamboom-van-den-eijnde/I7189662.php"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Stamboom der Van Zeelanden (vzeeland.nl)",
+     "url": "https://www.vzeeland.nl/pmwiki/Genealogie/Stamboom"
+    }
+   ],
+   "onzeker": true
+  },
+  {
+   "id": "k196608",
+   "voornamen": "",
+   "achternaam": "",
+   "geslacht": "m",
+   "schakel": "Ontbrekende schakel, ca. 1330-1440",
+   "vader": "k393216",
+   "notitie": "Hier ontbreken een of meer generaties. Dat Joannes uit het dorp Zeeland afstamt van de familie Van Zeeland in Den Bosch is alleen een mogelijkheid: ze delen de naam en de streek.\n\nDe Diederik van Seeland uit de verloren kwartierstaat van de familie is nog niet teruggevonden. Hij zou op deze plek kunnen horen.",
+   "onzeker": true
+  },
+  {
+   "id": "k393216",
+   "voornamen": "Willem",
+   "achternaam": "van Zeeland",
+   "geslacht": "m",
+   "geb": "ca. 1300",
+   "gebplaats": "Den Bosch",
+   "ovl": "ca. 1378",
+   "beroep": "Kaarsenmaker, leenman van de hertog van Brabant",
+   "vader": "k786432",
+   "moeder": "k786433",
+   "huwelijken": [
+    {
+     "partner": "k393217"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Familie Ravelli, van Opzeeland",
+     "url": "https://www.genealogieonline.nl/familie-ravelli-van-opzeeland/stamboom/I2246/"
+    }
+   ],
+   "onzeker": true
+  },
+  {
+   "id": "k393217",
+   "voornamen": "Elisabeth",
+   "achternaam": "van Cromvoirt",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Familie Ravelli, van Opzeeland",
+     "url": "https://www.genealogieonline.nl/familie-ravelli-van-opzeeland/stamboom/I2246/"
+    }
+   ],
+   "onzeker": true
+  },
+  {
+   "id": "k786432",
+   "voornamen": "Jan",
+   "achternaam": "van Zeeland",
+   "geslacht": "m",
+   "geb": "ca. 1264",
+   "gebplaats": "Den Bosch",
+   "ovl": "ca. 1350",
+   "vader": "k1572864",
+   "huwelijken": [
+    {
+     "partner": "k786433"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Familie Ravelli, van Opzeeland",
+     "url": "https://www.genealogieonline.nl/familie-ravelli-van-opzeeland/stamboom/I2246/"
+    }
+   ],
+   "onzeker": true
+  },
+  {
+   "id": "k786433",
+   "voornamen": "Geertruid",
+   "achternaam": "van Poelsdonck",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Familie Ravelli, van Opzeeland",
+     "url": "https://www.genealogieonline.nl/familie-ravelli-van-opzeeland/stamboom/I2246/"
+    }
+   ],
+   "onzeker": true
+  },
+  {
+   "id": "k1572864",
+   "voornamen": "Gerard",
+   "achternaam": "van Zeeland",
+   "geslacht": "m",
+   "geb": "ca. 1230",
+   "gebplaats": "Land van Ravenstein",
+   "ovl": "ca. 1300",
+   "ovlplaats": "Den Bosch",
+   "notitie": "De oudste Van Zeeland die in online stambomen wordt genoemd.",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Familie Ravelli, van Opzeeland",
+     "url": "https://www.genealogieonline.nl/familie-ravelli-van-opzeeland/stamboom/I2246/"
+    }
+   ],
+   "onzeker": true
   },
   {
    "id": "b12a",

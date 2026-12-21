@@ -27,7 +27,7 @@ const DB = {
 
 /* ---------- toestand ---------- */
 let eigen = new Map(), P = new Map(), fotos = [], taken = [];
-let midden = STAMBOOM.start, metOnbewezen = false;
+let midden = STAMBOOM.start, metOnbewezen = true;
 
 async function laad() {
   try {
@@ -46,10 +46,13 @@ function voegSamen() {
   if (!P.has(midden)) midden = STAMBOOM.start;
 }
 
-const naam = p => p.afgeschermd ? 'Afgeschermd' : [p.voornamen, p.achternaam].filter(Boolean).join(' ') || 'Naam onbekend';
+const naam = p => p.schakel || p.afgeschermd ? p.schakel || 'Afgeschermd' : [p.voornamen, p.achternaam].filter(Boolean).join(' ') || 'Naam onbekend';
 const jaar = d => (String(d ?? '').match(/\d{4}/) || [''])[0];
-const jaren = p => { const g = jaar(p.geb), o = jaar(p.ovl); return g || o ? `${/ca|ged/.test(p.geb || '') && g ? 'ca. ' : ''}${g || '?'}${o ? '–' + o : ''}` : ''; };
-const bewezen = p => p.afgeschermd || !(p.bronnen || []).length || p.bronnen.some(b => b.soort === 'akte' || b.soort === 'familie');
+const jaren = p => { const g = jaar(p.geb), o = jaar(p.ovl); return g || o ? `${g ? (/voor/.test(p.geb) ? 'voor ' : /ca|ged/.test(p.geb) ? 'ca. ' : '') : ''}${g || '?'}${o ? '–' + o : ''}` : ''; };
+// Een onzekere persoon telt pas als bewezen zodra er een akte bij staat.
+const onzeker = p => !!p.onzeker && !(p.bronnen || []).some(b => b.soort === 'akte');
+const merk = p => bewezen(p) ? '' : `<span class="zonderakte">${onzeker(p) ? 'onzeker' : 'geen akte'}</span>`;
+const bewezen = p => !onzeker(p) && (p.afgeschermd || !(p.bronnen || []).length || p.bronnen.some(b => b.soort === 'akte' || b.soort === 'familie'));
 // Zonder het vinkje stopt elke lijn bij de laatste persoon met een akte of eigen opgave.
 const ouder = (p, w) => { const o = p && P.get(p[w]); return o && (metOnbewezen || bewezen(o)) ? o : null; };
 const verborgen = (p, w) => { const o = p && P.get(p[w]); return !!o && !bewezen(o) && !metOnbewezen; };
@@ -111,7 +114,7 @@ function tekenWaaier() {
   s.innerHTML = h;
   const v = ['vader', 'moeder'], leg = vakken[2].map((p, i) => p ? `<li><i style="background:${TINT[i]}"></i>${esc(p.achternaam || 'Afgeschermd')}</li>` : '').join('');
   $('#legenda').innerHTML = leg + '<li>Leeg vak: voorouder nog niet gevonden. Klik om toe te voegen.</li><li>Zwarte stip: deze lijn gaat verder terug. Klik en kies "Zet in het midden".</li>'
-    + (metOnbewezen ? '<li>Lichte kleur met stippellijn: alleen gevonden in een online stamboom, zonder akte.</li>' : '');
+    + (metOnbewezen ? '<li>Lichte kleur met stippellijn: zonder akte of onzeker.</li>' : '');
 }
 function kiesVak(e) {
   const g = e.target.closest('.vak'); if (!g) return;
@@ -125,12 +128,13 @@ $('#waaier').addEventListener('click', kiesVak);
 $('#waaier').addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); kiesVak(e); } });
 
 /* ---------- kwartierstaat ---------- */
-const GEN = ['Kwartierdrager', 'Ouders', 'Grootouders', 'Overgrootouders', 'Betovergrootouders', 'Oudouders', 'Oudgrootouders', 'Oudovergrootouders', 'Oudbetovergrootouders', 'Stamouders', 'Stamgrootouders'];
+const GEN = ['Kwartierdrager', 'Ouders', 'Grootouders', 'Overgrootouders', 'Betovergrootouders', 'Oudouders', 'Oudgrootouders', 'Oudovergrootouders', 'Oudbetovergrootouders', 'Stamouders', 'Stamgrootouders', 'Stamovergrootouders'];
 function kwartieren() {
   const uit = []; let rij = [[1, P.get(midden)]];
   while (rij.length && uit.length < 40) {
     uit.push(rij);
-    rij = rij.flatMap(([n, p]) => [[n * 2, ouder(p, 'vader')], [n * 2 + 1, ouder(p, 'moeder')]]).filter(x => x[1]);
+    // Voorbij een ontbrekende schakel is het aantal generaties onbekend, dus ook het nummer.
+    rij = rij.flatMap(([n, p]) => { const m = p.schakel ? null : n; return [[m && m * 2, ouder(p, 'vader')], [m && m * 2 + 1, ouder(p, 'moeder')]]; }).filter(x => x[1]);
   }
   return uit;
 }
@@ -138,13 +142,13 @@ function regelOver(p) {
   const d = [];
   if (p.geb || p.gebplaats) d.push('geb. ' + [p.geb, p.gebplaats].filter(Boolean).join(', '));
   if (p.ovl || p.ovlplaats) d.push('overl. ' + [p.ovl, p.ovlplaats].filter(Boolean).join(', '));
-  if (p.beroep) d.push(p.beroep.toLowerCase());
+  if (p.beroep) d.push(p.beroep[0].toLowerCase() + p.beroep.slice(1));
   return d.join('; ');
 }
 function tekenLijst() {
   $('#tab-lijst').innerHTML = '<p>De vader heeft altijd het dubbele nummer van zijn kind, de moeder dat plus één.</p>' + kwartieren().map((rij, g) =>
-    `<div class="generatie"><h3>${GEN[g] || `Generatie ${g + 1}`}</h3>${g ? `<p class="stil">${rij.length} van ${2 ** g} bekend</p>` : ''}<ol>${rij.map(([n, p]) =>
-      `<li><button data-id="${esc(p.id)}"><span class="nr">${n}</span><span><b>${esc(naam(p))}</b>${bewezen(p) ? '' : ' <span class="zonderakte">geen akte</span>'}<br><span class="stil">${esc(regelOver(p))}</span></span></button></li>`).join('')}</ol></div>`).join('');
+    `<div class="generatie"><h3>${rij[0][0] ? GEN[g] || `Generatie ${g + 1}` : 'Verder terug, generatie onbekend'}</h3>${g && g < 9 ? `<p class="stil">${rij.length} van ${2 ** g} bekend</p>` : ''}<ol>${rij.map(([n, p]) =>
+      `<li><button data-id="${esc(p.id)}"><span class="nr">${n || '?'}</span><span><b>${esc(naam(p))}</b> ${merk(p)}<br><span class="stil">${esc(regelOver(p))}</span></span></button></li>`).join('')}</ol></div>`).join('');
 }
 
 /* ---------- detailpaneel ---------- */
@@ -167,7 +171,7 @@ dlg.addEventListener('click', e => {
   if (doe === 'wisfoto') wisFoto(id);
   if (doe === 'download') { const f = fotos.find(x => x.id === id); bewaarBestand(f.blob, f.bestand); }
 });
-const plink = p => `<button class="link" data-doe="persoon" data-id="${esc(p.id)}">${esc(naam(p))}</button>${jaren(p) ? ` <span class="stil">${jaren(p)}</span>` : ''}${bewezen(p) ? '' : ' <span class="zonderakte">geen akte</span>'}`;
+const plink = p => `<button class="link" data-doe="persoon" data-id="${esc(p.id)}">${esc(naam(p))}</button>${jaren(p) ? ` <span class="stil">${jaren(p)}</span>` : ''} ${merk(p)}`;
 const SOORT = { akte: 'Akte', familie: 'Familie', stamboom: 'Online stamboom', naslag: 'Naslagwerk' };
 const veiligeUrl = u => /^https?:\/\//i.test(u || '') ? u : '';
 
@@ -179,7 +183,7 @@ function toonPersoon(id) {
   const broers = [...P.values()].filter(q => q.id !== id && ((p.vader && q.vader === p.vader) || (p.moeder && q.moeder === p.moeder)));
   const lijst = l => l.map(q => `<li>${plink(q)}</li>`).join('');
   paneel(`<h2>${esc(naam(p))}</h2>
-    ${bewezen(p) ? '' : '<p class="zonderakte">Van deze persoon is nog geen akte gevonden. Alles hieronder komt uit een online stamboom.</p>'}
+    ${bewezen(p) ? '' : `<p class="zonderakte">${onzeker(p) ? 'Onzeker. Het is niet bewezen dat deze persoon bij jullie voorouders hoort. Dit moet verder worden uitgezocht.' : 'Van deze persoon is nog geen akte gevonden. Alles hieronder komt uit een online stamboom.'}</p>`}
     <dl>${rij('Roepnaam', esc(p.roepnaam))}${rij('Geboren', esc([p.geb, p.gebplaats].filter(Boolean).join(', ')))}${rij('Overleden', esc([p.ovl, p.ovlplaats].filter(Boolean).join(', ')))}${rij('Beroep', esc(p.beroep))}
     ${rij('Vader', va && plink(va))}${rij('Moeder', mo && plink(mo))}
     ${[...partners(p)].map(([q, h]) => rij('Partner', plink(P.get(q)) + (h.datum || h.plaats ? `<br><span class="stil">Getrouwd ${esc([h.datum, h.plaats].filter(Boolean).join(', '))}</span>` : ''))).join('')}</dl>
@@ -289,7 +293,7 @@ async function wisFoto(id) { if (!confirm('Deze foto uit het archief op dit appa
 
 /* ---------- uitzoeken ---------- */
 function tekenZoek() {
-  const gaten = kwartieren().flat().filter(([, p]) => !p.afgeschermd).flatMap(([n, p]) => ['vader', 'moeder'].filter(w => !P.has(p[w])).map(w => [p, w]));
+  const gaten = kwartieren().flat().filter(([, p]) => !p.afgeschermd && !p.schakel).flatMap(([n, p]) => ['vader', 'moeder'].filter(w => !P.has(p[w])).map(w => [p, w]));
   $('#tab-zoek').innerHTML = `<h2>Uitzoeken</h2>${taken.map(t => `<div class="taak${t.klaar ? ' klaar' : ''}"><label><input type="checkbox" data-taak="${esc(t.id)}"${t.klaar ? ' checked' : ''}><span>${esc(t.tekst)}</span></label><button class="weg" data-wistaak="${esc(t.id)}" aria-label="Verwijder: ${esc(t.tekst)}">Verwijder</button></div>`).join('') || '<p>Er staan nog geen vragen op de lijst.</p>'}
     <form class="nieuw"><input name="t" placeholder="Wat wil je uitzoeken?" aria-label="Wat wil je uitzoeken?" required><button>Toevoegen</button></form>
     <h3>Ontbrekende ouders</h3><p class="stil">Gezien vanaf ${esc(naam(P.get(midden)))}.</p><ul class="gaten">${gaten.map(([p, w]) => `<li><button class="link" data-gat="${esc(p.id)}" data-w="${w}">${w === 'vader' ? 'Vader' : 'Moeder'} van ${esc(naam(p))}</button></li>`).join('')}</ul>`;
@@ -341,7 +345,7 @@ $('#gedcom').onclick = () => {
   const M = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'];
   const datum = d => { const m = String(d).match(/(\d{1,2})-(\d{1,2})-(\d{4})/); return m ? `${+m[1]} ${M[m[2] - 1]} ${m[3]}` : (/ca/.test(d) ? 'ABT ' : '') + jaar(d); };
   const L = ['0 HEAD', '1 SOUR FAMILIEARCHIEF', '1 GEDC', '2 VERS 5.5.1', '2 FORM LINEAGE-LINKED', '1 CHAR UTF-8', '1 SUBM @SUB@', '0 @SUB@ SUBM', '1 NAME Familiearchief'], gez = new Map(), sch = t => String(t).replace(/\s*\n\s*/g, ' ').replace(/@/g, '@@');
-  const wie = [...P.values()].filter(p => metOnbewezen || bewezen(p)), er = new Set(wie.map(p => p.id));
+  const wie = [...P.values()].filter(p => !onzeker(p) && (metOnbewezen || bewezen(p))), er = new Set(wie.map(p => p.id));
   const gezin = (v, m) => { const k = `${v || ''}|${m || ''}`; if (!gez.has(k)) gez.set(k, { nr: gez.size + 1, v, m, kids: [] }); return gez.get(k); };
   for (const p of wie) {
     const v = er.has(p.vader) ? p.vader : '', m = er.has(p.moeder) ? p.moeder : ''; if (v || m) gezin(v, m).kids.push(p.id);
