@@ -52,7 +52,9 @@ const naam = p => p.schakel || p.afgeschermd ? p.schakel || 'Afgeschermd' : [p.v
 const jaar = d => (String(d ?? '').match(/\d{4}/) || [''])[0];
 const jaren = p => { const g = jaar(p.geb), o = jaar(p.ovl); return g || o ? `${g ? (/voor/.test(p.geb) ? 'voor ' : /ca|ged/.test(p.geb) ? 'ca. ' : '') : ''}${g || '?'}${o ? '–' + o : ''}` : ''; };
 // Een onzekere persoon telt pas als bewezen zodra er een akte bij staat.
-const onzeker = p => !!p.onzeker && !(p.bronnen || []).some(b => b.soort === 'akte');
+// koppeling: de akten kloppen, maar de stap van die persoon naar zijn ouders is nog niet bewezen.
+const losseLijn = p => !!(p.koppeling && P.get(p.koppeling)?.ouderTwijfel);
+const onzeker = p => losseLijn(p) || !!p.onzeker && !(p.bronnen || []).some(b => b.soort === 'akte');
 const merk = p => bewezen(p) ? '' : `<span class="zonderakte">${onzeker(p) ? 'onzeker' : 'geen akte'}</span>`;
 const bewezen = p => !onzeker(p) && (p.afgeschermd || !(p.bronnen || []).length || p.bronnen.some(b => b.soort === 'akte' || b.soort === 'familie'));
 // Zonder het vinkje stopt elke lijn bij de laatste persoon met een akte of eigen opgave.
@@ -185,7 +187,7 @@ function toonPersoon(id) {
   const broers = [...P.values()].filter(q => q.id !== id && ((p.vader && q.vader === p.vader) || (p.moeder && q.moeder === p.moeder)));
   const lijst = l => l.map(q => `<li>${plink(q)}</li>`).join('');
   paneel(`<h2>${esc(naam(p))}</h2>
-    ${bewezen(p) ? '' : `<p class="zonderakte">${onzeker(p) ? 'Onzeker. Het is niet bewezen dat deze persoon bij jullie voorouders hoort. Dit moet verder worden uitgezocht.' : 'Van deze persoon is nog geen akte gevonden. Alles hieronder komt uit een online stamboom.'}</p>`}
+    ${bewezen(p) ? '' : `<p class="zonderakte">${losseLijn(p) ? `Nog niet bevestigd. ${(p.bronnen || []).some(b => b.soort === 'akte') ? 'De akten van deze persoon zijn echt, maar' : 'De gegevens komen uit een online stamboom, en'} het is nog niet bewezen dat ${esc(naam(P.get(p.koppeling)))} van deze familie afstamt.` : onzeker(p) ? 'Onzeker. Het is niet bewezen dat deze persoon bij jullie voorouders hoort. Dit moet verder worden uitgezocht.' : 'Van deze persoon is nog geen akte gevonden. Alles hieronder komt uit een online stamboom.'}</p>`}
     <dl>${rij('Roepnaam', esc(p.roepnaam))}${rij('Geboren', esc([p.geb, p.gebplaats].filter(Boolean).join(', ')))}${rij('Overleden', esc([p.ovl, p.ovlplaats].filter(Boolean).join(', ')))}${rij('Beroep', esc(p.beroep))}
     ${rij('Vader', va && plink(va))}${rij('Moeder', mo && plink(mo))}
     ${[...partners(p)].map(([q, h]) => rij('Partner', plink(P.get(q)) + (h.datum || h.plaats ? `<br><span class="stil">Getrouwd ${esc([h.datum, h.plaats].filter(Boolean).join(', '))}</span>` : ''))).join('')}</dl>

@@ -13,7 +13,9 @@ window.STAMBOOM = {
   {
    "id": "k2",
    "geslacht": "m",
-   "afgeschermd": true
+   "afgeschermd": true,
+   "vader": "k4",
+   "moeder": "k5"
   },
   {
    "id": "k3",
@@ -1934,6 +1936,842 @@ window.STAMBOOM = {
      "tekst": "Eigen opgave, december 2026"
     }
    ]
+  },
+  {
+   "id": "k4",
+   "voornamen": "Toon",
+   "achternaam": "Zuijdervliet",
+   "geslacht": "m",
+   "vader": "k8",
+   "moeder": "k9",
+   "huwelijken": [
+    {
+     "partner": "k5"
+    }
+   ],
+   "ouderTwijfel": true,
+   "notitie": "Opa van Joris. Volgens de familie woonde het gezin in Poeldijk.\n\nToon is waarschijnlijk Antonius Zuijdervliet, geboren op 2 april 1917 in Naaldwijk als kind van Cornelis Zuijdervliet en Johanna Lips. Hij is de enige Antonius Zuijdervliet uit die jaren die in Open Archieven is gevonden, en de vader van die Antonius heette Cornelis, net als een zoon van Toon (Kees). Dat is een sterke aanwijzing, maar nog geen bewijs. Weet iemand in de familie zijn verjaardag of de namen van zijn ouders? Dan is de hele lijn hieronder bevestigd.",
+   "bronnen": [
+    {
+     "soort": "familie",
+     "tekst": "Eigen opgave, december 2026"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Bidprentje Gemeentearchief Venlo, 2016",
+     "url": "https://www.openarchieven.nl/gav:11a8847f-e496-7fe9-7cb0-fe560ffbced1"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "voornamen": "Jacoba Maria",
+   "achternaam": "van den Bulk",
+   "geslacht": "v",
+   "roepnaam": "Ko of Co",
+   "geb": "14-01-1922",
+   "gebplaats": "Berkel en Rodenrijs",
+   "ovl": "25-03-2016",
+   "ovlplaats": "Venlo",
+   "notitie": "Oma van Joris. Haar ouders zijn nog niet gevonden: haar geboorteakte staat nog niet in Open Archieven. Volgens het Gemeentearchief Venlo staat er een foto op haar bidprentje.",
+   "bronnen": [
+    {
+     "soort": "familie",
+     "tekst": "Eigen opgave, december 2026"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Bidprentje Gemeentearchief Venlo, 2016",
+     "url": "https://www.openarchieven.nl/gav:11a8847f-e496-7fe9-7cb0-fe560ffbced1"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "voornamen": "Cornelis",
+   "achternaam": "Zuijdervliet",
+   "geslacht": "m",
+   "koppeling": "k4",
+   "geb": "10-06-1888",
+   "gebplaats": "Monster",
+   "ovl": "06-07-1967",
+   "ovlplaats": "Delft",
+   "vader": "k16",
+   "moeder": "k17",
+   "huwelijken": [
+    {
+     "partner": "k9",
+     "datum": "16-05-1914",
+     "plaats": "Monster"
+    }
+   ],
+   "notitie": "Woonde bij zijn overlijden in de gemeente Monster, waar Poeldijk bij hoorde. In de index van de geboorteakte van 1917 staat zijn voornaam als Cornelia. Dat is waarschijnlijk een leesfout, want bij de geboorte van Anna Lucia in 1915 staat Cornelis.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Geboorte Monster 10-06-1888, akte 73",
+     "url": "https://www.openarchieven.nl/haw:c6d91dcc-c631-4f12-a14f-983efb3d5a13"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Monster 16-05-1914, akte 20",
+     "url": "https://www.openarchieven.nl/haw:e568997c-fc34-4fbb-b83b-000971e33e73"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Geboorte Naaldwijk 11-04-1915, akte 86 (Anna Lucia)",
+     "url": "https://www.openarchieven.nl/haw:77073f42-c1ef-4b18-99c2-6f4085ce435f"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Geboorte Naaldwijk 02-04-1917, akte 84 (Antonius)",
+     "url": "https://www.openarchieven.nl/haw:04920c1e-df5d-4c46-a9ce-651db869f3c8"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Delft 06-07-1967, akte 440",
+     "url": "https://www.openarchieven.nl/ade:62273bc6-4025-11e5-bf9f-d32308e38487"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "voornamen": "Johanna",
+   "achternaam": "Lips",
+   "geslacht": "v",
+   "koppeling": "k4",
+   "geb": "10-05-1889",
+   "gebplaats": "Princenhage",
+   "vader": "k18",
+   "moeder": "k19",
+   "notitie": "De index van haar trouwakte noemt Den Haag als geboorteplaats. Haar ouders en leeftijd passen bij de geboorteakte uit Princenhage.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Geboorte Princenhage 10-05-1889, akte 88",
+     "url": "https://www.openarchieven.nl/bhi:0c5bbfa5-0131-d199-a913-09feefaf1f5e"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Monster 16-05-1914, akte 20",
+     "url": "https://www.openarchieven.nl/haw:e568997c-fc34-4fbb-b83b-000971e33e73"
+    }
+   ]
+  },
+  {
+   "id": "k16",
+   "voornamen": "Nicolaas",
+   "achternaam": "Zuijdervliet",
+   "geslacht": "m",
+   "koppeling": "k4",
+   "geb": "11-12-1846",
+   "gebplaats": "Monster",
+   "ovl": "10-02-1922",
+   "ovlplaats": "Monster",
+   "vader": "k32",
+   "moeder": "k33",
+   "huwelijken": [
+    {
+     "partner": "k17",
+     "datum": "18-06-1887",
+     "plaats": "Monster"
+    }
+   ],
+   "notitie": "Was eerst getrouwd met Maria Adriana Zwaneveld (18 mei 1872). Hij overleed één dag na zijn tweede vrouw Antje.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Geboorte Monster 11-12-1846, akte 118",
+     "url": "https://www.openarchieven.nl/haw:123ab7ea-6493-409a-b495-9d8479d144ac"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Eerste huwelijk Monster 18-05-1872, akte 24",
+     "url": "https://www.openarchieven.nl/haw:bc00ff9d-6ec6-4d67-8d33-038206d98051"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Monster 18-06-1887, akte 18",
+     "url": "https://www.openarchieven.nl/haw:02f0b009-408f-4712-8f8b-01e2231d1b9f"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Monster 10-02-1922, akte 26",
+     "url": "https://www.openarchieven.nl/haw:57e6f57f-1e27-4ba8-ad9f-9063db472d18"
+    }
+   ]
+  },
+  {
+   "id": "k17",
+   "voornamen": "Antje",
+   "achternaam": "Tangel",
+   "geslacht": "v",
+   "koppeling": "k4",
+   "geb": "09-11-1856",
+   "gebplaats": "Monster",
+   "ovl": "09-02-1922",
+   "ovlplaats": "Monster",
+   "vader": "k34",
+   "moeder": "k35",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Geboorte Monster 09-11-1856, akte 129",
+     "url": "https://www.openarchieven.nl/haw:8ae2d8be-bae1-49d1-80fe-95a3e3ee44c7"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Monster 18-06-1887, akte 18",
+     "url": "https://www.openarchieven.nl/haw:02f0b009-408f-4712-8f8b-01e2231d1b9f"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Monster 09-02-1922, akte 25",
+     "url": "https://www.openarchieven.nl/haw:b4e2bcee-9e91-4700-9f89-0fb2e8b63eb4"
+    }
+   ]
+  },
+  {
+   "id": "k18",
+   "voornamen": "Antonius",
+   "achternaam": "Lips",
+   "geslacht": "m",
+   "koppeling": "k4",
+   "geb": "ca. 1845",
+   "gebplaats": "Princenhage",
+   "ovl": "13-02-1905",
+   "ovlplaats": "Princenhage",
+   "vader": "k36",
+   "moeder": "k37",
+   "huwelijken": [
+    {
+     "partner": "k19",
+     "datum": "05-05-1869",
+     "plaats": "Princenhage"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Princenhage 05-05-1869, akte 18",
+     "url": "https://www.openarchieven.nl/bhi:6d07dbe0-5da6-08a5-7f69-4a75cb2b30b3"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Princenhage 13-02-1905, akte 36",
+     "url": "https://www.openarchieven.nl/bhi:3ce99f0a-b93a-1fc5-74db-e76c94e1f55f"
+    }
+   ]
+  },
+  {
+   "id": "k19",
+   "voornamen": "Lucia",
+   "achternaam": "Kerstens",
+   "geslacht": "v",
+   "koppeling": "k4",
+   "geb": "ca. 1846",
+   "gebplaats": "Etten-Leur",
+   "ovl": "22-02-1924",
+   "ovlplaats": "Princenhage",
+   "vader": "k38",
+   "moeder": "k39",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Princenhage 05-05-1869, akte 18",
+     "url": "https://www.openarchieven.nl/bhi:6d07dbe0-5da6-08a5-7f69-4a75cb2b30b3"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Princenhage 22-02-1924, akte 47",
+     "url": "https://www.openarchieven.nl/bhi:6504b9dd-91f9-95ed-d9a3-8b6231dc4a18"
+    }
+   ]
+  },
+  {
+   "id": "k32",
+   "voornamen": "Cornelis",
+   "achternaam": "Zuijdervliet",
+   "geslacht": "m",
+   "koppeling": "k4",
+   "geb": "ca. 1809",
+   "gebplaats": "Nieuwkoop",
+   "ovl": "voor april 1879",
+   "beroep": "Schipper",
+   "vader": "k64",
+   "moeder": "k65",
+   "huwelijken": [
+    {
+     "partner": "k33",
+     "datum": "21-11-1835",
+     "plaats": "Naaldwijk"
+    }
+   ],
+   "notitie": "Mama vond deze trouwakte in 2025. Zijn naam staat er als Zuijdervlied.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Naaldwijk 21-11-1835, akte 37",
+     "url": "https://www.openarchieven.nl/haw:5d1e9abd-afd9-4ead-b410-0bf682fffc7b"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Geboorte Monster 11-12-1846, akte 118",
+     "url": "https://www.openarchieven.nl/haw:123ab7ea-6493-409a-b495-9d8479d144ac"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Monster 01-04-1879, akte 31",
+     "url": "https://www.openarchieven.nl/haw:11c6bdef-fe0f-4864-82b4-01b32c76ea72"
+    }
+   ]
+  },
+  {
+   "id": "k33",
+   "voornamen": "Alida",
+   "achternaam": "Barendse",
+   "geslacht": "v",
+   "koppeling": "k4",
+   "geb": "10-02-1807",
+   "gebplaats": "Naaldwijk",
+   "ovl": "01-04-1879",
+   "ovlplaats": "Monster",
+   "vader": "k66",
+   "moeder": "k67",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Naaldwijk 21-11-1835, akte 37",
+     "url": "https://www.openarchieven.nl/haw:5d1e9abd-afd9-4ead-b410-0bf682fffc7b"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Monster 01-04-1879, akte 31",
+     "url": "https://www.openarchieven.nl/haw:11c6bdef-fe0f-4864-82b4-01b32c76ea72"
+    }
+   ]
+  },
+  {
+   "id": "k34",
+   "voornamen": "Johannes",
+   "achternaam": "Tangel",
+   "geslacht": "m",
+   "koppeling": "k4",
+   "huwelijken": [
+    {
+     "partner": "k35"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Geboorte Monster 09-11-1856, akte 129",
+     "url": "https://www.openarchieven.nl/haw:8ae2d8be-bae1-49d1-80fe-95a3e3ee44c7"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Monster 18-06-1887, akte 18",
+     "url": "https://www.openarchieven.nl/haw:02f0b009-408f-4712-8f8b-01e2231d1b9f"
+    }
+   ]
+  },
+  {
+   "id": "k35",
+   "voornamen": "Hendrika",
+   "achternaam": "Kocks",
+   "geslacht": "v",
+   "koppeling": "k4",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Geboorte Monster 09-11-1856, akte 129",
+     "url": "https://www.openarchieven.nl/haw:8ae2d8be-bae1-49d1-80fe-95a3e3ee44c7"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Monster 18-06-1887, akte 18",
+     "url": "https://www.openarchieven.nl/haw:02f0b009-408f-4712-8f8b-01e2231d1b9f"
+    }
+   ]
+  },
+  {
+   "id": "k36",
+   "voornamen": "Cornelis",
+   "achternaam": "Lips",
+   "geslacht": "m",
+   "koppeling": "k4",
+   "huwelijken": [
+    {
+     "partner": "k37"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Princenhage 05-05-1869, akte 18",
+     "url": "https://www.openarchieven.nl/bhi:6d07dbe0-5da6-08a5-7f69-4a75cb2b30b3"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Princenhage 13-02-1905, akte 36",
+     "url": "https://www.openarchieven.nl/bhi:3ce99f0a-b93a-1fc5-74db-e76c94e1f55f"
+    }
+   ]
+  },
+  {
+   "id": "k37",
+   "voornamen": "Elisabeth",
+   "achternaam": "Boenders",
+   "geslacht": "v",
+   "koppeling": "k4",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Princenhage 05-05-1869, akte 18",
+     "url": "https://www.openarchieven.nl/bhi:6d07dbe0-5da6-08a5-7f69-4a75cb2b30b3"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Princenhage 13-02-1905, akte 36",
+     "url": "https://www.openarchieven.nl/bhi:3ce99f0a-b93a-1fc5-74db-e76c94e1f55f"
+    }
+   ]
+  },
+  {
+   "id": "k38",
+   "voornamen": "Pieter",
+   "achternaam": "Kerstens",
+   "geslacht": "m",
+   "koppeling": "k4",
+   "huwelijken": [
+    {
+     "partner": "k39"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Princenhage 05-05-1869, akte 18",
+     "url": "https://www.openarchieven.nl/bhi:6d07dbe0-5da6-08a5-7f69-4a75cb2b30b3"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Princenhage 22-02-1924, akte 47",
+     "url": "https://www.openarchieven.nl/bhi:6504b9dd-91f9-95ed-d9a3-8b6231dc4a18"
+    }
+   ]
+  },
+  {
+   "id": "k39",
+   "voornamen": "Anna Cornelia",
+   "achternaam": "Rijnaars",
+   "geslacht": "v",
+   "koppeling": "k4",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Princenhage 05-05-1869, akte 18",
+     "url": "https://www.openarchieven.nl/bhi:6d07dbe0-5da6-08a5-7f69-4a75cb2b30b3"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Princenhage 22-02-1924, akte 47",
+     "url": "https://www.openarchieven.nl/bhi:6504b9dd-91f9-95ed-d9a3-8b6231dc4a18"
+    }
+   ]
+  },
+  {
+   "id": "k64",
+   "voornamen": "Nikolaas",
+   "achternaam": "Zuijdervliet",
+   "geslacht": "m",
+   "koppeling": "k4",
+   "roepnaam": "Klaas",
+   "geb": "ca. 1780",
+   "gebplaats": "Nieuwkoop",
+   "ovl": "25-11-1843",
+   "ovlplaats": "Naaldwijk",
+   "beroep": "Schipper, turfschipper",
+   "vader": "k128",
+   "moeder": "k129",
+   "huwelijken": [
+    {
+     "partner": "k65"
+    }
+   ],
+   "notitie": "Heet in de akten Klaas, Claas en Nikolaas. In 1811 woonde hij als schipper in Nieuwkoop.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Naaldwijk 25-11-1843, akte 75",
+     "url": "https://www.openarchieven.nl/haw:55781101-4856-41c4-bb78-6bc64f377fb5"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Geboorte Nieuwkoop 12-09-1811, akte 43 (Maria)",
+     "url": "https://www.openarchieven.nl/elo:4bdb74e7-7a66-1c0b-4ee4-119e900310a7"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Naaldwijk 21-11-1835, akte 37",
+     "url": "https://www.openarchieven.nl/haw:5d1e9abd-afd9-4ead-b410-0bf682fffc7b"
+    }
+   ]
+  },
+  {
+   "id": "k65",
+   "voornamen": "Neeltje",
+   "achternaam": "van der Weijden",
+   "geslacht": "v",
+   "koppeling": "k4",
+   "geb": "ca. 1780",
+   "gebplaats": "Nieuwkoop",
+   "ovl": "23-07-1849",
+   "ovlplaats": "Naaldwijk",
+   "vader": "k130",
+   "moeder": "k131",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Naaldwijk 23-07-1849, akte 135",
+     "url": "https://www.openarchieven.nl/haw:4f49859f-7e5e-4e6b-bf2a-05c849cb8df5"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Naaldwijk 21-11-1835, akte 37",
+     "url": "https://www.openarchieven.nl/haw:5d1e9abd-afd9-4ead-b410-0bf682fffc7b"
+    }
+   ]
+  },
+  {
+   "id": "k66",
+   "voornamen": "Adolf",
+   "achternaam": "Barendse",
+   "geslacht": "m",
+   "koppeling": "k4",
+   "geb": "ca. 1780",
+   "gebplaats": "Naaldwijk",
+   "ovl": "07-02-1842",
+   "ovlplaats": "Naaldwijk",
+   "vader": "k132",
+   "moeder": "k133",
+   "huwelijken": [
+    {
+     "partner": "k67"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Naaldwijk 07-02-1842, akte 16",
+     "url": "https://www.openarchieven.nl/haw:08e47838-3d39-4b21-bd90-026ebff7c785"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Naaldwijk 21-11-1835, akte 37",
+     "url": "https://www.openarchieven.nl/haw:5d1e9abd-afd9-4ead-b410-0bf682fffc7b"
+    }
+   ]
+  },
+  {
+   "id": "k67",
+   "voornamen": "Pieternella",
+   "achternaam": "Hofstede",
+   "geslacht": "v",
+   "koppeling": "k4",
+   "geb": "07-04-1771",
+   "gebplaats": "Naaldwijk",
+   "ovl": "18-12-1833",
+   "ovlplaats": "Naaldwijk",
+   "vader": "k134",
+   "moeder": "k135",
+   "notitie": "Was eerder weduwe van Jan Mulder. Heet ook Petronella.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Naaldwijk 18-12-1833, akte 69",
+     "url": "https://www.openarchieven.nl/haw:f9bfd045-5190-4f84-996b-f26aa4404d3b"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Naaldwijk 21-11-1835, akte 37",
+     "url": "https://www.openarchieven.nl/haw:5d1e9abd-afd9-4ead-b410-0bf682fffc7b"
+    }
+   ]
+  },
+  {
+   "id": "k128",
+   "voornamen": "Arie",
+   "achternaam": "Zuijdervliet",
+   "geslacht": "m",
+   "koppeling": "k4",
+   "huwelijken": [
+    {
+     "partner": "k129"
+    }
+   ],
+   "notitie": "Van hem is alleen bekend dat hij de vader van Nikolaas was. Verder terug zijn er veel Zuijdervliets in Hazerswoude, de streek die mama ook noemde. Een verband is nog niet gevonden.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Naaldwijk 25-11-1843, akte 75",
+     "url": "https://www.openarchieven.nl/haw:55781101-4856-41c4-bb78-6bc64f377fb5"
+    }
+   ]
+  },
+  {
+   "id": "k129",
+   "voornamen": "Maria",
+   "achternaam": "Kappel",
+   "geslacht": "v",
+   "koppeling": "k4",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Naaldwijk 25-11-1843, akte 75",
+     "url": "https://www.openarchieven.nl/haw:55781101-4856-41c4-bb78-6bc64f377fb5"
+    }
+   ]
+  },
+  {
+   "id": "k130",
+   "voornamen": "Dirk Jacobsz",
+   "achternaam": "van der Weijden",
+   "geslacht": "m",
+   "koppeling": "k4",
+   "geb": "ged. 16-11-1756",
+   "gebplaats": "Aarlanderveen",
+   "ovl": "11-03-1812",
+   "ovlplaats": "Nieuwkoop",
+   "vader": "k260",
+   "moeder": "k261",
+   "huwelijken": [
+    {
+     "partner": "k131",
+     "datum": "23-02-1778",
+     "plaats": "Aarlanderveen"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Naaldwijk 23-07-1849, akte 135",
+     "url": "https://www.openarchieven.nl/haw:4f49859f-7e5e-4e6b-bf2a-05c849cb8df5"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Kwartierstaat Leliveld van H.J.M. Wijers",
+     "url": "http://www.hjmwijers.nl/leliveld.htm"
+    }
+   ]
+  },
+  {
+   "id": "k131",
+   "voornamen": "Willemijntje Teunisse",
+   "achternaam": "Zaal",
+   "geslacht": "v",
+   "koppeling": "k4",
+   "geb": "ged. 15-02-1759",
+   "gebplaats": "Aarlanderveen",
+   "ovl": "16-10-1830",
+   "ovlplaats": "Nieuwkoop",
+   "beroep": "Winkelierster (1827), veenvrouw (1830)",
+   "vader": "k262",
+   "moeder": "k263",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Naaldwijk 23-07-1849, akte 135",
+     "url": "https://www.openarchieven.nl/haw:4f49859f-7e5e-4e6b-bf2a-05c849cb8df5"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Kwartierstaat Leliveld van H.J.M. Wijers",
+     "url": "http://www.hjmwijers.nl/leliveld.htm"
+    }
+   ]
+  },
+  {
+   "id": "k132",
+   "voornamen": "Casper",
+   "achternaam": "Barendse",
+   "geslacht": "m",
+   "koppeling": "k4",
+   "huwelijken": [
+    {
+     "partner": "k133"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Naaldwijk 07-02-1842, akte 16",
+     "url": "https://www.openarchieven.nl/haw:08e47838-3d39-4b21-bd90-026ebff7c785"
+    }
+   ]
+  },
+  {
+   "id": "k133",
+   "voornamen": "Aaltje",
+   "achternaam": "Kolkers",
+   "geslacht": "v",
+   "koppeling": "k4",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Naaldwijk 07-02-1842, akte 16",
+     "url": "https://www.openarchieven.nl/haw:08e47838-3d39-4b21-bd90-026ebff7c785"
+    }
+   ]
+  },
+  {
+   "id": "k134",
+   "voornamen": "Arij",
+   "achternaam": "Hofstede",
+   "geslacht": "m",
+   "koppeling": "k4",
+   "huwelijken": [
+    {
+     "partner": "k135"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Naaldwijk 18-12-1833, akte 69",
+     "url": "https://www.openarchieven.nl/haw:f9bfd045-5190-4f84-996b-f26aa4404d3b"
+    }
+   ]
+  },
+  {
+   "id": "k135",
+   "voornamen": "Maria",
+   "achternaam": "van der Ende",
+   "geslacht": "v",
+   "koppeling": "k4",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Naaldwijk 18-12-1833, akte 69",
+     "url": "https://www.openarchieven.nl/haw:f9bfd045-5190-4f84-996b-f26aa4404d3b"
+    }
+   ]
+  },
+  {
+   "id": "k260",
+   "voornamen": "Jacob Cornelisz",
+   "achternaam": "van der Weijden",
+   "geslacht": "m",
+   "koppeling": "k4",
+   "geb": "ged. 22-10-1731",
+   "gebplaats": "Aarlanderveen",
+   "vader": "k520",
+   "moeder": "k521",
+   "huwelijken": [
+    {
+     "partner": "k261",
+     "datum": "13-01-1755",
+     "plaats": "Aarlanderveen"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Kwartierstaat Leliveld van H.J.M. Wijers",
+     "url": "http://www.hjmwijers.nl/leliveld.htm"
+    }
+   ]
+  },
+  {
+   "id": "k261",
+   "voornamen": "Johanna",
+   "achternaam": "Kleuters",
+   "geslacht": "v",
+   "koppeling": "k4",
+   "geb": "08-10-1734",
+   "gebplaats": "Leiden",
+   "ovl": "14-02-1802",
+   "ovlplaats": "Noorden",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Kwartierstaat Leliveld van H.J.M. Wijers",
+     "url": "http://www.hjmwijers.nl/leliveld.htm"
+    }
+   ]
+  },
+  {
+   "id": "k262",
+   "voornamen": "Teunis Teunisse",
+   "achternaam": "Zaal",
+   "geslacht": "m",
+   "koppeling": "k4",
+   "gebplaats": "Aarlanderveen",
+   "huwelijken": [
+    {
+     "partner": "k263",
+     "datum": "26-11-1754",
+     "plaats": "Aarlanderveen"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Kwartierstaat Leliveld van H.J.M. Wijers",
+     "url": "http://www.hjmwijers.nl/leliveld.htm"
+    }
+   ]
+  },
+  {
+   "id": "k263",
+   "voornamen": "Anna Arisse",
+   "achternaam": "van Leeuwen",
+   "geslacht": "v",
+   "koppeling": "k4",
+   "gebplaats": "Aarlanderveen",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Kwartierstaat Leliveld van H.J.M. Wijers",
+     "url": "http://www.hjmwijers.nl/leliveld.htm"
+    }
+   ]
+  },
+  {
+   "id": "k520",
+   "voornamen": "Cornelis Ponse",
+   "achternaam": "van der Weijden",
+   "geslacht": "m",
+   "koppeling": "k4",
+   "gebplaats": "Nieuwkoop",
+   "huwelijken": [
+    {
+     "partner": "k521",
+     "datum": "19-01-1723",
+     "plaats": "Aarlanderveen"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Kwartierstaat Leliveld van H.J.M. Wijers",
+     "url": "http://www.hjmwijers.nl/leliveld.htm"
+    }
+   ]
+  },
+  {
+   "id": "k521",
+   "voornamen": "Aaltje Maartens",
+   "achternaam": "Hoogeboom",
+   "geslacht": "v",
+   "koppeling": "k4",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Kwartierstaat Leliveld van H.J.M. Wijers",
+     "url": "http://www.hjmwijers.nl/leliveld.htm"
+    }
+   ]
   }
  ],
  "fotos": [
@@ -1961,6 +2799,24 @@ window.STAMBOOM = {
     "k15"
    ],
    "bron": "Oude ansichtkaart, foto Sendker, volgens Wikimedia Commons rechtenvrij",
+   "achterop": ""
+  },
+  {
+   "id": "openbaar-monster",
+   "bestand": "monster-1927.jpg",
+   "url": "img/monster-1927.jpg",
+   "titel": "Monster vanuit de duinen, het dorp van de Zuijdervliets",
+   "jaar": "1927",
+   "plaats": "Monster, Westland",
+   "personen": [
+    "k8",
+    "k16",
+    "k17",
+    "k32",
+    "k33"
+   ],
+   "bron": "Rijksdienst voor het Cultureel Erfgoed, maker onbekend, CC BY-SA 4.0, verkleind",
+   "bronurl": "https://commons.wikimedia.org/wiki/File:Panorama_-_Monster_-_20160294_-_RCE.jpg",
    "achterop": ""
   },
   {
