@@ -296,7 +296,7 @@ window.STAMBOOM = {
      "plaats": "Karsin (West-Pruisen)"
     }
    ],
-   "notitie": "Vader van Alma. Hij trouwde in 1890 in Karsin met Henriette Althaus. Hun kinderen werden aangegeven bij het Standesamt Grenzort, waar Woithal onder viel: Reinhold Paul (1890), Max Gustav (1892), Robert Emil (1893), Agnes Bertha (1895) en Alma Henriette (1900). Het oudste kind stierf in 1891, negen maanden oud.\n\nWoithal telde veel Müllers: in de registers van het Standesamt staan er ruim honderd geboorten met die naam. Wie de ouders van Emil waren, is nog niet bekend. Dat staat normaal wel op de trouwakte.\n\nVolgens de familie was hij later knecht op het landgoed Neudeck. Zijn geboorte en overlijden zijn nog niet gevonden.",
+   "notitie": "Vader van Alma. Hij trouwde in 1890 in Karsin met Henriette Althaus. Hun kinderen werden aangegeven bij het Standesamt Grenzort, waar Woithal onder viel: Reinhold Paul (1890), Max Gustav (1892), Robert Emil (1893), Agnes Bertha (1895) en Alma Henriette (1900). Het oudste kind stierf in 1891, negen maanden oud.\n\nWoithal telde veel Müllers: in de registers van het Standesamt staan er ruim honderd geboorten met die naam. Wie de ouders van Emil waren, is nog niet bekend. Dat staat normaal wel op de trouwakte.\n\nIn de index van de overlijdens in Grenzort van 1885 tot 1916 komen Emil en Henriette niet voor. Dat past bij het verhaal dat het gezin na 1900 is weggetrokken. Er overleden daar wel vier mannen met de naam Müller die qua leeftijd zijn vader kunnen zijn geweest: Ernst (1891, 58 jaar), Gottlieb (1912, 81 jaar), Karl (1913, 80 jaar) en Paul (1915, 81 jaar). Welke van hen, of geen van hen, is niet bekend.\n\nVolgens de familie was hij later knecht op het landgoed Neudeck. Dat was toen van Otto von Hindenburg, de broer van Paul, en na zijn dood in 1908 van diens weduwe Lina. Paul von Hindenburg kreeg het pas in 1927. Zijn geboorte en overlijden zijn nog niet gevonden.",
    "bronnen": [
     {
      "soort": "akte",
@@ -310,6 +310,16 @@ window.STAMBOOM = {
     {
      "soort": "familie",
      "tekst": "Verteld door familie, december 2026"
+    },
+    {
+     "soort": "naslag",
+     "tekst": "Overlijdens met de naam Müller, Grenzort (Wojtal) 1885-1916, index PomGenBaza",
+     "url": "https://www.ptg.gda.pl/language/en/database/vital-records/"
+    },
+    {
+     "soort": "naslag",
+     "tekst": "Gut Neudeck: eigenaren",
+     "url": "https://de-academic.com/dic.nsf/dewiki/556707"
     }
    ]
   },
