@@ -171,15 +171,21 @@ window.STAMBOOM = {
    "moeder": "k29",
    "huwelijken": [
     {
-     "partner": "k15"
+     "partner": "k15",
+     "datum": "18 oktober 192?",
+     "plaats": "Duisburg-Ruhrort"
     }
    ],
-   "notitie": "Verteld door zijn kleindochter: hij kwam uit Paal, in de gemeente Graauw. Eerst was hij schipper in Zeeland, samen met zijn broer. Later voer hij als schipper op de grote rijnaak Bamberg, heen en weer tussen Rotterdam en Basel.\n\nZijn vrouw Alma leerde hij kennen in het Ruhrgebied, in het Wirtshaus waar zij werkte. Volgens de familie moet dat ergens in de havens zijn geweest.\n\nHij woonde met zijn vrouw in het achterschip, bij de stuurbrug. In het voorschip woonden de knecht en diens vrouw. De kinderen bleven aan boord tot ze 7 jaar waren. Daarna gingen ze in Nederland naar school en woonden ze op een schippersinternaat.\n\nEr waren drie rijnaken van dezelfde maatschappij, vernoemd naar grote steden: Bamberg, Würzburg en een derde waarvan de naam nog ontbreekt.",
+   "notitie": "Verteld door zijn kleindochter: hij kwam uit Paal, in de gemeente Graauw. Eerst was hij schipper in Zeeland, samen met zijn broer. Later voer hij als schipper op de grote rijnaak Bamberg, heen en weer tussen Rotterdam en Basel.\n\nZijn vrouw Alma leerde hij kennen in het Ruhrgebied, in het Wirtshaus waar zij werkte. Volgens de familie moet dat ergens in de havens zijn geweest. Dat past bij hun Familienbuch: Alma woonde in Duisburg-Ruhrort, een havenplaats aan de Rijn, en ze trouwden daar op 18 oktober. Een dag later trouwden ze in Duisburg voor de katholieke kerk. Het laatste cijfer van het jaar is doorgekrast, dus zeker is alleen dat het in de jaren twintig was. Petrus was toen Schiffsführer (schipper) en woonde in Graauw.\n\nHij woonde met zijn vrouw in het achterschip, bij de stuurbrug. In het voorschip woonden de knecht en diens vrouw. De kinderen bleven aan boord tot ze 7 jaar waren. Daarna gingen ze in Nederland naar school en woonden ze op een schippersinternaat.\n\nEr waren drie rijnaken van dezelfde maatschappij, vernoemd naar grote steden: Bamberg, Würzburg en een derde waarvan de naam nog ontbreekt.",
    "bronnen": [
     {
      "soort": "akte",
      "tekst": "Geboorte Graauw, akte 9",
      "url": "https://www.openarchieven.nl/zar:1F849975-FB96-4C11-8DDD-1BB76DDCFFD3"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Familienbuch van Petrus Ivens en Alma Müller, met trouwakte Duisburg-Ruhrort nr. 104 (in bezit van de familie)"
     },
     {
      "soort": "akte",
@@ -204,8 +210,15 @@ window.STAMBOOM = {
    "geslacht": "v",
    "geb": "19-07-1900",
    "gebplaats": "Woithal (nu Wojtal, Polen)",
-   "notitie": "Verteld door haar kleindochter: als kind woonde zij op het riddergoed (Rittergut) van Paul von Hindenburg, voluit Von Beneckendorff und von Hindenburg, waar haar vader knecht was. Alma noemde die naam zelf. Volgens haar kleindochter is het zeker om dit landgoed gegaan en bestaat het herenhuis niet meer.\n\nDat past bij het riddergoed Neudeck in de Kreis Rosenberg, nu Ogrodzieniec in Polen. Het was van de familie Von Hindenburg: eerst van Pauls broer Otto (overleden in 1908) en diens vrouw Lina, en vanaf 1927 van Paul zelf. Het herenhuis werd in 1945 in brand gestoken en rond 1950 gesloopt. Een akte of lijst waarop het gezin Müller in Neudeck voorkomt, is nog niet gevonden.\n\n\"We waren slaven\", zei Alma zelf over die tijd: het gezin werkte op het goed zonder loon. Ze kregen wel onderdak en verbouwden hun eigen groente. Eén keer per jaar mochten alle knechtenkinderen naar het herenhuis voor warme chocolademelk en feestbrood. Haar eerste schoenen kreeg ze toen ze 13 was. De vader van de knecht, dus Alma's grootvader, was volgens haar kleindochter waarschijnlijk molenaar bij het landgoed. Dat is nog niet bevestigd.\n\nRond 1913 of 1914 trok ze met haar moeder en haar broers Gustaf en Adrian weg, in de winter over een bevroren rivier: de Weichsel of de Oder. Ze vestigden zich in het Ruhrgebied, in de buurt van Wuppertal, omdat daar werk was. Gustaf woonde in Vohwinkel bij Wuppertal. Adrian werkte bij het spoor en kwam jong om het leven bij een treinongeluk.\n\nIn het Ruhrgebied werkte Alma in een Wirtshaus, een herberg met café. Daar leerde ze de schipper Petrus Josephus Ivens kennen, met wie ze trouwde. Volgens de familie moet dat ergens in de havens zijn geweest. De naam van het Wirtshaus, de plaats en het jaar zijn nog niet bekend.\n\nIn de Tweede Wereldoorlog woonde zij als Duitse in Rotterdam. Haar man en haar oudste zoon moesten weg voor de Arbeitseinsatz, en er was honger. Op haar gehuurde etagewoning met één koudwaterkraan was ze trots. Ze is ongeveer 89 jaar geworden.\n\nDe geboorteplaats is ook door haar kleindochter verteld, als Woital of Wojtal in Oost-Pruisen, tussen Königsberg en Danzig. Er bestaat een dorp waarvan beide spellingen voorkomen: Woithal, nu Wojtal bij Czersk in Polen. Het viel in 1900 onder de Kreis Berent in het Regierungsbezirk Danzig, dus West-Pruisen, en onder het Standesamt Grenzort. In een ander bericht noemde haar kleindochter Neudeck zelf als geboorteplaats. De geboorteakte moet uitwijzen welke van de twee klopt en noemt dan ook haar ouders.",
+   "beroep": "Hausangestellte (dienstbode)",
+   "vader": "k30",
+   "moeder": "k31",
+   "notitie": "Verteld door haar kleindochter: als kind woonde zij op het riddergoed (Rittergut) van Paul von Hindenburg, voluit Von Beneckendorff und von Hindenburg, waar haar vader knecht was. Alma noemde die naam zelf. Volgens haar kleindochter is het zeker om dit landgoed gegaan en bestaat het herenhuis niet meer.\n\nDat past bij het riddergoed Neudeck in de Kreis Rosenberg, nu Ogrodzieniec in Polen. Het was van de familie Von Hindenburg: eerst van Pauls broer Otto (overleden in 1908) en diens vrouw Lina, en vanaf 1927 van Paul zelf. Het herenhuis werd in 1945 in brand gestoken en rond 1950 gesloopt. Een akte of lijst waarop het gezin Müller in Neudeck voorkomt, is nog niet gevonden.\n\n\"We waren slaven\", zei Alma zelf over die tijd: het gezin werkte op het goed zonder loon. Ze kregen wel onderdak en verbouwden hun eigen groente. Eén keer per jaar mochten alle knechtenkinderen naar het herenhuis voor warme chocolademelk en feestbrood. Haar eerste schoenen kreeg ze toen ze 13 was. De vader van de knecht, dus Alma's grootvader, was volgens haar kleindochter waarschijnlijk molenaar bij het landgoed. Dat is nog niet bevestigd.\n\nRond 1913 of 1914 trok ze met haar moeder en haar broers Gustaf en Adrian weg, in de winter over een bevroren rivier: de Weichsel of de Oder. Ze vestigden zich in het Ruhrgebied, in de buurt van Wuppertal, omdat daar werk was. Gustaf woonde in Vohwinkel bij Wuppertal. Adrian werkte bij het spoor en kwam jong om het leven bij een treinongeluk.\n\nIn het Ruhrgebied werkte Alma in een Wirtshaus, een herberg met café. Daar leerde ze de schipper Petrus Josephus Ivens kennen, met wie ze trouwde. Volgens de familie moet dat ergens in de havens zijn geweest. Dat past bij het Familienbuch: daarin staat zij als Hausangestellte (dienstbode), wonend in Duisburg-Ruhrort, een havenplaats aan de Rijn. Daar trouwden ze op 18 oktober, en een dag later in Duisburg voor de katholieke kerk. Het laatste cijfer van het jaar is doorgekrast, dus zeker is alleen dat het in de jaren twintig was. De naam van het Wirtshaus is nog niet bekend.\n\nIn de Tweede Wereldoorlog woonde zij als Duitse in Rotterdam. Haar man en haar oudste zoon moesten weg voor de Arbeitseinsatz, en er was honger. Op haar gehuurde etagewoning met één koudwaterkraan was ze trots. Ze is ongeveer 89 jaar geworden.\n\nIn het Familienbuch staat haar geboorteplaats als Woythal. Haar kleindochter noemde die plaats ook, als Woital of Wojtal, tussen Königsberg en Danzig. Het gaat om Woithal, nu Wojtal bij Czersk in Polen. Het viel in 1900 onder de Kreis Berent in het Regierungsbezirk Danzig, dus West-Pruisen, en onder het Standesamt Grenzort. Waarschijnlijk ging het gezin pas later naar Neudeck.",
    "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Familienbuch van Petrus Ivens en Alma Müller, met trouwakte Duisburg-Ruhrort nr. 104 (in bezit van de familie)"
+    },
     {
      "soort": "akte",
      "tekst": "Gezinskaart Rotterdam, 1880-1940",
@@ -239,6 +252,45 @@ window.STAMBOOM = {
      "soort": "naslag",
      "tekst": "Neudeck in woord en beeld, met foto's van het oude Gutshaus",
      "url": "http://www.aefl.de/ordld/Neudeck/neudeck1/neudeck_1.htm"
+    }
+   ]
+  },
+  {
+   "id": "k30",
+   "voornamen": "Emil",
+   "achternaam": "Müller",
+   "geslacht": "m",
+   "huwelijken": [
+    {
+     "partner": "k31"
+    }
+   ],
+   "notitie": "Vader van Alma. Volgens de familie was hij knecht op het landgoed Neudeck. Zijn naam komt uit het Familienbuch van Alma en Petrus. Geboorte en overlijden zijn nog niet gevonden.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Familienbuch van Petrus Ivens en Alma Müller, met trouwakte Duisburg-Ruhrort nr. 104 (in bezit van de familie)"
+    },
+    {
+     "soort": "familie",
+     "tekst": "Verteld door familie, december 2026"
+    }
+   ]
+  },
+  {
+   "id": "k31",
+   "voornamen": "Henriette",
+   "achternaam": "Althaus",
+   "geslacht": "v",
+   "notitie": "Moeder van Alma. Volgens de familie trok zij rond 1913 of 1914 met haar kinderen Alma, Gustaf en Adrian naar het Ruhrgebied. Haar naam komt uit het Familienbuch van Alma en Petrus. Geboorte en overlijden zijn nog niet gevonden.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Familienbuch van Petrus Ivens en Alma Müller, met trouwakte Duisburg-Ruhrort nr. 104 (in bezit van de familie)"
+    },
+    {
+     "soort": "familie",
+     "tekst": "Verteld door familie, december 2026"
     }
    ]
   },
@@ -2909,7 +2961,7 @@ window.STAMBOOM = {
    "id": "openbaar-ruhrort-haven-1931",
    "bestand": "ruhrort-haven-1931.jpg",
    "url": "img/ruhrort-haven-1931.jpg",
-   "titel": "De Rijnhaven van Duisburg-Ruhrort. In een haven in het Ruhrgebied leerden Petrus en Alma elkaar kennen, welke is nog niet bekend",
+   "titel": "De Rijnhaven van Duisburg-Ruhrort. In Ruhrort woonde Alma en hier trouwde ze met Petrus",
    "jaar": "1931",
    "plaats": "Duisburg-Ruhrort, Duitsland",
    "personen": [
