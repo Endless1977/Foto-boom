@@ -192,7 +192,7 @@ window.STAMBOOM = {
    "geslacht": "v",
    "geb": "19-07-1900",
    "gebplaats": "Woithal (nu Wojtal, Polen)",
-   "notitie": "Verteld door haar kleindochter: als kind woonde zij op het riddergoed (Rittergut) van Paul von Hindenburg, voluit Von Beneckendorff und von Hindenburg, waar haar vader knecht was. Alma noemde die naam zelf. Om welk landgoed het ging, is nog niet bekend.\n\nDe geboorteplaats is ook door haar kleindochter verteld, als Woital of Wojtal in Oost-Pruisen, tussen Königsberg en Danzig. Er bestaat een dorp waarvan beide spellingen voorkomen: Woithal, nu Wojtal bij Czersk in Polen. Het viel in 1900 onder de Kreis Berent in het Regierungsbezirk Danzig, dus West-Pruisen, en onder het Standesamt Grenzort. De geboorteakte moet dit nog bevestigen en noemt dan ook haar ouders.",
+   "notitie": "Verteld door haar kleindochter: als kind woonde zij op het riddergoed (Rittergut) van Paul von Hindenburg, voluit Von Beneckendorff und von Hindenburg, waar haar vader knecht was. Alma noemde die naam zelf. Volgens haar kleindochter is het zeker om dit landgoed gegaan en bestaat het herenhuis niet meer.\n\nDat past bij het riddergoed Neudeck in de Kreis Rosenberg, nu Ogrodzieniec in Polen. Het was van de familie Von Hindenburg: eerst van Pauls broer Otto (overleden in 1908) en diens vrouw Lina, en vanaf 1927 van Paul zelf. Het herenhuis werd in 1945 in brand gestoken en rond 1950 gesloopt. Een akte of lijst waarop het gezin Müller in Neudeck voorkomt, is nog niet gevonden.\n\nDe geboorteplaats is ook door haar kleindochter verteld, als Woital of Wojtal in Oost-Pruisen, tussen Königsberg en Danzig. Er bestaat een dorp waarvan beide spellingen voorkomen: Woithal, nu Wojtal bij Czersk in Polen. Het viel in 1900 onder de Kreis Berent in het Regierungsbezirk Danzig, dus West-Pruisen, en onder het Standesamt Grenzort. De geboorteakte moet dit nog bevestigen en noemt dan ook haar ouders.",
    "bronnen": [
     {
      "soort": "akte",
@@ -212,6 +212,16 @@ window.STAMBOOM = {
      "soort": "naslag",
      "tekst": "Plaats Woithal, Familienforschung in Westpreußen",
      "url": "http://www.westpreussen.de/cms/ct/ortsverzeichnis/details.php?ID=7032"
+    },
+    {
+     "soort": "naslag",
+     "tekst": "Gut Neudeck: eigenaren en afbraak",
+     "url": "https://de-academic.com/dic.nsf/dewiki/556707"
+    },
+    {
+     "soort": "naslag",
+     "tekst": "Rittergut Neudeck, Meyers Gazetteer",
+     "url": "https://www.meyersgaz.org/place/20260025"
     }
    ]
   },
