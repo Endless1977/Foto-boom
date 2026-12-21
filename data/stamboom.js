@@ -1552,6 +1552,36 @@ window.STAMBOOM = {
      "url": "https://www.openarchieven.nl/hga:A420F302-33F3-460C-BA19-ED50C6640477"
     }
    ]
+  },
+  {
+   "id": "b31",
+   "voornamen": "Frans",
+   "achternaam": "van Zeeland",
+   "geslacht": "m",
+   "vader": "k6",
+   "moeder": "k7",
+   "notitie": "Overleden; geboorte- en overlijdensdatum zijn nog niet bekend.",
+   "bronnen": [
+    {
+     "soort": "familie",
+     "tekst": "Eigen opgave, december 2026"
+    }
+   ]
+  },
+  {
+   "id": "b32",
+   "voornamen": "Peter",
+   "achternaam": "van Zeeland",
+   "geslacht": "m",
+   "vader": "k6",
+   "moeder": "k7",
+   "notitie": "Overleden; geboorte- en overlijdensdatum zijn nog niet bekend.",
+   "bronnen": [
+    {
+     "soort": "familie",
+     "tekst": "Eigen opgave, december 2026"
+    }
+   ]
   }
  ]
 };
