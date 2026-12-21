@@ -192,7 +192,7 @@ window.STAMBOOM = {
    "geslacht": "v",
    "geb": "19-07-1900",
    "gebplaats": "Woithal (nu Wojtal, Polen)",
-   "notitie": "Verteld door haar kleindochter: als kind woonde zij op het riddergoed (Rittergut) van Paul von Bennicken, waar haar vader knecht was. De spelling van die naam is nog niet bevestigd.\n\nDe geboorteplaats is ook door haar kleindochter verteld, als Woital of Wojtal in Oost-Pruisen, tussen Königsberg en Danzig. Er bestaat een dorp waarvan beide spellingen voorkomen: Woithal, nu Wojtal bij Czersk in Polen. Het viel in 1900 onder de Kreis Berent in het Regierungsbezirk Danzig, dus West-Pruisen, en onder het Standesamt Grenzort. De geboorteakte moet dit nog bevestigen en noemt dan ook haar ouders.",
+   "notitie": "Verteld door haar kleindochter: als kind woonde zij op het riddergoed (Rittergut) van Paul von Hindenburg, voluit Von Beneckendorff und von Hindenburg, waar haar vader knecht was. Alma noemde die naam zelf. Om welk landgoed het ging, is nog niet bekend.\n\nDe geboorteplaats is ook door haar kleindochter verteld, als Woital of Wojtal in Oost-Pruisen, tussen Königsberg en Danzig. Er bestaat een dorp waarvan beide spellingen voorkomen: Woithal, nu Wojtal bij Czersk in Polen. Het viel in 1900 onder de Kreis Berent in het Regierungsbezirk Danzig, dus West-Pruisen, en onder het Standesamt Grenzort. De geboorteakte moet dit nog bevestigen en noemt dan ook haar ouders.",
    "bronnen": [
     {
      "soort": "akte",
@@ -1558,9 +1558,10 @@ window.STAMBOOM = {
    "voornamen": "Frans",
    "achternaam": "van Zeeland",
    "geslacht": "m",
+   "geb": "1959",
    "vader": "k6",
    "moeder": "k7",
-   "notitie": "Overleden; geboorte- en overlijdensdatum zijn nog niet bekend.",
+   "notitie": "Overleden; de volledige gegevens ontbreken nog.",
    "bronnen": [
     {
      "soort": "familie",
@@ -1575,7 +1576,7 @@ window.STAMBOOM = {
    "geslacht": "m",
    "vader": "k6",
    "moeder": "k7",
-   "notitie": "Overleden; geboorte- en overlijdensdatum zijn nog niet bekend.",
+   "notitie": "Overleden; de volledige gegevens ontbreken nog.",
    "bronnen": [
     {
      "soort": "familie",
