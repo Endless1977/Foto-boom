@@ -29,6 +29,7 @@ window.STAMBOOM = {
    "geslacht": "m",
    "geb": "08-03-1927",
    "gebplaats": "Den Haag",
+   "ovl": "07-02-1999",
    "vader": "k12",
    "moeder": "k13",
    "huwelijken": [
@@ -36,7 +37,7 @@ window.STAMBOOM = {
      "partner": "k7"
     }
    ],
-   "notitie": "Overleden; datum en plaats zijn nog niet bekend. Begraven in Ugchelen. Naam volgens eigen opgave. Geboortedatum van de gezinskaart van zijn ouders, waarop één Barend staat.",
+   "notitie": "Begraven in Ugchelen, samen met zijn vrouw. De plaats van overlijden is nog niet bekend. Naam volgens eigen opgave. Geboortedatum van de gezinskaart van zijn ouders, waarop één Barend staat.",
    "bronnen": [
     {
      "soort": "familie",
@@ -46,6 +47,10 @@ window.STAMBOOM = {
      "soort": "akte",
      "tekst": "Gezinskaart Den Haag, vanaf 1913",
      "url": "https://www.openarchieven.nl/hga:57481267-C4E6-494C-A6D3-08E25AF58236"
+    },
+    {
+     "soort": "familie",
+     "tekst": "Grafsteen in Ugchelen, foto van 28 maart 2021"
     }
    ]
   },
@@ -55,13 +60,18 @@ window.STAMBOOM = {
    "achternaam": "Ivens",
    "geslacht": "v",
    "geb": "14-02-1932",
+   "ovl": "24-05-2011",
    "vader": "k14",
    "moeder": "k15",
-   "notitie": "Overleden; datum en plaats zijn nog niet bekend. Begraven in Ugchelen. De geboorteakte is volgens de familie bij het archief in Rotterdam te vinden. In Open Archieven stond zij nog niet.",
+   "notitie": "Begraven in Ugchelen, samen met haar man. De plaats van overlijden is nog niet bekend. De geboorteakte is volgens de familie bij het archief in Rotterdam te vinden. In Open Archieven stond zij nog niet.",
    "bronnen": [
     {
      "soort": "familie",
      "tekst": "Eigen opgave, december 2026"
+    },
+    {
+     "soort": "familie",
+     "tekst": "Grafsteen in Ugchelen, foto van 28 maart 2021"
     }
    ]
   },
@@ -1951,6 +1961,189 @@ window.STAMBOOM = {
     "k15"
    ],
    "bron": "Oude ansichtkaart, foto Sendker, volgens Wikimedia Commons rechtenvrij",
+   "achterop": ""
+  },
+  {
+   "id": "openbaar-den-haag-spui-1900",
+   "bestand": "den-haag-spui-1900.jpg",
+   "url": "img/den-haag-spui-1900.jpg",
+   "titel": "Den Haag, het Spui in de tijd van Goo Vogel en Wilhelmus van Zeeland",
+   "jaar": "ca. 1900",
+   "plaats": "Den Haag",
+   "personen": [
+    "k12",
+    "k13",
+    "k24",
+    "k26"
+   ],
+   "bron": "Photochrom, Library of Congress, rechtenvrij",
+   "bronurl": "https://commons.wikimedia.org/wiki/File:Den_Haag_-_Spui_1900.jpg",
+   "achterop": ""
+  },
+  {
+   "id": "openbaar-paal-haven",
+   "bestand": "paal-haven.jpg",
+   "url": "img/paal-haven.jpg",
+   "titel": "Vissersschepen in de haven van Paal, het dorp van de schippersfamilie Ivens",
+   "jaar": "jaar onbekend",
+   "plaats": "Paal, Zeeuws-Vlaanderen",
+   "personen": [
+    "k14",
+    "k28",
+    "k56",
+    "k112"
+   ],
+   "bron": "Museumcollectie MAS Antwerpen, maker onbekend, CC0",
+   "bronurl": "https://commons.wikimedia.org/wiki/File:Boeieraak_en_hengst_in_de_haven_van_Paal,_asset_N2MIVnoZTakKPd9phJTe4wpG.tif",
+   "achterop": ""
+  },
+  {
+   "id": "openbaar-paal-boeieraak",
+   "bestand": "paal-boeieraak.jpg",
+   "url": "img/paal-boeieraak.jpg",
+   "titel": "Boeieraak CLN 16 in de haven van Paal",
+   "jaar": "jaar onbekend",
+   "plaats": "Paal, Zeeuws-Vlaanderen",
+   "personen": [
+    "k14",
+    "k28"
+   ],
+   "bron": "Museumcollectie MAS Antwerpen, maker onbekend, CC0",
+   "bronurl": "https://commons.wikimedia.org/wiki/File:Boeieraak_CLN_16_in_de_haven_van_Paal,_asset_V2pTZkWLhCdDShaXsYJm3vIW.jpg",
+   "achterop": ""
+  },
+  {
+   "id": "openbaar-graauw-kerk",
+   "bestand": "graauw-kerk.jpg",
+   "url": "img/graauw-kerk.jpg",
+   "titel": "De kerk van Graauw, waar de familie Ivens vandaan komt",
+   "jaar": "2008",
+   "plaats": "Graauw, Zeeuws-Vlaanderen",
+   "personen": [
+    "k14",
+    "k28",
+    "k56"
+   ],
+   "bron": "Foto LimoWreck, CC BY-SA 3.0, verkleind",
+   "bronurl": "https://commons.wikimedia.org/wiki/File:Graauw_-_Heilige_Maria_Hemelvaartkerk_1.jpg",
+   "achterop": ""
+  },
+  {
+   "id": "openbaar-rijn-sleper-1955",
+   "bestand": "rijn-sleper-1955.jpg",
+   "url": "img/rijn-sleper-1955.jpg",
+   "titel": "Sleepboot met sleepschip op de Rijn, het vaargebied van de Bamberg",
+   "jaar": "1955",
+   "plaats": "Oberwesel, Duitsland",
+   "personen": [
+    "k14"
+   ],
+   "bron": "Foto Willem van de Poll, Nationaal Archief, CC0",
+   "bronurl": "https://commons.wikimedia.org/wiki/File:Sleper_Damco_8_met_rechts_de_Damco_77_op_de_Rijn_bij_Oberwesel,_Bestanddeelnr_254-1675.jpg",
+   "achterop": ""
+  },
+  {
+   "id": "openbaar-rijnschip-1955",
+   "bestand": "rijnschip-1955.jpg",
+   "url": "img/rijnschip-1955.jpg",
+   "titel": "Het werk aan boord van een Rijnschip",
+   "jaar": "1955",
+   "plaats": "Op de Rijn",
+   "personen": [
+    "k14"
+   ],
+   "bron": "Foto Willem van de Poll, Nationaal Archief, CC0",
+   "bronurl": "https://commons.wikimedia.org/wiki/File:Rijnvaart,_reportage_over_het_leven_en_werken_aan_boord_van_een_Rijnschip._Eerst,_Bestanddeelnr_254-6409.jpg",
+   "achterop": ""
+  },
+  {
+   "id": "openbaar-wojtal-molen",
+   "bestand": "wojtal-molen.jpg",
+   "url": "img/wojtal-molen.jpg",
+   "titel": "De watermolen van Wojtal, het geboortedorp van Alma Müller",
+   "jaar": "2008",
+   "plaats": "Wojtal (vroeger Woithal), Polen",
+   "personen": [
+    "k15"
+   ],
+   "bron": "Foto 7alaskan, CC BY-SA 3.0, verkleind",
+   "bronurl": "https://commons.wikimedia.org/wiki/File:M%C5%82yn_w_Wojtalu_-_panoramio.jpg",
+   "achterop": ""
+  },
+  {
+   "id": "openbaar-vohwinkel-zweefbaan-1912",
+   "bestand": "vohwinkel-zweefbaan-1912.jpg",
+   "url": "img/vohwinkel-zweefbaan-1912.jpg",
+   "titel": "De zweefbaan naar Vohwinkel, waar Gustaf, de broer van Alma, woonde",
+   "jaar": "1912",
+   "plaats": "Elberfeld, nu Wuppertal",
+   "personen": [
+    "k15"
+   ],
+   "bron": "Ansichtkaart Max Wipperling, rechtenvrij",
+   "bronurl": "https://commons.wikimedia.org/wiki/File:Wuppertal,_Nordrhein-Westfalen_-_Schwebebahn_Vohwinkel-Elberfeld-Barmen_(Zeno_Ansichtskarten).jpg",
+   "achterop": ""
+  },
+  {
+   "id": "openbaar-hazerswoude-molen",
+   "bestand": "hazerswoude-molen.jpg",
+   "url": "img/hazerswoude-molen.jpg",
+   "titel": "De Rietveldse molen in Hazerswoude, de geboorteplaats van Gijsje van der Loo",
+   "jaar": "2010",
+   "plaats": "Hazerswoude",
+   "personen": [
+    "k25",
+    "k51"
+   ],
+   "bron": "Foto Vincent van Zeijst, CC BY-SA 3.0, verkleind",
+   "bronurl": "https://commons.wikimedia.org/wiki/File:Netherlands,_Hazerswoude,_Rietveldse_molen_(1).JPG",
+   "achterop": ""
+  },
+  {
+   "id": "openbaar-voorburg-1790",
+   "bestand": "voorburg-1790.jpg",
+   "url": "img/voorburg-1790.jpg",
+   "titel": "Het dorp Voorburg, waar Gerrit Dircks van Zeeland hovenier was",
+   "jaar": "tussen 1786 en 1792",
+   "plaats": "Voorburg",
+   "personen": [
+    "k192",
+    "k384",
+    "k768"
+   ],
+   "bron": "Prent, Rijksmuseum, CC0",
+   "bronurl": "https://commons.wikimedia.org/wiki/File:Gezicht_op_Voorburg_t'_Dorp_Voorburg_(titel_op_object),_RP-P-AO-11-33-1.jpg",
+   "achterop": ""
+  },
+  {
+   "id": "openbaar-gemert-kasteel-1913",
+   "bestand": "gemert-kasteel-1913.jpg",
+   "url": "img/gemert-kasteel-1913.jpg",
+   "titel": "Poort van het kasteel van Gemert. De Van Zeelands uit Gemert zijn nog onzekere voorouders",
+   "jaar": "1913",
+   "plaats": "Gemert",
+   "personen": [
+    "k6144",
+    "k24576",
+    "k49152",
+    "k98304"
+   ],
+   "bron": "Foto C.J. Steenbergh, Rijksdienst voor het Cultureel Erfgoed, CC BY-SA 4.0, verkleind",
+   "bronurl": "https://commons.wikimedia.org/wiki/File:Voorburcht_-_Gemert_-_20076940_-_RCE.jpg",
+   "achterop": ""
+  },
+  {
+   "id": "openbaar-ravenstein-1741",
+   "bestand": "ravenstein-1741.jpg",
+   "url": "img/ravenstein-1741.jpg",
+   "titel": "Kasteel en kerk van Ravenstein. De lijn tot hier is nog onzeker",
+   "jaar": "1741",
+   "plaats": "Ravenstein",
+   "personen": [
+    "k1572864"
+   ],
+   "bron": "Prent, Rijksmuseum, CC0",
+   "bronurl": "https://commons.wikimedia.org/wiki/File:Gezicht_op_het_kasteel_en_gezicht_op_de_kerk_te_Ravenstein,_RP-P-AO-16-64-1.jpg",
    "achterop": ""
   }
  ]

@@ -11,3 +11,7 @@ Website met stamboom, kwartierstaat en fotoalbum. Zonder server en zonder extern
 Lettertypen: Grenze en Alegreya Sans (SIL Open Font License, zie `fonts/`).
 
 Een Endless-productie.
+
+## Herkomst van de afbeeldingen
+
+De beelden in `img/` zijn rechtenvrij of hebben een Creative Commons-licentie (CC0, CC BY-SA). Maker, licentie en een link naar het origineel staan op de site bij elke foto. De foto's met CC BY-SA zijn alleen verkleind en blijven onder die licentie vallen.

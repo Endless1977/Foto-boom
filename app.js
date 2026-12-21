@@ -278,7 +278,7 @@ addEventListener('drop', e => { e.preventDefault(); $('#album').classList.remove
 
 function toonFoto(id) {
   const f = fotos.find(x => x.id === id); if (!f) return;
-  if (f.url) return paneel(`<h2>${esc(f.titel)}</h2><img class="groot" src="${esc(f.url)}" alt="${esc(f.titel)}"><p>${esc([f.jaar, f.plaats].filter(Boolean).join(', '))}</p><ul>${f.personen.map(i => P.get(i)).filter(Boolean).map(p => `<li>${plink(p)}</li>`).join('')}</ul><p class="stil">${esc(f.bron)}</p>`);
+  if (f.url) return paneel(`<h2>${esc(f.titel)}</h2><img class="groot" src="${esc(f.url)}" alt="${esc(f.titel)}"><p>${esc([f.jaar, f.plaats].filter(Boolean).join(', '))}</p><p>Geen familiefoto, maar een beeld van de plaats of het werk. Hoort bij:</p><ul>${f.personen.map(i => P.get(i)).filter(Boolean).map(p => `<li>${plink(p)}</li>`).join('')}</ul><p class="stil">${esc(f.bron)}${f.bronurl ? `. <a href="${esc(f.bronurl)}" target="_blank" rel="noopener">Bekijk het origineel</a>` : ''}</p>`);
   const v = (n, l, x = '') => `<label ${x}>${l}<input name="${n}" value="${esc(f[n])}"></label>`, wie = new Set(f.personen || []);
   const mensen = [...P.values()].filter(p => !p.afgeschermd).sort((a, b) => wie.has(b.id) - wie.has(a.id) || naam(a).localeCompare(naam(b), 'nl'));
   paneel(`<h2>${esc(f.titel || 'Foto')}</h2><img class="groot" src="${fotoUrl(f, 'blob')}" alt="${esc(f.titel || f.bestand)}"><form class="veld">
