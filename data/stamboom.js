@@ -158,7 +158,7 @@ window.STAMBOOM = {
    "gebplaats": "Den Haag",
    "vader": "k26",
    "moeder": "k27",
-   "notitie": "De familie noemde 1898 als geboortejaar; de gezinskaart geeft 6 mei 1897. In de trouwakte van haar ouders uit 1900 staat zij als kind vermeld.",
+   "notitie": "De familie noemde 1898 als geboortejaar; de gezinskaart geeft 6 mei 1897. In de trouwakte van haar ouders uit 1900 staat zij als kind vermeld.\n\nVolgens de familie was zij wees. De akten van Den Haag passen daarbij: haar vader overleed in 1901, toen zij 4 was, haar broertje Johannes Karel in januari 1902 en haar moeder in december 1906. Goo was toen 9 jaar. Bij wie zij daarna opgroeide, is nog niet bekend.",
    "bronnen": [
     {
      "soort": "akte",
@@ -527,8 +527,10 @@ window.STAMBOOM = {
    "voornamen": "Johannes Karel",
    "achternaam": "Vogel",
    "geslacht": "m",
-   "geb": "ca. 1875",
-   "beroep": "Koetsier",
+   "geb": "ca. 1874",
+   "ovl": "05-09-1901",
+   "ovlplaats": "Den Haag",
+   "beroep": "Koetsier, later huisknecht",
    "vader": "k52",
    "moeder": "k53",
    "huwelijken": [
@@ -538,6 +540,7 @@ window.STAMBOOM = {
      "plaats": "Den Haag"
     }
    ],
+   "notitie": "Werd maar 27 jaar. De index van de overlijdensakte noemt zijn ouders en vrouw niet, maar naam, leeftijd en plaats passen.",
    "bronnen": [
     {
      "soort": "akte",
@@ -548,6 +551,36 @@ window.STAMBOOM = {
      "soort": "akte",
      "tekst": "Huwelijk Den Haag 17-09-1919, akte A1234",
      "url": "https://www.openarchieven.nl/hga:887962C5-6CB1-40A9-8478-3A6EB9B69657"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Den Haag 1901, akte 2517",
+     "url": "https://www.openarchieven.nl/hga:0CF831FC-1DFA-48F2-911A-61AFDA5C8343"
+    }
+   ]
+  },
+  {
+   "id": "b261",
+   "voornamen": "Johannes Karel",
+   "achternaam": "Vogel",
+   "geslacht": "m",
+   "geb": "06-04-1901",
+   "gebplaats": "Den Haag",
+   "ovl": "09-01-1902",
+   "ovlplaats": "Den Haag",
+   "vader": "k26",
+   "moeder": "k27",
+   "notitie": "Broertje van Goo. Hij werd 9 maanden oud.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Geboorte Den Haag 06-04-1901",
+     "url": "https://www.openarchieven.nl/hga:E263A0FF-3C0F-445F-AC08-2A0999EAF294"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Den Haag 1902, akte 89",
+     "url": "https://www.openarchieven.nl/hga:4AD7BA51-5038-4BCD-82EA-A55569A0FEE1"
     }
    ]
   },
@@ -556,9 +589,13 @@ window.STAMBOOM = {
    "voornamen": "Johanna Everdina",
    "achternaam": "Brinkman",
    "geslacht": "v",
-   "geb": "ca. 1870",
+   "geb": "ca. 1869",
+   "ovl": "29-12-1906",
+   "ovlplaats": "Den Haag",
+   "beroep": "Naaister, later werkster",
    "vader": "k54",
    "moeder": "k55",
+   "notitie": "Werd 37 jaar. Zij was toen al vijf jaar weduwe.",
    "bronnen": [
     {
      "soort": "akte",
@@ -569,6 +606,11 @@ window.STAMBOOM = {
      "soort": "akte",
      "tekst": "Huwelijk Den Haag 17-09-1919, akte A1234",
      "url": "https://www.openarchieven.nl/hga:887962C5-6CB1-40A9-8478-3A6EB9B69657"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Den Haag 1906, akte 3881",
+     "url": "https://www.openarchieven.nl/hga:77FF4CFE-CCC2-4687-881D-94B6FD71A9C3"
     }
    ]
   },
