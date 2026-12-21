@@ -100,6 +100,10 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "akte",
+     "tekst": "Trouwboekje van Wilhelmus van Zeeland en Margaretha Vogel, Den Haag 17-09-1919 (in bezit van de familie)"
+    },
+    {
+     "soort": "akte",
      "tekst": "Geboorte Den Haag, akte 460",
      "url": "https://www.openarchieven.nl/hga:1CF3C9B6-7ADF-40A0-ABC9-EF189D54E282"
     },
@@ -136,6 +140,10 @@ window.STAMBOOM = {
    "moeder": "k27",
    "notitie": "De familie noemde 1898 als geboortejaar; de gezinskaart geeft 6 mei 1897. In de trouwakte van haar ouders uit 1900 staat zij als kind vermeld.",
    "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Trouwboekje van Wilhelmus van Zeeland en Margaretha Vogel, Den Haag 17-09-1919 (in bezit van de familie)"
+    },
     {
      "soort": "akte",
      "tekst": "Gezinskaart Den Haag, vanaf 1913",
