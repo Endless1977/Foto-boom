@@ -1666,8 +1666,12 @@ window.STAMBOOM = {
      "partner": "k49153"
     }
    ],
-   "notitie": "Ook genoemd als Dirk van den Wouwer, \"die men heyt Van Seelandt\". Hij bezat twee huizen in Gemert.",
+   "notitie": "Ook genoemd als Dirk van den Wouwer, \"die men heyt Van Seelandt\". Hij bezat twee huizen in Gemert.\n\nVolgens de familie is hij zeker een voorouder: dat is eerder uitgezocht. De papieren van dat onderzoek zijn nog niet teruggevonden. De generaties tussen hem en Dirck van Zeeland (rond 1640) missen nog een akte.",
    "bronnen": [
+    {
+     "soort": "familie",
+     "tekst": "Eerder uitgezocht door de familie, volgens Joris, december 2026"
+    },
     {
      "soort": "stamboom",
      "tekst": "Stamboom Van den Eijnde(n), Sanne van den Eijnde",
@@ -1678,8 +1682,7 @@ window.STAMBOOM = {
      "tekst": "Stamboom der Van Zeelanden (vzeeland.nl)",
      "url": "https://www.vzeeland.nl/pmwiki/Genealogie/Stamboom"
     }
-   ],
-   "onzeker": true
+   ]
   },
   {
    "id": "k49153",
@@ -1692,8 +1695,7 @@ window.STAMBOOM = {
      "tekst": "Stamboom Van den Eijnde(n), Sanne van den Eijnde",
      "url": "https://www.genealogieonline.nl/stamboom-van-den-eijnde/I7189662.php"
     }
-   ],
-   "onzeker": true
+   ]
   },
   {
    "id": "k98304",
@@ -1715,8 +1717,7 @@ window.STAMBOOM = {
      "tekst": "Stamboom der Van Zeelanden (vzeeland.nl)",
      "url": "https://www.vzeeland.nl/pmwiki/Genealogie/Stamboom"
     }
-   ],
-   "onzeker": true
+   ]
   },
   {
    "id": "k196608",
@@ -1939,9 +1940,12 @@ window.STAMBOOM = {
   },
   {
    "id": "k4",
-   "voornamen": "Toon",
+   "voornamen": "Antonius",
    "achternaam": "Zuijdervliet",
    "geslacht": "m",
+   "roepnaam": "Toon",
+   "geb": "02-04-1917",
+   "gebplaats": "Naaldwijk",
    "vader": "k8",
    "moeder": "k9",
    "huwelijken": [
@@ -1949,17 +1953,21 @@ window.STAMBOOM = {
      "partner": "k5"
     }
    ],
-   "ouderTwijfel": true,
-   "notitie": "Opa van Joris. Volgens de familie woonde het gezin in Poeldijk.\n\nToon is waarschijnlijk Antonius Zuijdervliet, geboren op 2 april 1917 in Naaldwijk als kind van Cornelis Zuijdervliet en Johanna Lips. Hij is de enige Antonius Zuijdervliet uit die jaren die in Open Archieven is gevonden, en de vader van die Antonius heette Cornelis, net als een zoon van Toon (Kees). Dat is een sterke aanwijzing, maar nog geen bewijs. Weet iemand in de familie zijn verjaardag of de namen van zijn ouders? Dan is de hele lijn hieronder bevestigd.",
+   "notitie": "Opa van Joris. Volgens de familie woonde het gezin in Poeldijk. Zijn geboortedatum en daarmee de aansluiting op deze lijn zijn in december 2026 door de familie bevestigd. Datum en plaats van overlijden zijn nog niet bekend.",
    "bronnen": [
     {
-     "soort": "familie",
-     "tekst": "Eigen opgave, december 2026"
+     "soort": "akte",
+     "tekst": "Geboorte Naaldwijk 02-04-1917, akte 84 (Antonius)",
+     "url": "https://www.openarchieven.nl/haw:04920c1e-df5d-4c46-a9ce-651db869f3c8"
     },
     {
      "soort": "akte",
      "tekst": "Bidprentje Gemeentearchief Venlo, 2016",
      "url": "https://www.openarchieven.nl/gav:11a8847f-e496-7fe9-7cb0-fe560ffbced1"
+    },
+    {
+     "soort": "familie",
+     "tekst": "Eigen opgave, december 2026"
     }
    ]
   },
@@ -2802,6 +2810,102 @@ window.STAMBOOM = {
    "achterop": ""
   },
   {
+   "id": "openbaar-turfschip-1860",
+   "bestand": "turfschip-1860.jpg",
+   "url": "img/turfschip-1860.jpg",
+   "titel": "Een turfschip. Klaas Zuijdervliet was turfschipper",
+   "jaar": "ca. 1860",
+   "plaats": "Nederland",
+   "personen": [
+    "k64",
+    "k32"
+   ],
+   "bron": "Prent van J.C. Greive, Rijksmuseum, CC0, uitsnede",
+   "bronurl": "https://commons.wikimedia.org/wiki/File:Turfschip,_RP-P-1891-A-16643.jpg",
+   "achterop": ""
+  },
+  {
+   "id": "openbaar-nieuwkoop-kerk",
+   "bestand": "nieuwkoop-kerk.jpg",
+   "url": "img/nieuwkoop-kerk.jpg",
+   "titel": "Nieuwkoop, waar Klaas Zuijdervliet rond 1780 werd geboren",
+   "jaar": "2015",
+   "plaats": "Nieuwkoop",
+   "personen": [
+    "k32",
+    "k64",
+    "k65"
+   ],
+   "bron": "Foto Agaath, CC BY-SA 4.0, verkleind",
+   "bronurl": "https://commons.wikimedia.org/wiki/File:De_N._H._Kerk_in_Nieuwkoop_met_ophaalbrug.JPG",
+   "achterop": ""
+  },
+  {
+   "id": "openbaar-princenhage-kerk",
+   "bestand": "princenhage-kerk.jpg",
+   "url": "img/princenhage-kerk.jpg",
+   "titel": "De Sint-Martinuskerk in Princenhage, het dorp van de familie Lips",
+   "jaar": "2019",
+   "plaats": "Princenhage, Breda",
+   "personen": [
+    "k9",
+    "k18",
+    "k19"
+   ],
+   "bron": "Foto Johan Bakker, CC BY-SA 4.0, verkleind",
+   "bronurl": "https://commons.wikimedia.org/wiki/File:De_Sint-Martinuskerk_te_Princenhage.jpg",
+   "achterop": ""
+  },
+  {
+   "id": "openbaar-naaldwijk-kassen-1930",
+   "bestand": "naaldwijk-kassen-1930.jpg",
+   "url": "img/naaldwijk-kassen-1930.jpg",
+   "titel": "Kassen en een schuit bij Naaldwijk, in de jeugd van Toon Zuijdervliet",
+   "jaar": "1930",
+   "plaats": "Naaldwijk, Westland",
+   "personen": [
+    "k4",
+    "k8",
+    "k9"
+   ],
+   "bron": "Rijksdienst voor het Cultureel Erfgoed, maker onbekend, CC BY-SA 4.0, verkleind",
+   "bronurl": "https://commons.wikimedia.org/wiki/File:Bloeiende_fruitbomen_tussen_de_kassen_bij_Naaldwijk_-_Naaldwijk_-_20385018_-_RCE.jpg",
+   "achterop": ""
+  },
+  {
+   "id": "openbaar-naaldwijk-1954",
+   "bestand": "naaldwijk-1954.jpg",
+   "url": "img/naaldwijk-1954.jpg",
+   "titel": "Oude huizen in Naaldwijk, waar Cornelis en Alida in 1835 trouwden",
+   "jaar": "1954",
+   "plaats": "Naaldwijk, Westland",
+   "personen": [
+    "k32",
+    "k33",
+    "k64",
+    "k65",
+    "k66",
+    "k67"
+   ],
+   "bron": "Foto G.Th. Delemarre, Rijksdienst voor het Cultureel Erfgoed, CC BY-SA 4.0, verkleind",
+   "bronurl": "https://commons.wikimedia.org/wiki/File:Overzicht_-_Naaldwijk_-_20161414_-_RCE.jpg",
+   "achterop": ""
+  },
+  {
+   "id": "openbaar-berkel-en-rodenrijs",
+   "bestand": "berkel-en-rodenrijs.jpg",
+   "url": "img/berkel-en-rodenrijs.jpg",
+   "titel": "Berkel en Rodenrijs, de geboorteplaats van Ko van den Bulk",
+   "jaar": "2021",
+   "plaats": "Berkel en Rodenrijs",
+   "personen": [
+    "k5"
+   ],
+   "bron": "Foto Michielverbeek, CC BY-SA 4.0, verkleind",
+   "bronurl": "https://commons.wikimedia.org/wiki/File:Berkel_en_Rodenrijs,_vliet_langs_Noordeindeseweg_met_de_Sint_Petruskerk_op_de_achtergrond_IMG_0201_2021-08-05_11.54.jpg",
+   "achterop": ""
+  },
+  {
    "id": "openbaar-monster",
    "bestand": "monster-1927.jpg",
    "url": "img/monster-1927.jpg",
@@ -2975,7 +3079,7 @@ window.STAMBOOM = {
    "id": "openbaar-gemert-kasteel-1913",
    "bestand": "gemert-kasteel-1913.jpg",
    "url": "img/gemert-kasteel-1913.jpg",
-   "titel": "Poort van het kasteel van Gemert. De Van Zeelands uit Gemert zijn nog onzekere voorouders",
+   "titel": "Poort van het kasteel van Gemert. Dirk Joannes van Seelandt was hier schepen",
    "jaar": "1913",
    "plaats": "Gemert",
    "personen": [
