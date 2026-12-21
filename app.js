@@ -45,7 +45,7 @@ function voegSamen() {
 const naam = p => p.afgeschermd ? 'Afgeschermd' : [p.voornamen, p.achternaam].filter(Boolean).join(' ') || 'Naam onbekend';
 const jaar = d => (String(d ?? '').match(/\d{4}/) || [''])[0];
 const jaren = p => { const g = jaar(p.geb), o = jaar(p.ovl); return g || o ? `${/ca|ged/.test(p.geb || '') && g ? 'ca. ' : ''}${g || '?'}${o ? '–' + o : ''}` : ''; };
-const bewezen = p => p.afgeschermd || !(p.bronnen || []).length || p.bronnen.some(b => b.soort !== 'stamboom');
+const bewezen = p => p.afgeschermd || !(p.bronnen || []).length || p.bronnen.some(b => b.soort === 'akte' || b.soort === 'familie');
 // Zonder het vinkje stopt elke lijn bij de laatste persoon met een akte of eigen opgave.
 const ouder = (p, w) => { const o = p && P.get(p[w]); return o && (metOnbewezen || bewezen(o)) ? o : null; };
 const verborgen = (p, w) => { const o = p && P.get(p[w]); return !!o && !bewezen(o) && !metOnbewezen; };
@@ -164,7 +164,7 @@ dlg.addEventListener('click', e => {
   if (doe === 'download') { const f = fotos.find(x => x.id === id); bewaarBestand(f.blob, f.bestand); }
 });
 const plink = p => `<button class="link" data-doe="persoon" data-id="${esc(p.id)}">${esc(naam(p))}</button>${jaren(p) ? ` <span class="stil">${jaren(p)}</span>` : ''}${bewezen(p) ? '' : ' <span class="zonderakte">geen akte</span>'}`;
-const SOORT = { akte: 'Akte', familie: 'Familie', stamboom: 'Online stamboom' };
+const SOORT = { akte: 'Akte', familie: 'Familie', stamboom: 'Online stamboom', naslag: 'Naslagwerk' };
 const veiligeUrl = u => /^https?:\/\//i.test(u || '') ? u : '';
 
 function toonPersoon(id) {

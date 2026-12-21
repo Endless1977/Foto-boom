@@ -162,7 +162,8 @@ window.STAMBOOM = {
    "achternaam": "Müller",
    "geslacht": "v",
    "geb": "19-07-1900",
-   "notitie": "Haar geboorteplaats en ouders zijn nog niet gevonden.",
+   "gebplaats": "Woithal (nu Wojtal, Polen)",
+   "notitie": "De geboorteplaats is verteld door haar kleindochter, als Woital of Wojtal in Oost-Pruisen, tussen Königsberg en Danzig. Er bestaat een dorp waarvan beide spellingen voorkomen: Woithal, nu Wojtal bij Czersk in Polen. Het viel in 1900 onder de Kreis Berent in het Regierungsbezirk Danzig, dus West-Pruisen, en onder het Standesamt Grenzort. De geboorteakte moet dit nog bevestigen en noemt dan ook haar ouders.",
    "bronnen": [
     {
      "soort": "akte",
@@ -177,6 +178,11 @@ window.STAMBOOM = {
     {
      "soort": "familie",
      "tekst": "Verteld door familie, december 2026"
+    },
+    {
+     "soort": "naslag",
+     "tekst": "Plaats Woithal, Familienforschung in Westpreußen",
+     "url": "http://www.westpreussen.de/cms/ct/ortsverzeichnis/details.php?ID=7032"
     }
    ]
   },
