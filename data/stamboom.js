@@ -2251,7 +2251,7 @@ window.STAMBOOM = {
    "gebplaats": "Berkel en Rodenrijs",
    "ovl": "25-03-2016",
    "ovlplaats": "Venlo",
-   "notitie": "Oma van Joris. Haar geboorteakte staat nog niet in Open Archieven. Volgens het Gemeentearchief Venlo staat er een foto op haar bidprentje.\n\nHaar ouders zijn nog niet bewezen. Wat hier achter haar staat, is een vermoeden. In 1922 woonden er in Berkel veel gezinnen Van den Bulk. Eén echtpaar past goed bij haar namen: Jacobus Cornelis van den Bulk en Maria Bes. Zij trouwden daar op 4 juli 1919, kregen in oktober 1920 een zoon, en de moeder van Maria heette Jacoba. Dat is een aanwijzing en geen bewijs. Haar geboorteakte uit 1922 kan het uitwijzen.\n\nDe proefdruk van haar gedachtenisprentje noemt 26 maart 2016 als dag van overlijden, het Venlose archief 25 maart. Op 31 maart 2016 nam de familie afscheid in Venlo-Blerick.",
+   "notitie": "Oma van Joris. Haar geboorteakte staat nog niet in Open Archieven. Volgens het Gemeentearchief Venlo staat er een foto op haar bidprentje.\n\nHaar ouders zijn nog niet bewezen. Wat hier achter haar staat, is een vermoeden. In 1922 woonden er in Berkel veel gezinnen Van den Bulk. Eén echtpaar past goed bij haar namen: Jacobus Cornelis van den Bulk en Maria Bes. Zij trouwden daar op 4 juli 1919, kregen in oktober 1920 een zoon, en de moeder van Maria heette Jacoba. In de familie wordt verteld dat haar moeder waarschijnlijk Maria heette. Dat zijn aanwijzingen en geen bewijs. Haar geboorteakte uit 1922 kan het uitwijzen.\n\nDe proefdruk van haar gedachtenisprentje noemt 26 maart 2016 als dag van overlijden, het Venlose archief 25 maart. Op 31 maart 2016 nam de familie afscheid in Venlo-Blerick.",
    "bronnen": [
     {
      "soort": "familie",
@@ -3551,7 +3551,7 @@ window.STAMBOOM = {
      "plaats": "Berkel en Rodenrijs"
     }
    ],
-   "notitie": "Vermoedelijke vader van Ko.\n\nWat ervoor pleit: hij trouwde tweeënhalf jaar voor haar geboorte in haar geboorteplaats, en de moeder van zijn vrouw heette Jacoba. Samen met de naam van zijn vrouw Maria geeft dat Jacoba Maria.\n\nWat ontbreekt: een akte waarop Ko en hij samen staan. Er woonden in Berkel meer gezinnen Van den Bulk die in die jaren kinderen kregen.\n\nIn oktober 1920 kregen hij en Maria Bes een zoon, Johannes Jacobus.",
+   "notitie": "Vermoedelijke vader van Ko.\n\nWat ervoor pleit: hij trouwde tweeënhalf jaar voor haar geboorte in haar geboorteplaats, en de moeder van zijn vrouw heette Jacoba. Samen met de naam van zijn vrouw Maria geeft dat Jacoba Maria.\n\nIn de familie wordt verteld dat Ko's moeder waarschijnlijk Maria heette, dat het echtpaar in Berkel woonde en in de krant kwam omdat het zo lang getrouwd was, en dat haar vader rond Kerst in de jaren tachtig overleed. Op 4 juli 1979 zouden hij en Maria Bes zestig jaar getrouwd zijn geweest.\n\nIn december 2026 zijn dertien andere echtparen bekeken met een vader of bruidegom Van den Bulk, uit geboorteakten van oktober 1919 tot november 1920 en een huwelijk uit 1920 in Berkel. Bij geen van hen was de eerste voornaam van de vrouw Maria.\n\nWat ontbreekt: een akte waarop Ko en hij samen staan. Een echtpaar dat pas in 1921 trouwde, of ergens anders, kan gemist zijn.\n\nIn oktober 1920 kregen hij en Maria Bes een zoon, Johannes Jacobus.",
    "bronnen": [
     {
      "soort": "akte",
