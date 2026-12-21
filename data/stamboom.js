@@ -36,7 +36,7 @@ window.STAMBOOM = {
      "partner": "k7"
     }
    ],
-   "notitie": "Overleden; datum en plaats zijn nog niet bekend. Naam volgens eigen opgave. Geboortedatum van de gezinskaart van zijn ouders, waarop één Barend staat.",
+   "notitie": "Overleden; datum en plaats zijn nog niet bekend. Begraven in Ugchelen. Naam volgens eigen opgave. Geboortedatum van de gezinskaart van zijn ouders, waarop één Barend staat.",
    "bronnen": [
     {
      "soort": "familie",
@@ -57,7 +57,7 @@ window.STAMBOOM = {
    "geb": "14-02-1932",
    "vader": "k14",
    "moeder": "k15",
-   "notitie": "Overleden; datum en plaats zijn nog niet bekend. De geboorteakte is volgens de familie bij het archief in Rotterdam te vinden. In Open Archieven stond zij nog niet.",
+   "notitie": "Overleden; datum en plaats zijn nog niet bekend. Begraven in Ugchelen. De geboorteakte is volgens de familie bij het archief in Rotterdam te vinden. In Open Archieven stond zij nog niet.",
    "bronnen": [
     {
      "soort": "familie",
@@ -192,7 +192,7 @@ window.STAMBOOM = {
    "geslacht": "v",
    "geb": "19-07-1900",
    "gebplaats": "Woithal (nu Wojtal, Polen)",
-   "notitie": "Verteld door haar kleindochter: als kind woonde zij op het riddergoed (Rittergut) van Paul von Hindenburg, voluit Von Beneckendorff und von Hindenburg, waar haar vader knecht was. Alma noemde die naam zelf. Volgens haar kleindochter is het zeker om dit landgoed gegaan en bestaat het herenhuis niet meer.\n\nDat past bij het riddergoed Neudeck in de Kreis Rosenberg, nu Ogrodzieniec in Polen. Het was van de familie Von Hindenburg: eerst van Pauls broer Otto (overleden in 1908) en diens vrouw Lina, en vanaf 1927 van Paul zelf. Het herenhuis werd in 1945 in brand gestoken en rond 1950 gesloopt. Een akte of lijst waarop het gezin Müller in Neudeck voorkomt, is nog niet gevonden.\n\nDe geboorteplaats is ook door haar kleindochter verteld, als Woital of Wojtal in Oost-Pruisen, tussen Königsberg en Danzig. Er bestaat een dorp waarvan beide spellingen voorkomen: Woithal, nu Wojtal bij Czersk in Polen. Het viel in 1900 onder de Kreis Berent in het Regierungsbezirk Danzig, dus West-Pruisen, en onder het Standesamt Grenzort. De geboorteakte moet dit nog bevestigen en noemt dan ook haar ouders.",
+   "notitie": "Verteld door haar kleindochter: als kind woonde zij op het riddergoed (Rittergut) van Paul von Hindenburg, voluit Von Beneckendorff und von Hindenburg, waar haar vader knecht was. Alma noemde die naam zelf. Volgens haar kleindochter is het zeker om dit landgoed gegaan en bestaat het herenhuis niet meer.\n\nDat past bij het riddergoed Neudeck in de Kreis Rosenberg, nu Ogrodzieniec in Polen. Het was van de familie Von Hindenburg: eerst van Pauls broer Otto (overleden in 1908) en diens vrouw Lina, en vanaf 1927 van Paul zelf. Het herenhuis werd in 1945 in brand gestoken en rond 1950 gesloopt. Een akte of lijst waarop het gezin Müller in Neudeck voorkomt, is nog niet gevonden.\n\nAlma vertelde dat het gezin op het goed zonder loon werkte. Ze kregen wel onderdak en verbouwden hun eigen groente. Haar eerste schoenen kreeg ze toen ze 13 was. Rond 1913 of 1914 trok ze met haar moeder en haar broers Gustaf en Adrian weg, in de winter over een bevroren rivier: de Weichsel of de Oder. Ze vestigden zich in het Ruhrgebied, in de buurt van Wuppertal, omdat daar werk was. Gustaf woonde in Vohwinkel bij Wuppertal. Adrian werkte bij het spoor en kwam jong om het leven bij een treinongeluk.\n\nIn de Tweede Wereldoorlog woonde zij als Duitse in Rotterdam. Haar man en haar oudste zoon moesten weg voor de Arbeitseinsatz, en er was honger. Op haar gehuurde etagewoning met één koudwaterkraan was ze trots. Ze is ongeveer 89 jaar geworden.\n\nDe geboorteplaats is ook door haar kleindochter verteld, als Woital of Wojtal in Oost-Pruisen, tussen Königsberg en Danzig. Er bestaat een dorp waarvan beide spellingen voorkomen: Woithal, nu Wojtal bij Czersk in Polen. Het viel in 1900 onder de Kreis Berent in het Regierungsbezirk Danzig, dus West-Pruisen, en onder het Standesamt Grenzort. De geboorteakte moet dit nog bevestigen en noemt dan ook haar ouders.",
    "bronnen": [
     {
      "soort": "akte",
@@ -764,7 +764,7 @@ window.STAMBOOM = {
    "geb": "ca. 1790",
    "ovl": "30-08-1848",
    "ovlplaats": "Den Haag",
-   "beroep": "Bediende",
+   "beroep": "Schoenmaker, later bediende",
    "vader": "k192",
    "moeder": "k193",
    "huwelijken": [
@@ -772,12 +772,17 @@ window.STAMBOOM = {
      "partner": "k97"
     }
    ],
-   "notitie": "Zijn overlijdensakte noemt 58 jaar. Online stambomen geven 7 februari of 7 september 1790 als geboorte of doop; bij 58 jaar past alleen februari. Het doopboek moet dit bevestigen. Diezelfde stambomen noemen schoenmaker als beroep en een huwelijk op 30 juni 1813.",
+   "notitie": "Zijn overlijdensakte noemt 58 jaar. Online stambomen geven 7 februari of 7 september 1790 als geboorte of doop; bij 58 jaar past alleen februari. Het doopboek moet dit bevestigen. Diezelfde stambomen noemen een huwelijk op 30 juni 1813.",
    "bronnen": [
     {
      "soort": "akte",
      "tekst": "Overlijden Den Haag 30-08-1848, akte 1390",
      "url": "https://www.openarchieven.nl/hga:5190CF31-AE57-4BCF-8861-DAE3AA5775A4"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Geboorteakte zoon 13-10-1823",
+     "url": "https://www.openarchieven.nl/hga:743DD257-8F15-4ACA-B6BB-4EE4433EFFB6"
     },
     {
      "soort": "akte",
@@ -1565,29 +1570,44 @@ window.STAMBOOM = {
   },
   {
    "id": "b31",
-   "voornamen": "Frans",
+   "voornamen": "Franciscus Bernardus",
    "achternaam": "van Zeeland",
    "geslacht": "m",
-   "geb": "1959",
+   "roepnaam": "Frans",
+   "geb": "27-12-1959",
+   "gebplaats": "Den Haag",
+   "ovl": "28-11-2020",
+   "ovlplaats": "Hengelo",
    "vader": "k6",
    "moeder": "k7",
-   "notitie": "Overleden; de volledige gegevens ontbreken nog.",
+   "notitie": "Zijn as is op 5 januari 2021 bijgezet in het graf van zijn ouders in Ugchelen.",
    "bronnen": [
     {
+     "soort": "akte",
+     "tekst": "Officieel document uit 2021, in familiebezit"
+    },
+    {
      "soort": "familie",
-     "tekst": "Eigen opgave, december 2026"
+     "tekst": "Verteld door familie, december 2026"
     }
    ]
   },
   {
    "id": "b32",
-   "voornamen": "Peter",
+   "voornamen": "Petrus Josephus",
    "achternaam": "van Zeeland",
    "geslacht": "m",
+   "roepnaam": "Peter",
+   "geb": "1956",
+   "ovl": "2017",
    "vader": "k6",
    "moeder": "k7",
-   "notitie": "Overleden; de volledige gegevens ontbreken nog.",
+   "notitie": "Overleden in de eerste helft van 2017; de precieze datum ontbreekt nog. Maakte een gedigitaliseerd familiealbum.",
    "bronnen": [
+    {
+     "soort": "familie",
+     "tekst": "Verteld door familie, december 2026"
+    },
     {
      "soort": "familie",
      "tekst": "Eigen opgave, december 2026"
