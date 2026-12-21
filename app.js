@@ -112,7 +112,7 @@ function tekenWaaier() {
       + (p && g === 5 && (ouder(p, 'vader') || ouder(p, 'moeder')) ? `<circle class="meer" cx="${punt(r2 - 9, m).split(' ')[0]}" cy="${punt(r2 - 9, m).split(' ')[1]}" r="4.5"/>` : '') + '</g>';
   }));
   s.innerHTML = h;
-  const v = ['vader', 'moeder'], leg = vakken[2].map((p, i) => p ? `<li><i style="background:${TINT[i]}"></i>${esc(p.achternaam || 'Afgeschermd')}</li>` : '').join('');
+  const v = ['vader', 'moeder'], leg = vakken[2].map((p, i) => p ? `<li><i style="background:${TINT[i]}"></i>${esc(p.achternaam || naam(p))}</li>` : '').join('');
   $('#legenda').innerHTML = leg + '<li>Leeg vak: voorouder nog niet gevonden. Klik om toe te voegen.</li><li>Zwarte stip: deze lijn gaat verder terug. Klik en kies "Zet in het midden".</li>'
     + (metOnbewezen ? '<li>Lichte kleur met stippellijn: zonder akte of onzeker.</li>' : '');
 }
