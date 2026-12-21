@@ -222,6 +222,11 @@ window.STAMBOOM = {
      "soort": "naslag",
      "tekst": "Rittergut Neudeck, Meyers Gazetteer",
      "url": "https://www.meyersgaz.org/place/20260025"
+    },
+    {
+     "soort": "naslag",
+     "tekst": "Neudeck in woord en beeld, met foto's van het oude Gutshaus",
+     "url": "http://www.aefl.de/ordld/Neudeck/neudeck1/neudeck_1.htm"
     }
    ]
   },
@@ -1933,6 +1938,19 @@ window.STAMBOOM = {
     "k15"
    ],
    "bron": "Lithografie uit de verzameling van Alexander Duncker, rechtenvrij",
+   "achterop": ""
+  },
+  {
+   "id": "openbaar-neudeck-1928",
+   "bestand": "neudeck-1928.jpg",
+   "url": "img/neudeck-1928.jpg",
+   "titel": "Neudeck na de verbouwing, toen Alma er al weg was",
+   "jaar": "1928",
+   "plaats": "Neudeck (nu Ogrodzieniec, Polen)",
+   "personen": [
+    "k15"
+   ],
+   "bron": "Oude ansichtkaart, foto Sendker, volgens Wikimedia Commons rechtenvrij",
    "achterop": ""
   }
  ]
