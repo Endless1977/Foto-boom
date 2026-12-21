@@ -27,7 +27,9 @@ const DB = {
 
 /* ---------- toestand ---------- */
 let eigen = new Map(), P = new Map(), fotos = [], taken = [];
-let midden = STAMBOOM.start, metOnbewezen = true;
+// Een zip kan zeggen vanuit wie de stamboom wordt bekeken.
+let begin = STAMBOOM.start; try { begin = localStorage.begin || begin; } catch {}
+let midden = begin, metOnbewezen = true;
 
 async function laad() {
   try {
@@ -46,7 +48,8 @@ function voegSamen() {
     if (o && !p.weg && !p.gewijzigd) { P.set(p.id, o.afgeschermd ? { ...p, vader: p.vader || o.vader, moeder: p.moeder || o.moeder } : o); continue; }
     p.weg ? P.delete(p.id) : P.set(p.id, p);
   }
-  if (!P.has(midden)) midden = STAMBOOM.start;
+  if (!P.has(begin)) begin = STAMBOOM.start;
+  if (!P.has(midden)) midden = begin;
 }
 
 const naam = p => p.schakel || p.afgeschermd ? p.schakel || 'Afgeschermd' : [p.voornamen, p.achternaam].filter(Boolean).join(' ') || 'Naam onbekend';
@@ -152,7 +155,7 @@ $('#lijnen').addEventListener('click', e => { const b = e.target.closest('[data-
 /* ---------- families: nakomelingen ---------- */
 let stamouder = 'k8'; try { stamouder = localStorage.stam || stamouder; } catch {}
 function tekenFamilies() {
-  const keus = [['k8', 'Zuijdervliet en Lips'], ['k12', 'Van Zeeland en Vogel'], ['k14', 'Ivens en Müller'], ['k30', 'Müller en Althaus']].filter(([i]) => P.has(i));
+  const keus = [['k8', 'Zuijdervliet en Lips'], ['k4', 'Zuijdervliet en Van den Bulk'], ['k12', 'Van Zeeland en Vogel'], ['k14', 'Ivens en Müller'], ['k30', 'Müller en Althaus']].filter(([i]) => P.has(i));
   let aantal = 0, dicht = 0;
   const tak = (p, pad) => {
     const ps = [...partners(p)].map(([q]) => P.get(q)), ks = pad.includes(p.id) ? [] : kinderen(p); aantal++; if (p.afgeschermd) dicht++;
@@ -297,7 +300,7 @@ async function voegFotos(lijst) {
 let albumUrls = [];
 // Verdeelt iedereen over de kant van vader (v) en de kant van moeder (m), gezien vanaf het startpunt van de boom.
 function kanten() {
-  const uit = new Map(), start = P.get(STAMBOOM.start), zet = (id, k) => { const o = uit.get(id) || new Set(), n = o.size; [...k].forEach(x => o.add(x)); uit.set(id, o); return o.size > n; };
+  const uit = new Map(), start = P.get(begin), zet = (id, k) => { const o = uit.get(id) || new Set(), n = o.size; [...k].forEach(x => o.add(x)); uit.set(id, o); return o.size > n; };
   const omhoog = (id, k) => { while (id && P.has(id) && !uit.get(id)?.has(k)) { zet(id, k); omhoog(P.get(id).moeder, k); id = P.get(id).vader; } };
   omhoog(start?.vader, 'v'); omhoog(start?.moeder, 'm');
   const voor = new Set(uit.keys());
@@ -308,17 +311,21 @@ function kanten() {
   }
   return uit;
 }
-const ALBUMDELEN = [['v', 'Zuijdervliet, de kant van vader'], ['m', 'Van Zeeland, de kant van moeder'], ['vm', 'Beide kanten'], ['', 'Nog niet ingedeeld']];
+function kantnaam(k) {
+  if (begin === STAMBOOM.start) return k === 'v' ? 'Zuijdervliet' : 'Van Zeeland';
+  const a = P.get(P.get(begin)?.[k === 'v' ? 'vader' : 'moeder'])?.achternaam || 'Familie'; return a[0].toUpperCase() + a.slice(1);
+}
+const albumdelen = () => [['v', `${kantnaam('v')}, de kant van vader`], ['m', `${kantnaam('m')}, de kant van moeder`], ['vm', 'Beide kanten'], ['', begin === STAMBOOM.start ? 'Nog niet ingedeeld' : 'Andere families op deze site']];
 function tekenFotos() {
   const k = $('#fotoFilter').value, inFoto = new Set(fotos.flatMap(f => f.personen || []));
-  $('#fotoFilter').innerHTML = `<option value="">Alle foto's</option><option value="=v"${k === '=v' ? ' selected' : ''}>Alleen Zuijdervliet</option><option value="=m"${k === '=m' ? ' selected' : ''}>Alleen Van Zeeland</option><option value="-"${k === '-' ? ' selected' : ''}>Nog zonder namen</option>` + [...inFoto].map(i => P.get(i)).filter(Boolean).sort((a, b) => naam(a).localeCompare(naam(b), 'nl')).map(p => `<option value="${esc(p.id)}"${k === p.id ? ' selected' : ''}>${esc(naam(p))}</option>`).join('');
+  $('#fotoFilter').innerHTML = `<option value="">Alle foto's</option><option value="=v"${k === '=v' ? ' selected' : ''}>Alleen ${esc(kantnaam('v'))}</option><option value="=m"${k === '=m' ? ' selected' : ''}>Alleen ${esc(kantnaam('m'))}</option><option value="-"${k === '-' ? ' selected' : ''}>Nog zonder namen</option>` + [...inFoto].map(i => P.get(i)).filter(Boolean).sort((a, b) => naam(a).localeCompare(naam(b), 'nl')).map(p => `<option value="${esc(p.id)}"${k === p.id ? ' selected' : ''}>${esc(naam(p))}</option>`).join('');
   const kant = kanten(), deel = f => { const d = new Set((f.personen || []).flatMap(i => [...(kant.get(i) || [])])); return (d.has('v') ? 'v' : '') + (d.has('m') ? 'm' : ''); };
   const l = fotos.filter(f => !k || (k[0] === '=' ? deel(f).includes(k[1]) : k === '-' ? !(f.personen || []).length : (f.personen || []).includes(k))).sort((a, b) => (jaar(a.jaar) || '9999').localeCompare(jaar(b.jaar) || '9999'));
   albumUrls.forEach(URL.revokeObjectURL); albumUrls = [];
   const figuur = f => { const u = f.url || URL.createObjectURL(f.klein); if (!f.url) albumUrls.push(u);
     const wie = (f.personen || []).map(i => P.get(i)).filter(Boolean).map(naam).join(', ');
     return `<figure><button data-id="${esc(f.id)}"><img loading="lazy" src="${u}" alt="${esc(f.titel || wie || f.bestand)}"><figcaption><b>${esc(f.titel || wie || 'Nog geen bijschrift')}</b><br>${esc([f.jaar, f.plaats].filter(Boolean).join(', '))}</figcaption></button></figure>`; };
-  $('#album').innerHTML = l.length ? ALBUMDELEN.map(([d, kop]) => { const r = l.filter(f => deel(f) === d); return r.length ? `<h3>${kop}<span>${r.length} ${r.length === 1 ? 'foto' : "foto's"}</span></h3>${r.map(figuur).join('')}` : ''; }).join('')
+  $('#album').innerHTML = l.length ? albumdelen().map(([d, kop]) => { const r = l.filter(f => deel(f) === d); return r.length ? `<h3>${kop}<span>${r.length} ${r.length === 1 ? 'foto' : "foto's"}</span></h3>${r.map(figuur).join('')}` : ''; }).join('')
     : `<p class="leegte">${fotos.length ? 'Geen foto\'s bij deze keuze.' : 'Sleep foto\'s hierheen of kies Foto\'s toevoegen. Daarna zet je erbij wie erop staat.'}</p>`;
 }
 $('#album').addEventListener('click', e => { const b = e.target.closest('[data-id]'); if (b) toonFoto(b.dataset.id); });
@@ -373,7 +380,7 @@ $('#bewaar').onclick = async e => {
   e.target.disabled = true;
   try {
     const mijn = eigenFotos(), lijst = mijn.map(({ blob, klein, ...f }) => ({ ...f, type: blob.type, pad: `fotos/${f.id}-${f.bestand.replace(/[^\w.\-]+/g, '_')}` }));
-    const j = { type: 'familiearchief', versie: 1, uitgave: uitgave(), gemaakt: vandaag(), personen: [...eigen.values()], taken, fotos: lijst };
+    const j = { type: 'familiearchief', versie: 1, uitgave: uitgave(), stam: stamouder, begin, gemaakt: vandaag(), personen: [...eigen.values()], taken, fotos: lijst };
     bewaarBestand(await Zip.maak([{ naam: 'archief.json', blob: new Blob([JSON.stringify(j, null, 1)]) }, ...lijst.map((f, i) => ({ naam: f.pad, blob: mijn[i].blob }))]), `familiearchief-${vandaag()}.zip`);
   } catch (x) { alert(x.message); }
   e.target.disabled = false;
@@ -390,7 +397,8 @@ $('#open').onchange = $('#openBegin').onchange = async e => {
     const fs = []; let mis = 0;
     for (const { pad, type, ...x } of j.fotos || []) { const b = zip?.get(pad); if (!b) { mis++; continue; } const blob = new Blob([await b.arrayBuffer()], { type }); fs.push({ ...x, blob, klein: await verklein(blob) }); }
     if (!(await bewaar('personen', ps) && await bewaar('taken', j.taken || []) && await bewaar('fotos', fs))) return;
-    try { localStorage.uitgave = j.uitgave || ''; if (j.stam) localStorage.stam = j.stam; } catch {}
+    try { localStorage.uitgave = j.uitgave || ''; if (j.stam) localStorage.stam = j.stam; if (j.begin) localStorage.begin = j.begin; } catch {}
+    if (j.begin) begin = midden = j.begin;
     if (j.stam) stamouder = j.stam;
     await laad(); teken(); meld(`Geopend: ${ps.length} personen, ${fs.length} foto's en ${(j.taken || []).length} zoekvragen.${mis ? ` ${mis} foto's ontbraken in de zip.` : ''}`);
     if (location.hash === '#begin') { location.hash = 'families'; scrollTo(0, 0); }
@@ -398,7 +406,7 @@ $('#open').onchange = $('#openBegin').onchange = async e => {
 };
 $('#wis').onclick = async () => {
   if (!confirm('Alle eigen gegevens en foto\'s van dit apparaat wissen? Dit kan niet ongedaan worden gemaakt. Heb je een zip opgeslagen?')) return;
-  await Promise.all(['personen', 'fotos', 'taken'].map(v => DB.leeg(v))); await laad(); teken(); meld('Alles van dit apparaat is gewist.');
+  await Promise.all(['personen', 'fotos', 'taken'].map(v => DB.leeg(v))); try { ['uitgave', 'stam', 'begin'].forEach(k => localStorage.removeItem(k)); } catch {} begin = midden = STAMBOOM.start; stamouder = 'k8'; await laad(); teken(); meld('Alles van dit apparaat is gewist.');
 };
 $('#gedcom').onclick = () => {
   const M = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'];
@@ -429,7 +437,7 @@ $('#gedcom').onclick = () => {
 function teken() {
   const m = P.get(midden);
   $('#waaierTitel').textContent = m.afgeschermd ? 'Voorouders' : `Voorouders van ${naam(m)}`;
-  $('#terug').hidden = midden === STAMBOOM.start;
+  $('#terug').hidden = midden === begin;
   $('#namen').innerHTML = [...P.values()].filter(p => !p.afgeschermd).map(p => `<option value="${esc(naam(p) + (jaren(p) ? ` (${jaren(p)})` : ''))}">`).join('');
   tekenWaaier(); tekenLijnen(); tekenFamilies(); tekenLijst(); tekenFotos(); tekenZoek(); stand();
 }
@@ -443,7 +451,7 @@ function tab(n) {
 document.querySelector('nav').addEventListener('click', e => { const t = e.target.dataset.tab; if (t) location.hash = t; });
 addEventListener('hashchange', () => tab(location.hash.slice(1)));
 $('#tab-lijst').addEventListener('click', e => { const b = e.target.closest('[data-id]'); if (b) toonPersoon(b.dataset.id); });
-$('#terug').onclick = () => { midden = STAMBOOM.start; teken(); };
+$('#terug').onclick = () => { midden = begin; teken(); };
 $('#onbewezen').onchange = e => { metOnbewezen = e.target.checked; teken(); };
 $('#zoekNaam').addEventListener('change', e => {
   const t = e.target.value.trim().toLowerCase(); if (!t) return;
