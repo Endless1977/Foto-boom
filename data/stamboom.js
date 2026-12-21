@@ -133,7 +133,7 @@ window.STAMBOOM = {
      "partner": "k15"
     }
    ],
-   "notitie": "Verteld door zijn kleindochter: hij kwam uit Paal, in de gemeente Graauw. Eerst was hij schipper in Zeeland, samen met zijn broer. Later voer hij als schipper op de grote rijnaak Bamberg.\n\nHij woonde met zijn vrouw in het achterschip, bij de stuurbrug. In het voorschip woonden de knecht en diens vrouw. Er waren drie rijnaken van dezelfde maatschappij, vernoemd naar grote steden: Bamberg, Würzburg en een derde waarvan de naam nog ontbreekt.",
+   "notitie": "Verteld door zijn kleindochter: hij kwam uit Paal, in de gemeente Graauw. Eerst was hij schipper in Zeeland, samen met zijn broer. Later voer hij als schipper op de grote rijnaak Bamberg, heen en weer tussen Rotterdam en Basel.\n\nHij woonde met zijn vrouw in het achterschip, bij de stuurbrug. In het voorschip woonden de knecht en diens vrouw. De kinderen bleven aan boord tot ze 7 jaar waren. Daarna gingen ze in Nederland naar school en woonden ze op een schippersinternaat.\n\nEr waren drie rijnaken van dezelfde maatschappij, vernoemd naar grote steden: Bamberg, Würzburg en een derde waarvan de naam nog ontbreekt.",
    "bronnen": [
     {
      "soort": "akte",
