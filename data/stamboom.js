@@ -2241,7 +2241,7 @@ window.STAMBOOM = {
    "gebplaats": "Berkel en Rodenrijs",
    "ovl": "25-03-2016",
    "ovlplaats": "Venlo",
-   "notitie": "Oma van Joris. Haar geboorteakte staat nog niet in Open Archieven. Volgens het Gemeentearchief Venlo staat er een foto op haar bidprentje.\n\nHaar ouders zijn nog niet bewezen. In 1922 woonden er in Berkel veel gezinnen Van den Bulk. Eén echtpaar past goed bij haar namen: Jacobus Cornelis van den Bulk en Maria Bes. Zij trouwden daar op 4 juli 1919, kregen in oktober 1920 een zoon, en de moeder van Maria heette Jacoba. Dat is een aanwijzing en geen bewijs. Haar geboorteakte uit 1922 kan het uitwijzen.\n\nDe proefdruk van haar gedachtenisprentje noemt 26 maart 2016 als dag van overlijden, het Venlose archief 25 maart. Op 31 maart 2016 nam de familie afscheid in Venlo-Blerick.",
+   "notitie": "Oma van Joris. Haar geboorteakte staat nog niet in Open Archieven. Volgens het Gemeentearchief Venlo staat er een foto op haar bidprentje.\n\nHaar ouders zijn nog niet bewezen. Wat hier achter haar staat, is een vermoeden. In 1922 woonden er in Berkel veel gezinnen Van den Bulk. Eén echtpaar past goed bij haar namen: Jacobus Cornelis van den Bulk en Maria Bes. Zij trouwden daar op 4 juli 1919, kregen in oktober 1920 een zoon, en de moeder van Maria heette Jacoba. Dat is een aanwijzing en geen bewijs. Haar geboorteakte uit 1922 kan het uitwijzen.\n\nDe proefdruk van haar gedachtenisprentje noemt 26 maart 2016 als dag van overlijden, het Venlose archief 25 maart. Op 31 maart 2016 nam de familie afscheid in Venlo-Blerick.",
    "bronnen": [
     {
      "soort": "familie",
@@ -2261,7 +2261,10 @@ window.STAMBOOM = {
      "soort": "stamboom",
      "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
     }
-   ]
+   ],
+   "ouderTwijfel": true,
+   "vader": "k10",
+   "moeder": "k11"
   },
   {
    "id": "k8",
@@ -3518,6 +3521,226 @@ window.STAMBOOM = {
     {
      "soort": "stamboom",
      "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "voornamen": "Jacobus Cornelis",
+   "achternaam": "van den Bulk",
+   "geslacht": "m",
+   "koppeling": "k5",
+   "geb": "ca. 1893",
+   "gebplaats": "Berkel en Rodenrijs",
+   "vader": "k20",
+   "moeder": "k21",
+   "huwelijken": [
+    {
+     "partner": "k11",
+     "datum": "04-07-1919",
+     "plaats": "Berkel en Rodenrijs"
+    }
+   ],
+   "notitie": "Vermoedelijke vader van Ko.\n\nWat ervoor pleit: hij trouwde tweeënhalf jaar voor haar geboorte in haar geboorteplaats, en de moeder van zijn vrouw heette Jacoba. Samen met de naam van zijn vrouw Maria geeft dat Jacoba Maria.\n\nWat ontbreekt: een akte waarop Ko en hij samen staan. Er woonden in Berkel meer gezinnen Van den Bulk die in die jaren kinderen kregen.\n\nIn oktober 1920 kregen hij en Maria Bes een zoon, Johannes Jacobus.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Berkel en Rodenrijs 04-07-1919, akte 7",
+     "url": "https://www.openarchieven.nl/srt:92428A3F-17AE-4507-BDF4-F2914F2D43AE"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Geboorte Berkel en Rodenrijs 14-10-1920, akte 98 (Johannes Jacobus)",
+     "url": "https://www.openarchieven.nl/srt:A71D1728-8075-4401-A593-1C866764A992"
+    }
+   ]
+  },
+  {
+   "id": "k11",
+   "voornamen": "Maria",
+   "achternaam": "Bes",
+   "geslacht": "v",
+   "koppeling": "k5",
+   "geb": "03-04-1896",
+   "gebplaats": "Bergschenhoek",
+   "vader": "k22",
+   "moeder": "k23",
+   "notitie": "Vermoedelijke moeder van Ko. De trouwakte noemt haar 23 jaar. De geboortedag komt uit een online reconstructie van gezinnen in Zuid-Holland.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Berkel en Rodenrijs 04-07-1919, akte 7",
+     "url": "https://www.openarchieven.nl/srt:92428A3F-17AE-4507-BDF4-F2914F2D43AE"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Bevolkingsreconstructie Zuid-Holland, gezin Bes en Van der Sman",
+     "url": "https://genealogie.voorouder.nl/familygroup.php?familyID=F163749&tree=voorouders"
+    }
+   ]
+  },
+  {
+   "id": "k20",
+   "voornamen": "Johannes",
+   "achternaam": "van den Bulk",
+   "geslacht": "m",
+   "koppeling": "k5",
+   "geb": "29-09-1848",
+   "gebplaats": "Berkel en Rodenrijs",
+   "ovl": "06-10-1931",
+   "ovlplaats": "Berkel en Rodenrijs",
+   "vader": "k40",
+   "moeder": "k41",
+   "huwelijken": [
+    {
+     "partner": "k21",
+     "datum": "14-06-1873",
+     "plaats": "Berkel en Rodenrijs"
+    }
+   ],
+   "notitie": "De trouwakte van 1919 noemt hem en Maria Emons als ouders van Jacobus Cornelis. Zijn data komen uit een online stamboom.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Berkel en Rodenrijs 04-07-1919, akte 7",
+     "url": "https://www.openarchieven.nl/srt:92428A3F-17AE-4507-BDF4-F2914F2D43AE"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Stamboom Van den Berg/Van der Werf",
+     "url": "https://www.genealogieonline.nl/stamboom-van-den-berg-van-der-werf/R2247.php"
+    }
+   ]
+  },
+  {
+   "id": "k21",
+   "voornamen": "Maria",
+   "achternaam": "Emons",
+   "geslacht": "v",
+   "koppeling": "k5",
+   "geb": "1849",
+   "ovl": "1935",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Berkel en Rodenrijs 04-07-1919, akte 7",
+     "url": "https://www.openarchieven.nl/srt:92428A3F-17AE-4507-BDF4-F2914F2D43AE"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Stamboom Van den Berg/Van der Werf",
+     "url": "https://www.genealogieonline.nl/stamboom-van-den-berg-van-der-werf/R2247.php"
+    }
+   ]
+  },
+  {
+   "id": "k22",
+   "voornamen": "Johannes",
+   "achternaam": "Bes",
+   "geslacht": "m",
+   "koppeling": "k5",
+   "huwelijken": [
+    {
+     "partner": "k23",
+     "datum": "13-11-1889"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Berkel en Rodenrijs 04-07-1919, akte 7",
+     "url": "https://www.openarchieven.nl/srt:92428A3F-17AE-4507-BDF4-F2914F2D43AE"
+    }
+   ]
+  },
+  {
+   "id": "k23",
+   "voornamen": "Jacoba",
+   "achternaam": "van der Sman",
+   "geslacht": "v",
+   "koppeling": "k5",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Berkel en Rodenrijs 04-07-1919, akte 7",
+     "url": "https://www.openarchieven.nl/srt:92428A3F-17AE-4507-BDF4-F2914F2D43AE"
+    }
+   ]
+  },
+  {
+   "id": "k40",
+   "voornamen": "Johannes",
+   "achternaam": "van den Bulk",
+   "geslacht": "m",
+   "koppeling": "k5",
+   "geb": "26-12-1819",
+   "gebplaats": "Berkel en Rodenrijs",
+   "ovl": "30-12-1904",
+   "ovlplaats": "Berkel en Rodenrijs",
+   "vader": "k80",
+   "moeder": "k81",
+   "huwelijken": [
+    {
+     "partner": "k41"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Stamboom Van den Berg/Van der Werf",
+     "url": "https://www.genealogieonline.nl/stamboom-van-den-berg-van-der-werf/R2247.php"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Stamboom Wim en Annelies de Leede",
+     "url": "https://www.genealogieonline.nl/en/stamboom-de-leede/I14613.php"
+    }
+   ]
+  },
+  {
+   "id": "k41",
+   "voornamen": "Martijntje",
+   "achternaam": "Hogervorst",
+   "geslacht": "v",
+   "koppeling": "k5",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Stamboom Van den Berg/Van der Werf",
+     "url": "https://www.genealogieonline.nl/stamboom-van-den-berg-van-der-werf/R2247.php"
+    }
+   ]
+  },
+  {
+   "id": "k80",
+   "voornamen": "Machiel",
+   "achternaam": "van den Bulk",
+   "geslacht": "m",
+   "koppeling": "k5",
+   "huwelijken": [
+    {
+     "partner": "k81"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Stamboom Wim en Annelies de Leede",
+     "url": "https://www.genealogieonline.nl/en/stamboom-de-leede/I14613.php"
+    }
+   ]
+  },
+  {
+   "id": "k81",
+   "voornamen": "Maria",
+   "achternaam": "Tetteroo",
+   "geslacht": "v",
+   "koppeling": "k5",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Stamboom Wim en Annelies de Leede",
+     "url": "https://www.genealogieonline.nl/en/stamboom-de-leede/I14613.php"
     }
    ]
   }
