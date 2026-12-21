@@ -1,0 +1,1520 @@
+// Openbare gegevens: alleen mensen die zijn overleden of ruim 100 jaar geleden zijn geboren.
+// De rest staat hier als "afgeschermd". Hun namen komen uit het privébestand, dat nooit in deze repo hoort.
+window.STAMBOOM = {
+ "start": "k1",
+ "personen": [
+  {
+   "id": "k1",
+   "geslacht": "m",
+   "afgeschermd": true,
+   "vader": "k2",
+   "moeder": "k3"
+  },
+  {
+   "id": "k2",
+   "geslacht": "m",
+   "afgeschermd": true
+  },
+  {
+   "id": "k3",
+   "geslacht": "v",
+   "afgeschermd": true,
+   "vader": "k6",
+   "moeder": "k7"
+  },
+  {
+   "id": "k6",
+   "geslacht": "m",
+   "afgeschermd": true,
+   "vader": "k12",
+   "moeder": "k13"
+  },
+  {
+   "id": "k7",
+   "geslacht": "v",
+   "afgeschermd": true,
+   "vader": "k14",
+   "moeder": "k15"
+  },
+  {
+   "id": "k12",
+   "voornamen": "Wilhelmus Hendricus",
+   "achternaam": "van Zeeland",
+   "geslacht": "m",
+   "geb": "30-01-1897",
+   "gebplaats": "Den Haag",
+   "ovl": "21-11-1954",
+   "ovlplaats": "Den Haag",
+   "beroep": "Brievenbesteller, later rijksambtenaar",
+   "vader": "k24",
+   "moeder": "k25",
+   "huwelijken": [
+    {
+     "partner": "k13",
+     "datum": "17-09-1919",
+     "plaats": "Den Haag"
+    }
+   ],
+   "notitie": "In de familie werd 56 jaar als leeftijd genoemd; de overlijdensakte zegt 57. Aktes spellen Hendricus en Hendrikus door elkaar.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Geboorte Den Haag, akte 460",
+     "url": "https://www.openarchieven.nl/hga:1CF3C9B6-7ADF-40A0-ABC9-EF189D54E282"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Den Haag 17-09-1919, akte A1234",
+     "url": "https://www.openarchieven.nl/hga:887962C5-6CB1-40A9-8478-3A6EB9B69657"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Gezinskaart Den Haag, vanaf 1913",
+     "url": "https://www.openarchieven.nl/hga:57481267-C4E6-494C-A6D3-08E25AF58236"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Den Haag, akte A2251",
+     "url": "https://www.openarchieven.nl/hga:08823C6F-67C0-4B20-887C-CD944DA16B31"
+    },
+    {
+     "soort": "familie",
+     "tekst": "Verteld door familie, december 2026"
+    }
+   ]
+  },
+  {
+   "id": "k13",
+   "voornamen": "Margaretha",
+   "achternaam": "Vogel",
+   "geslacht": "v",
+   "roepnaam": "Goo",
+   "geb": "06-05-1897",
+   "gebplaats": "Den Haag",
+   "vader": "k26",
+   "moeder": "k27",
+   "notitie": "De familie noemde 1898 als geboortejaar; de gezinskaart geeft 6 mei 1897. In de trouwakte van haar ouders uit 1900 staat zij als kind vermeld.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Gezinskaart Den Haag, vanaf 1913",
+     "url": "https://www.openarchieven.nl/hga:57481267-C4E6-494C-A6D3-08E25AF58236"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Den Haag 17-09-1919, akte A1234",
+     "url": "https://www.openarchieven.nl/hga:887962C5-6CB1-40A9-8478-3A6EB9B69657"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Den Haag 31-01-1900, akte 133",
+     "url": "https://www.openarchieven.nl/hga:15B5D661-E4B2-443F-9E9D-08C121BA7D64"
+    },
+    {
+     "soort": "familie",
+     "tekst": "Verteld door familie, december 2026"
+    }
+   ]
+  },
+  {
+   "id": "k14",
+   "voornamen": "Petrus Josephus",
+   "achternaam": "Ivens",
+   "geslacht": "m",
+   "geb": "22-02-1895",
+   "gebplaats": "Graauw en Langendam",
+   "ovl": "11-07-1965",
+   "ovlplaats": "Rotterdam",
+   "vader": "k28",
+   "moeder": "k29",
+   "huwelijken": [
+    {
+     "partner": "k15"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Geboorte Graauw, akte 9",
+     "url": "https://www.openarchieven.nl/zar:1F849975-FB96-4C11-8DDD-1BB76DDCFFD3"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Gezinskaart Rotterdam, 1880-1940",
+     "url": "https://www.openarchieven.nl/srt:DB09C52B-1584-461F-9714-931DEB16460B"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Rotterdam 11-07-1965, akte 1773",
+     "url": "https://www.openarchieven.nl/srt:81830723-5541-49F3-AF84-0D3C318E76E8"
+    },
+    {
+     "soort": "familie",
+     "tekst": "Verteld door familie, december 2026"
+    }
+   ]
+  },
+  {
+   "id": "k15",
+   "voornamen": "Alma Henriette",
+   "achternaam": "Müller",
+   "geslacht": "v",
+   "geb": "19-07-1900",
+   "notitie": "Haar geboorteplaats en ouders zijn nog niet gevonden.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Gezinskaart Rotterdam, 1880-1940",
+     "url": "https://www.openarchieven.nl/srt:DB09C52B-1584-461F-9714-931DEB16460B"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Rotterdam 11-07-1965, akte 1773",
+     "url": "https://www.openarchieven.nl/srt:81830723-5541-49F3-AF84-0D3C318E76E8"
+    },
+    {
+     "soort": "familie",
+     "tekst": "Verteld door familie, december 2026"
+    }
+   ]
+  },
+  {
+   "id": "k24",
+   "voornamen": "Wilhelmus Hendricus",
+   "achternaam": "van Zeeland",
+   "geslacht": "m",
+   "geb": "20-09-1861",
+   "gebplaats": "Den Haag",
+   "beroep": "Steendrukker, later magazijnbediende",
+   "vader": "k48",
+   "moeder": "k49",
+   "huwelijken": [
+    {
+     "partner": "k25",
+     "datum": "11-10-1893",
+     "plaats": "Den Haag"
+    }
+   ],
+   "notitie": "Een online stamboom geeft als overlijden 7 juni 1939 in Den Haag. De akte is nog niet gevonden.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Gezinskaart Den Haag (ouders), vanaf 1913",
+     "url": "https://www.openarchieven.nl/hga:A420F302-33F3-460C-BA19-ED50C6640477"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Den Haag 11-10-1893, akte 1048",
+     "url": "https://www.openarchieven.nl/hga:C018338F-617A-43A7-A2D1-25908A3F2C1E"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Den Haag 17-09-1919, akte A1234",
+     "url": "https://www.openarchieven.nl/hga:887962C5-6CB1-40A9-8478-3A6EB9B69657"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Kwartierstaat Gijsje Jansen (vpoortvliet.nl)",
+     "url": "http://www.genealogie.vpoortvliet.nl/Kwartierstaten-all/KWS_Gijsje_Jansen/KWS_Gijsje_Jansen.htm"
+    }
+   ]
+  },
+  {
+   "id": "k25",
+   "voornamen": "Gijsje",
+   "achternaam": "van der Loo",
+   "geslacht": "v",
+   "geb": "18-02-1859",
+   "gebplaats": "Hazerswoude",
+   "vader": "k50",
+   "moeder": "k51",
+   "notitie": "Had een eerdere partner, Cornelis Bos. Een online stamboom geeft als overlijden 10 februari 1936 in Den Haag. De akte is nog niet gevonden.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Gezinskaart Den Haag (ouders), vanaf 1913",
+     "url": "https://www.openarchieven.nl/hga:A420F302-33F3-460C-BA19-ED50C6640477"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Den Haag 11-10-1893, akte 1048",
+     "url": "https://www.openarchieven.nl/hga:C018338F-617A-43A7-A2D1-25908A3F2C1E"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Kwartierstaat Gijsje Jansen (vpoortvliet.nl)",
+     "url": "http://www.genealogie.vpoortvliet.nl/Kwartierstaten-all/KWS_Gijsje_Jansen/KWS_Gijsje_Jansen.htm"
+    }
+   ]
+  },
+  {
+   "id": "k26",
+   "voornamen": "Johannes Karel",
+   "achternaam": "Vogel",
+   "geslacht": "m",
+   "geb": "ca. 1875",
+   "beroep": "Koetsier",
+   "vader": "k52",
+   "moeder": "k53",
+   "huwelijken": [
+    {
+     "partner": "k27",
+     "datum": "31-01-1900",
+     "plaats": "Den Haag"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Den Haag 31-01-1900, akte 133",
+     "url": "https://www.openarchieven.nl/hga:15B5D661-E4B2-443F-9E9D-08C121BA7D64"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Den Haag 17-09-1919, akte A1234",
+     "url": "https://www.openarchieven.nl/hga:887962C5-6CB1-40A9-8478-3A6EB9B69657"
+    }
+   ]
+  },
+  {
+   "id": "k27",
+   "voornamen": "Johanna Everdina",
+   "achternaam": "Brinkman",
+   "geslacht": "v",
+   "geb": "ca. 1870",
+   "vader": "k54",
+   "moeder": "k55",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Den Haag 31-01-1900, akte 133",
+     "url": "https://www.openarchieven.nl/hga:15B5D661-E4B2-443F-9E9D-08C121BA7D64"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Den Haag 17-09-1919, akte A1234",
+     "url": "https://www.openarchieven.nl/hga:887962C5-6CB1-40A9-8478-3A6EB9B69657"
+    }
+   ]
+  },
+  {
+   "id": "k28",
+   "voornamen": "Judocus",
+   "achternaam": "Ivens",
+   "geslacht": "m",
+   "geb": "17-04-1837",
+   "gebplaats": "Graauw en Langendam",
+   "ovl": "03-01-1910",
+   "ovlplaats": "Graauw en Langendam",
+   "beroep": "Schipper",
+   "vader": "k56",
+   "moeder": "k57",
+   "huwelijken": [
+    {
+     "partner": "k29",
+     "datum": "07-08-1885",
+     "plaats": "Graauw en Langendam"
+    }
+   ],
+   "notitie": "Was eerder weduwnaar van Stephanie de Letter en van Louisa Blondina de Valck.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Geboorte Graauw, akte 23",
+     "url": "https://www.openarchieven.nl/zar:0564FC79-8B0B-4134-A20E-29B043E48966"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Graauw 07-08-1885, akte 13",
+     "url": "https://www.openarchieven.nl/zar:5B3CFF83-A9D0-455D-9E4D-B04E7938BEBF"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Graauw 03-01-1910, akte 2",
+     "url": "https://www.openarchieven.nl/zar:D8137F65-751D-41F9-86FE-8751B8B8332B"
+    }
+   ]
+  },
+  {
+   "id": "k29",
+   "voornamen": "Prudentia",
+   "achternaam": "de Bakker",
+   "geslacht": "v",
+   "geb": "15-01-1854",
+   "gebplaats": "Hontenisse",
+   "ovl": "16-10-1940",
+   "ovlplaats": "Rotterdam",
+   "beroep": "Dagloonster",
+   "vader": "k58",
+   "moeder": "k59",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Geboorte Hontenisse, akte 9",
+     "url": "https://www.openarchieven.nl/zar:432F838A-FE36-4772-B631-9FE3FAD77553"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Graauw 07-08-1885, akte 13",
+     "url": "https://www.openarchieven.nl/zar:5B3CFF83-A9D0-455D-9E4D-B04E7938BEBF"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Rotterdam 16-10-1940, akte 1940.5070",
+     "url": "https://www.openarchieven.nl/srt:893e21aa-5e9a-2e60-ac08-c7cb6ed0192b"
+    }
+   ]
+  },
+  {
+   "id": "k48",
+   "voornamen": "Lambertus Joannes Jacobus Hendricus",
+   "achternaam": "van Zeeland",
+   "geslacht": "m",
+   "geb": "13-10-1823",
+   "gebplaats": "Den Haag",
+   "ovl": "30-11-1869",
+   "ovlplaats": "Den Haag",
+   "beroep": "Metselaar",
+   "vader": "k96",
+   "moeder": "k97",
+   "huwelijken": [
+    {
+     "partner": "k49",
+     "datum": "18-08-1852",
+     "plaats": "Den Haag"
+    }
+   ],
+   "notitie": "Geboorte- en overlijdensdatum zijn die van de akte. De overlijdensakte noemt 43 jaar, terwijl hij volgens zijn geboorteakte 46 was. Naam en beroep komen wel precies overeen.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Geboorteakte Den Haag 13-10-1823",
+     "url": "https://www.openarchieven.nl/hga:743DD257-8F15-4ACA-B6BB-4EE4433EFFB6"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Den Haag 18-08-1852, akte 428",
+     "url": "https://www.openarchieven.nl/hga:6F2CF1F2-D3BE-4012-B100-AEFBF7C41E5C"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Den Haag, akte 2056",
+     "url": "https://www.openarchieven.nl/hga:F950969E-4740-44D0-BCAA-19654595C41A"
+    }
+   ]
+  },
+  {
+   "id": "k49",
+   "voornamen": "Johanna Petronella",
+   "achternaam": "Beck",
+   "geslacht": "v",
+   "geb": "ca. 1825",
+   "beroep": "Werkster",
+   "vader": "k98",
+   "moeder": "k99",
+   "notitie": "In de akte van 1893 staat zij als Anna Petronella.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Den Haag 18-08-1852, akte 428",
+     "url": "https://www.openarchieven.nl/hga:6F2CF1F2-D3BE-4012-B100-AEFBF7C41E5C"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Den Haag 11-10-1893, akte 1048",
+     "url": "https://www.openarchieven.nl/hga:C018338F-617A-43A7-A2D1-25908A3F2C1E"
+    }
+   ]
+  },
+  {
+   "id": "k50",
+   "voornamen": "Isaac",
+   "achternaam": "van der Loo",
+   "geslacht": "m",
+   "geb": "ca. 1834",
+   "gebplaats": "Stompwijk",
+   "beroep": "Timmerman, later opzichter",
+   "vader": "k100",
+   "moeder": "k101",
+   "huwelijken": [
+    {
+     "partner": "k51",
+     "datum": "23-06-1854",
+     "plaats": "Hazerswoude"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Hazerswoude 23-06-1854, akte 17",
+     "url": "https://www.openarchieven.nl/arg:58ca4876-89b2-68a7-9c52-76d23f3d11c6"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Den Haag 11-10-1893, akte 1048",
+     "url": "https://www.openarchieven.nl/hga:C018338F-617A-43A7-A2D1-25908A3F2C1E"
+    }
+   ]
+  },
+  {
+   "id": "k51",
+   "voornamen": "Leentje",
+   "achternaam": "van Dorp",
+   "geslacht": "v",
+   "geb": "ca. 1833",
+   "gebplaats": "Hazerswoude",
+   "moeder": "k103",
+   "notitie": "De index van haar trouwakte noemt alleen haar moeder, geen vader.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Hazerswoude 23-06-1854, akte 17",
+     "url": "https://www.openarchieven.nl/arg:58ca4876-89b2-68a7-9c52-76d23f3d11c6"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Den Haag 11-10-1893, akte 1048",
+     "url": "https://www.openarchieven.nl/hga:C018338F-617A-43A7-A2D1-25908A3F2C1E"
+    }
+   ]
+  },
+  {
+   "id": "k52",
+   "voornamen": "Hendrik Leendert Willem",
+   "achternaam": "Vogel",
+   "geslacht": "m",
+   "geb": "ca. 1844",
+   "beroep": "Schipper, later stoker",
+   "vader": "k104",
+   "moeder": "k105",
+   "huwelijken": [
+    {
+     "partner": "k53",
+     "datum": "08-05-1867",
+     "plaats": "Den Haag"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Den Haag 08-05-1867, akte 255",
+     "url": "https://www.openarchieven.nl/hga:9393EE5D-1A6B-47CA-939E-548CEAC3641F"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Den Haag 31-01-1900, akte 133",
+     "url": "https://www.openarchieven.nl/hga:15B5D661-E4B2-443F-9E9D-08C121BA7D64"
+    }
+   ]
+  },
+  {
+   "id": "k53",
+   "voornamen": "Elizabeth Catharina",
+   "achternaam": "van Wingerden",
+   "geslacht": "v",
+   "geb": "ca. 1844",
+   "beroep": "Dienstbode",
+   "vader": "k106",
+   "moeder": "k107",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Den Haag 08-05-1867, akte 255",
+     "url": "https://www.openarchieven.nl/hga:9393EE5D-1A6B-47CA-939E-548CEAC3641F"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Den Haag 31-01-1900, akte 133",
+     "url": "https://www.openarchieven.nl/hga:15B5D661-E4B2-443F-9E9D-08C121BA7D64"
+    }
+   ]
+  },
+  {
+   "id": "k54",
+   "voornamen": "Joannes",
+   "achternaam": "Brinkman",
+   "geslacht": "m",
+   "geb": "ca. 1809",
+   "beroep": "Houtzager",
+   "vader": "k108",
+   "moeder": "k109",
+   "huwelijken": [
+    {
+     "partner": "k55",
+     "datum": "06-09-1865",
+     "plaats": "Den Haag"
+    }
+   ],
+   "notitie": "Had een eerdere partner, Margrita Piekaar.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Den Haag 06-09-1865, akte 538",
+     "url": "https://www.openarchieven.nl/hga:A2140F78-5F0F-4953-BC36-727D051FD12E"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Den Haag 31-01-1900, akte 133",
+     "url": "https://www.openarchieven.nl/hga:15B5D661-E4B2-443F-9E9D-08C121BA7D64"
+    }
+   ]
+  },
+  {
+   "id": "k55",
+   "voornamen": "Elizabeth",
+   "achternaam": "van Cleef",
+   "geslacht": "v",
+   "geb": "ca. 1829",
+   "beroep": "Werkster",
+   "vader": "k110",
+   "moeder": "k111",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Den Haag 06-09-1865, akte 538",
+     "url": "https://www.openarchieven.nl/hga:A2140F78-5F0F-4953-BC36-727D051FD12E"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Den Haag 31-01-1900, akte 133",
+     "url": "https://www.openarchieven.nl/hga:15B5D661-E4B2-443F-9E9D-08C121BA7D64"
+    }
+   ]
+  },
+  {
+   "id": "k56",
+   "voornamen": "Andries",
+   "achternaam": "Ivens",
+   "geslacht": "m",
+   "geb": "ca. 1801",
+   "gebplaats": "Graauw en Langendam",
+   "ovl": "03-02-1863",
+   "ovlplaats": "Graauw en Langendam",
+   "beroep": "Schipper",
+   "vader": "k112",
+   "moeder": "k113",
+   "huwelijken": [
+    {
+     "partner": "k57",
+     "datum": "16-08-1835",
+     "plaats": "Graauw en Langendam"
+    }
+   ],
+   "notitie": "3 februari 1863 is de datum van de overlijdensakte.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Graauw 16-08-1835, akte 11",
+     "url": "https://www.openarchieven.nl/zar:9141F876-5F3F-444A-A712-6A7B9E70EC67"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Graauw 03-02-1863, akte 4",
+     "url": "https://www.openarchieven.nl/zar:40D977D8-F185-4970-A8A6-76378EB7478A"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Graauw 07-08-1885, akte 13",
+     "url": "https://www.openarchieven.nl/zar:5B3CFF83-A9D0-455D-9E4D-B04E7938BEBF"
+    }
+   ]
+  },
+  {
+   "id": "k57",
+   "voornamen": "Anna Catharina",
+   "achternaam": "de Bruijn",
+   "geslacht": "v",
+   "geb": "ca. 1810",
+   "gebplaats": "Graauw",
+   "vader": "k114",
+   "moeder": "k115",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Graauw 16-08-1835, akte 11",
+     "url": "https://www.openarchieven.nl/zar:9141F876-5F3F-444A-A712-6A7B9E70EC67"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Graauw 03-02-1863, akte 4",
+     "url": "https://www.openarchieven.nl/zar:40D977D8-F185-4970-A8A6-76378EB7478A"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Graauw 07-08-1885, akte 13",
+     "url": "https://www.openarchieven.nl/zar:5B3CFF83-A9D0-455D-9E4D-B04E7938BEBF"
+    }
+   ]
+  },
+  {
+   "id": "k58",
+   "voornamen": "Pieter",
+   "achternaam": "de Bakker",
+   "geslacht": "m",
+   "geb": "ca. 1828",
+   "gebplaats": "Hontenisse",
+   "beroep": "Boerenknecht, later werkman",
+   "vader": "k116",
+   "moeder": "k117",
+   "huwelijken": [
+    {
+     "partner": "k59",
+     "datum": "30-07-1853",
+     "plaats": "Hontenisse"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Hontenisse 30-07-1853, akte 34",
+     "url": "https://www.openarchieven.nl/zar:32814B48-D3A0-4E3D-8E67-A3FFF3FCC0CF"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Graauw 07-08-1885, akte 13",
+     "url": "https://www.openarchieven.nl/zar:5B3CFF83-A9D0-455D-9E4D-B04E7938BEBF"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Rotterdam 16-10-1940, akte 1940.5070",
+     "url": "https://www.openarchieven.nl/srt:893e21aa-5e9a-2e60-ac08-c7cb6ed0192b"
+    }
+   ]
+  },
+  {
+   "id": "k59",
+   "voornamen": "Cornelia",
+   "achternaam": "de Backer",
+   "geslacht": "v",
+   "geb": "ca. 1822",
+   "gebplaats": "Stoppeldijk",
+   "beroep": "Dagloonster, later werkvrouw",
+   "vader": "k118",
+   "moeder": "k119",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Hontenisse 30-07-1853, akte 34",
+     "url": "https://www.openarchieven.nl/zar:32814B48-D3A0-4E3D-8E67-A3FFF3FCC0CF"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Graauw 07-08-1885, akte 13",
+     "url": "https://www.openarchieven.nl/zar:5B3CFF83-A9D0-455D-9E4D-B04E7938BEBF"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Rotterdam 16-10-1940, akte 1940.5070",
+     "url": "https://www.openarchieven.nl/srt:893e21aa-5e9a-2e60-ac08-c7cb6ed0192b"
+    }
+   ]
+  },
+  {
+   "id": "k96",
+   "voornamen": "Lambertus",
+   "achternaam": "van Zeeland",
+   "geslacht": "m",
+   "geb": "ca. 1790",
+   "ovl": "30-08-1848",
+   "ovlplaats": "Den Haag",
+   "beroep": "Bediende",
+   "vader": "k192",
+   "moeder": "k193",
+   "huwelijken": [
+    {
+     "partner": "k97"
+    }
+   ],
+   "notitie": "Zijn overlijdensakte noemt 58 jaar. Online stambomen geven 7 februari of 7 september 1790 als geboorte of doop; bij 58 jaar past alleen februari. Het doopboek moet dit bevestigen. Diezelfde stambomen noemen schoenmaker als beroep en een huwelijk op 30 juni 1813.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Den Haag 30-08-1848, akte 1390",
+     "url": "https://www.openarchieven.nl/hga:5190CF31-AE57-4BCF-8861-DAE3AA5775A4"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Den Haag 18-08-1852, akte 428",
+     "url": "https://www.openarchieven.nl/hga:6F2CF1F2-D3BE-4012-B100-AEFBF7C41E5C"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Kwartierstaat Lieke van Driel, zonder bronvermelding",
+     "url": "https://www.genealogieonline.nl/kwartierstaat-lieke-van-driel/I23608.php"
+    }
+   ]
+  },
+  {
+   "id": "k97",
+   "voornamen": "Sophia Louisa",
+   "achternaam": "Finnenberg",
+   "geslacht": "v",
+   "geb": "ca. 1791",
+   "gebplaats": "Den Haag",
+   "ovl": "25-10-1852",
+   "ovlplaats": "Rotterdam",
+   "vader": "k194",
+   "moeder": "k195",
+   "notitie": "Haar overlijdensakte geeft een leeftijd van 61 jaar en 18 dagen, dus een geboorte in oktober 1791. Online stambomen noemen een doop op 7 oktober 1793.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Rotterdam 25-10-1852, akte 1852.2590",
+     "url": "https://www.openarchieven.nl/srt:7e79af74-0862-b9ca-4564-0ee1e7d2c337"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Den Haag 18-08-1852, akte 428",
+     "url": "https://www.openarchieven.nl/hga:6F2CF1F2-D3BE-4012-B100-AEFBF7C41E5C"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Kwartierstaat Lieke van Driel, zonder bronvermelding",
+     "url": "https://www.genealogieonline.nl/kwartierstaat-lieke-van-driel/I23611.php"
+    }
+   ]
+  },
+  {
+   "id": "k98",
+   "voornamen": "Dirk",
+   "achternaam": "Beck",
+   "geslacht": "m",
+   "geb": "ca. 1799",
+   "beroep": "Kleermaker, later bediende",
+   "vader": "k196",
+   "moeder": "k197",
+   "huwelijken": [
+    {
+     "partner": "k99",
+     "datum": "03-10-1821",
+     "plaats": "Den Haag"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Den Haag 03-10-1821, akte 270",
+     "url": "https://www.openarchieven.nl/hga:065DE79D-358D-4181-8377-35D04CAA5ED6"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Den Haag 18-08-1852, akte 428",
+     "url": "https://www.openarchieven.nl/hga:6F2CF1F2-D3BE-4012-B100-AEFBF7C41E5C"
+    }
+   ]
+  },
+  {
+   "id": "k99",
+   "voornamen": "Johanna",
+   "achternaam": "Reuning",
+   "geslacht": "v",
+   "geb": "ca. 1799",
+   "beroep": "Naaister",
+   "vader": "k198",
+   "moeder": "k199",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Den Haag 03-10-1821, akte 270",
+     "url": "https://www.openarchieven.nl/hga:065DE79D-358D-4181-8377-35D04CAA5ED6"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Den Haag 18-08-1852, akte 428",
+     "url": "https://www.openarchieven.nl/hga:6F2CF1F2-D3BE-4012-B100-AEFBF7C41E5C"
+    }
+   ]
+  },
+  {
+   "id": "k100",
+   "voornamen": "Hendrik",
+   "achternaam": "van der Loo",
+   "geslacht": "m",
+   "huwelijken": [
+    {
+     "partner": "k101"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Hazerswoude 23-06-1854, akte 17",
+     "url": "https://www.openarchieven.nl/arg:58ca4876-89b2-68a7-9c52-76d23f3d11c6"
+    }
+   ]
+  },
+  {
+   "id": "k101",
+   "voornamen": "Jacoba",
+   "achternaam": "Vis",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Hazerswoude 23-06-1854, akte 17",
+     "url": "https://www.openarchieven.nl/arg:58ca4876-89b2-68a7-9c52-76d23f3d11c6"
+    }
+   ]
+  },
+  {
+   "id": "k103",
+   "voornamen": "Gijsje",
+   "achternaam": "Hoogendijk",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Hazerswoude 23-06-1854, akte 17",
+     "url": "https://www.openarchieven.nl/arg:58ca4876-89b2-68a7-9c52-76d23f3d11c6"
+    }
+   ]
+  },
+  {
+   "id": "k104",
+   "voornamen": "Johan Georg",
+   "achternaam": "Vogel",
+   "geslacht": "m",
+   "beroep": "Stoker",
+   "huwelijken": [
+    {
+     "partner": "k105"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Den Haag 08-05-1867, akte 255",
+     "url": "https://www.openarchieven.nl/hga:9393EE5D-1A6B-47CA-939E-548CEAC3641F"
+    }
+   ]
+  },
+  {
+   "id": "k105",
+   "voornamen": "Maria Helena Geertrui",
+   "achternaam": "Janssen",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Den Haag 08-05-1867, akte 255",
+     "url": "https://www.openarchieven.nl/hga:9393EE5D-1A6B-47CA-939E-548CEAC3641F"
+    }
+   ]
+  },
+  {
+   "id": "k106",
+   "voornamen": "Adrianus",
+   "achternaam": "van Wingerden",
+   "geslacht": "m",
+   "huwelijken": [
+    {
+     "partner": "k107"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Den Haag 08-05-1867, akte 255",
+     "url": "https://www.openarchieven.nl/hga:9393EE5D-1A6B-47CA-939E-548CEAC3641F"
+    }
+   ]
+  },
+  {
+   "id": "k107",
+   "voornamen": "Geertruda",
+   "achternaam": "Tettero",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Den Haag 08-05-1867, akte 255",
+     "url": "https://www.openarchieven.nl/hga:9393EE5D-1A6B-47CA-939E-548CEAC3641F"
+    }
+   ]
+  },
+  {
+   "id": "k108",
+   "voornamen": "Arnoldus",
+   "achternaam": "Brinkman",
+   "geslacht": "m",
+   "huwelijken": [
+    {
+     "partner": "k109"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Den Haag 06-09-1865, akte 538",
+     "url": "https://www.openarchieven.nl/hga:A2140F78-5F0F-4953-BC36-727D051FD12E"
+    }
+   ]
+  },
+  {
+   "id": "k109",
+   "voornamen": "Helena",
+   "achternaam": "de Haan",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Den Haag 06-09-1865, akte 538",
+     "url": "https://www.openarchieven.nl/hga:A2140F78-5F0F-4953-BC36-727D051FD12E"
+    }
+   ]
+  },
+  {
+   "id": "k110",
+   "voornamen": "Johannes Pieter",
+   "achternaam": "van Cleef",
+   "geslacht": "m",
+   "huwelijken": [
+    {
+     "partner": "k111"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Den Haag 06-09-1865, akte 538",
+     "url": "https://www.openarchieven.nl/hga:A2140F78-5F0F-4953-BC36-727D051FD12E"
+    }
+   ]
+  },
+  {
+   "id": "k111",
+   "voornamen": "Cornelia",
+   "achternaam": "Vermeer",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Den Haag 06-09-1865, akte 538",
+     "url": "https://www.openarchieven.nl/hga:A2140F78-5F0F-4953-BC36-727D051FD12E"
+    }
+   ]
+  },
+  {
+   "id": "k112",
+   "voornamen": "Judocus",
+   "achternaam": "Ivens",
+   "geslacht": "m",
+   "roepnaam": "Joost",
+   "beroep": "Schipper",
+   "huwelijken": [
+    {
+     "partner": "k113"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Graauw 16-08-1835, akte 11",
+     "url": "https://www.openarchieven.nl/zar:9141F876-5F3F-444A-A712-6A7B9E70EC67"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Graauw 03-02-1863, akte 4",
+     "url": "https://www.openarchieven.nl/zar:40D977D8-F185-4970-A8A6-76378EB7478A"
+    }
+   ]
+  },
+  {
+   "id": "k113",
+   "voornamen": "Anna Maria",
+   "achternaam": "Durinck",
+   "geslacht": "v",
+   "notitie": "In de trouwakte van 1835 staat zij als Anna During.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Graauw 16-08-1835, akte 11",
+     "url": "https://www.openarchieven.nl/zar:9141F876-5F3F-444A-A712-6A7B9E70EC67"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Graauw 03-02-1863, akte 4",
+     "url": "https://www.openarchieven.nl/zar:40D977D8-F185-4970-A8A6-76378EB7478A"
+    }
+   ]
+  },
+  {
+   "id": "k114",
+   "voornamen": "Pieter Augustinus",
+   "achternaam": "de Bruijn",
+   "geslacht": "m",
+   "beroep": "Wagenmaker",
+   "huwelijken": [
+    {
+     "partner": "k115"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Graauw 16-08-1835, akte 11",
+     "url": "https://www.openarchieven.nl/zar:9141F876-5F3F-444A-A712-6A7B9E70EC67"
+    }
+   ]
+  },
+  {
+   "id": "k115",
+   "voornamen": "Judoca",
+   "achternaam": "Vlasveld",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Graauw 16-08-1835, akte 11",
+     "url": "https://www.openarchieven.nl/zar:9141F876-5F3F-444A-A712-6A7B9E70EC67"
+    }
+   ]
+  },
+  {
+   "id": "k116",
+   "voornamen": "Jan Francies",
+   "achternaam": "de Bakker",
+   "geslacht": "m",
+   "beroep": "Werkman",
+   "huwelijken": [
+    {
+     "partner": "k117"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Hontenisse 30-07-1853, akte 34",
+     "url": "https://www.openarchieven.nl/zar:32814B48-D3A0-4E3D-8E67-A3FFF3FCC0CF"
+    }
+   ]
+  },
+  {
+   "id": "k117",
+   "voornamen": "Maria Theresia",
+   "achternaam": "Cabooter",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Hontenisse 30-07-1853, akte 34",
+     "url": "https://www.openarchieven.nl/zar:32814B48-D3A0-4E3D-8E67-A3FFF3FCC0CF"
+    }
+   ]
+  },
+  {
+   "id": "k118",
+   "voornamen": "Andries",
+   "achternaam": "de Backer",
+   "geslacht": "m",
+   "huwelijken": [
+    {
+     "partner": "k119"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Hontenisse 30-07-1853, akte 34",
+     "url": "https://www.openarchieven.nl/zar:32814B48-D3A0-4E3D-8E67-A3FFF3FCC0CF"
+    }
+   ]
+  },
+  {
+   "id": "k119",
+   "voornamen": "Franciesca",
+   "achternaam": "Weemaes",
+   "geslacht": "v",
+   "beroep": "Werkvrouw",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Hontenisse 30-07-1853, akte 34",
+     "url": "https://www.openarchieven.nl/zar:32814B48-D3A0-4E3D-8E67-A3FFF3FCC0CF"
+    }
+   ]
+  },
+  {
+   "id": "k192",
+   "voornamen": "Nicolaas",
+   "achternaam": "van Zeeland",
+   "geslacht": "m",
+   "vader": "k384",
+   "moeder": "k385",
+   "huwelijken": [
+    {
+     "partner": "k193"
+    }
+   ],
+   "notitie": "Zijn naam staat in de overlijdensakte van zijn zoon. Een online stamboom zonder bronvermelding geeft: gedoopt 11 november 1747 in Voorburg, getrouwd 9 november 1783, overleden 9 maart 1809, herbergier en schoenmaker. Dat moet nog in de kerkboeken worden nagekeken.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Den Haag 30-08-1848, akte 1390",
+     "url": "https://www.openarchieven.nl/hga:5190CF31-AE57-4BCF-8861-DAE3AA5775A4"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Kwartierstaat Lieke van Driel, zonder bronvermelding",
+     "url": "https://www.genealogieonline.nl/kwartierstaat-lieke-van-driel/I23606.php"
+    }
+   ]
+  },
+  {
+   "id": "k193",
+   "voornamen": "Petronella",
+   "achternaam": "Eversteijn",
+   "geslacht": "v",
+   "notitie": "In de overlijdensakte van haar zoon staat zij als Pieternella Everstijn.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Den Haag 30-08-1848, akte 1390",
+     "url": "https://www.openarchieven.nl/hga:5190CF31-AE57-4BCF-8861-DAE3AA5775A4"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Kwartierstaat Lieke van Driel, zonder bronvermelding",
+     "url": "https://www.genealogieonline.nl/kwartierstaat-lieke-van-driel/I23607.php"
+    }
+   ]
+  },
+  {
+   "id": "k194",
+   "voornamen": "Johannes",
+   "achternaam": "Finnenberg",
+   "geslacht": "m",
+   "huwelijken": [
+    {
+     "partner": "k195"
+    }
+   ],
+   "notitie": "Een online stamboom noemt hem Johannes Michael Vinnebergen (1767-1811).",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Rotterdam 25-10-1852, akte 1852.2590",
+     "url": "https://www.openarchieven.nl/srt:7e79af74-0862-b9ca-4564-0ee1e7d2c337"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Kwartierstaat Lieke van Driel, zonder bronvermelding",
+     "url": "https://www.genealogieonline.nl/kwartierstaat-lieke-van-driel/I23609.php"
+    }
+   ]
+  },
+  {
+   "id": "k195",
+   "voornamen": "Antonetta",
+   "achternaam": "Oriot",
+   "geslacht": "v",
+   "notitie": "Een online stamboom noemt haar Anna Auriot (1769-1838).",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Rotterdam 25-10-1852, akte 1852.2590",
+     "url": "https://www.openarchieven.nl/srt:7e79af74-0862-b9ca-4564-0ee1e7d2c337"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Kwartierstaat Lieke van Driel, zonder bronvermelding",
+     "url": "https://www.genealogieonline.nl/kwartierstaat-lieke-van-driel/I23610.php"
+    }
+   ]
+  },
+  {
+   "id": "k196",
+   "voornamen": "Arnoldus Hermanus",
+   "achternaam": "Beck",
+   "geslacht": "m",
+   "huwelijken": [
+    {
+     "partner": "k197"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Den Haag 03-10-1821, akte 270",
+     "url": "https://www.openarchieven.nl/hga:065DE79D-358D-4181-8377-35D04CAA5ED6"
+    }
+   ]
+  },
+  {
+   "id": "k197",
+   "voornamen": "Pieternella",
+   "achternaam": "Hess",
+   "geslacht": "v",
+   "beroep": "Werkster in de huishouding",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Den Haag 03-10-1821, akte 270",
+     "url": "https://www.openarchieven.nl/hga:065DE79D-358D-4181-8377-35D04CAA5ED6"
+    }
+   ]
+  },
+  {
+   "id": "k198",
+   "voornamen": "Johannes",
+   "achternaam": "Reuning",
+   "geslacht": "m",
+   "huwelijken": [
+    {
+     "partner": "k199"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Den Haag 03-10-1821, akte 270",
+     "url": "https://www.openarchieven.nl/hga:065DE79D-358D-4181-8377-35D04CAA5ED6"
+    }
+   ]
+  },
+  {
+   "id": "k199",
+   "voornamen": "Engel",
+   "achternaam": "Mulder",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Den Haag 03-10-1821, akte 270",
+     "url": "https://www.openarchieven.nl/hga:065DE79D-358D-4181-8377-35D04CAA5ED6"
+    }
+   ]
+  },
+  {
+   "id": "k384",
+   "voornamen": "Lambert Gerritse",
+   "achternaam": "van Zeeland",
+   "geslacht": "m",
+   "geb": "ca. 1705",
+   "gebplaats": "Rijswijk of Voorburg",
+   "ovl": "24-11-1759",
+   "ovlplaats": "Den Haag",
+   "beroep": "Veehouder",
+   "vader": "k768",
+   "moeder": "k769",
+   "huwelijken": [
+    {
+     "partner": "k385",
+     "datum": "17-05-1728",
+     "plaats": "Den Haag"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Kwartierstaat Lieke van Driel, zonder bronvermelding",
+     "url": "https://www.genealogieonline.nl/kwartierstaat-lieke-van-driel/I24470.php"
+    }
+   ]
+  },
+  {
+   "id": "k385",
+   "voornamen": "Grietje",
+   "achternaam": "van der Klugt",
+   "geslacht": "v",
+   "geb": "1703",
+   "ovl": "1771",
+   "vader": "k770",
+   "moeder": "k771",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Kwartierstaat Lieke van Driel, zonder bronvermelding",
+     "url": "https://www.genealogieonline.nl/kwartierstaat-lieke-van-driel/I24471.php"
+    }
+   ]
+  },
+  {
+   "id": "k768",
+   "voornamen": "Gerrit Dircks",
+   "achternaam": "van Zeeland",
+   "geslacht": "m",
+   "geb": "1662",
+   "ovl": "11-01-1742",
+   "ovlplaats": "Den Haag",
+   "beroep": "Hovenier in Voorburg",
+   "vader": "k1536",
+   "moeder": "k1537",
+   "huwelijken": [
+    {
+     "partner": "k769",
+     "datum": "26-10-1704",
+     "plaats": "Rijswijk"
+    }
+   ],
+   "notitie": "Zou eerst op 21 mei 1685 in Nieuwkuijk (Brabant) zijn getrouwd met Jenneke Daniels Pullen. De trouw- en doopboeken van Nieuwkuijk en omgeving zijn de plek om verder te zoeken.",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Kwartierstaat Lieke van Driel, zonder bronvermelding",
+     "url": "https://www.genealogieonline.nl/kwartierstaat-lieke-van-driel/I24497.php"
+    }
+   ]
+  },
+  {
+   "id": "k769",
+   "voornamen": "Emmeke",
+   "achternaam": "de Weijer",
+   "geslacht": "v",
+   "vader": "k1538",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Kwartierstaat Lieke van Driel, zonder bronvermelding",
+     "url": "https://www.genealogieonline.nl/kwartierstaat-lieke-van-driel/I24498.php"
+    }
+   ]
+  },
+  {
+   "id": "k770",
+   "voornamen": "Maarten",
+   "achternaam": "van der Klugt",
+   "geslacht": "m",
+   "ovl": "1726",
+   "huwelijken": [
+    {
+     "partner": "k771"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Kwartierstaat Lieke van Driel, zonder bronvermelding",
+     "url": "https://www.genealogieonline.nl/kwartierstaat-lieke-van-driel/I24501.php"
+    }
+   ]
+  },
+  {
+   "id": "k771",
+   "voornamen": "Geertrui",
+   "achternaam": "van Tetterode",
+   "geslacht": "v",
+   "ovl": "1750",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Kwartierstaat Lieke van Driel, zonder bronvermelding",
+     "url": "https://www.genealogieonline.nl/kwartierstaat-lieke-van-driel/I24502.php"
+    }
+   ]
+  },
+  {
+   "id": "k1536",
+   "voornamen": "Dirck",
+   "achternaam": "van Zeeland",
+   "geslacht": "m",
+   "huwelijken": [
+    {
+     "partner": "k1537"
+    }
+   ],
+   "notitie": "Hier stopt ook de online stamboom. Volgens de familie bestaat er een kwartierstaat die doorloopt tot een Diederik van Seeland, rond 1300 in Brabant. Een verbinding daarmee is niet gevonden.",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Kwartierstaat Lieke van Driel, zonder bronvermelding",
+     "url": "https://www.genealogieonline.nl/kwartierstaat-lieke-van-driel/I35665.php"
+    }
+   ]
+  },
+  {
+   "id": "k1537",
+   "voornamen": "Jenneke",
+   "achternaam": "Jansen",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Kwartierstaat Lieke van Driel, zonder bronvermelding",
+     "url": "https://www.genealogieonline.nl/kwartierstaat-lieke-van-driel/I35666.php"
+    }
+   ]
+  },
+  {
+   "id": "k1538",
+   "voornamen": "Cornelis Willemsz",
+   "achternaam": "de Weijer",
+   "geslacht": "m",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Kwartierstaat Lieke van Driel, zonder bronvermelding",
+     "url": "https://www.genealogieonline.nl/kwartierstaat-lieke-van-driel/I34375.php"
+    }
+   ]
+  },
+  {
+   "id": "b12a",
+   "voornamen": "Anna Petronella Wilhelmina",
+   "achternaam": "van Zeeland",
+   "geslacht": "v",
+   "geb": "06-06-1894",
+   "gebplaats": "Den Haag",
+   "vader": "k24",
+   "moeder": "k25",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Gezinskaart Den Haag (ouders), vanaf 1913",
+     "url": "https://www.openarchieven.nl/hga:A420F302-33F3-460C-BA19-ED50C6640477"
+    }
+   ]
+  },
+  {
+   "id": "b12b",
+   "voornamen": "Gijsje",
+   "achternaam": "van Zeeland",
+   "geslacht": "v",
+   "geb": "27-12-1899",
+   "gebplaats": "Den Haag",
+   "vader": "k24",
+   "moeder": "k25",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Gezinskaart Den Haag (ouders), vanaf 1913",
+     "url": "https://www.openarchieven.nl/hga:A420F302-33F3-460C-BA19-ED50C6640477"
+    }
+   ]
+  },
+  {
+   "id": "b12c",
+   "voornamen": "Lambertha Johanna Jacoba",
+   "achternaam": "van Zeeland",
+   "geslacht": "v",
+   "geb": "03-04-1901",
+   "gebplaats": "Den Haag",
+   "vader": "k24",
+   "moeder": "k25",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Gezinskaart Den Haag (ouders), vanaf 1913",
+     "url": "https://www.openarchieven.nl/hga:A420F302-33F3-460C-BA19-ED50C6640477"
+    }
+   ]
+  },
+  {
+   "id": "b12d",
+   "voornamen": "Lambertus Johannes Jacobus Hendricus",
+   "achternaam": "van Zeeland",
+   "geslacht": "m",
+   "geb": "17-07-1903",
+   "gebplaats": "Den Haag",
+   "vader": "k24",
+   "moeder": "k25",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Gezinskaart Den Haag (ouders), vanaf 1913",
+     "url": "https://www.openarchieven.nl/hga:A420F302-33F3-460C-BA19-ED50C6640477"
+    }
+   ]
+  }
+ ]
+};

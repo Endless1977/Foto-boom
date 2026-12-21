@@ -1,0 +1,386 @@
+'use strict';
+const $ = s => document.querySelector(s);
+const esc = t => String(t ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const nieuwId = v => v + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+
+/* ---------- opslag in deze browser ---------- */
+const DB = {
+  open() {
+    return this.p ??= new Promise((ok, fout) => {
+      const r = indexedDB.open('familiearchief', 1);
+      r.onupgradeneeded = () => ['personen', 'fotos', 'taken'].forEach(n => r.result.createObjectStore(n, { keyPath: 'id' }));
+      r.onsuccess = () => ok(r.result); r.onerror = () => fout(r.error);
+    });
+  },
+  async doe(vak, wijze, werk) {
+    const db = await this.open();
+    return new Promise((ok, fout) => {
+      const t = db.transaction(vak, wijze), r = werk(t.objectStore(vak));
+      t.oncomplete = () => ok(r?.result); t.onerror = t.onabort = () => fout(t.error);
+    });
+  },
+  alles(vak) { return this.doe(vak, 'readonly', s => s.getAll()); },
+  zet(vak, items) { return this.doe(vak, 'readwrite', s => { [].concat(items).forEach(i => s.put(i)); }); },
+  weg(vak, id) { return this.doe(vak, 'readwrite', s => { s.delete(id); }); },
+  leeg(vak) { return this.doe(vak, 'readwrite', s => { s.clear(); }); }
+};
+
+/* ---------- toestand ---------- */
+let eigen = new Map(), P = new Map(), fotos = [], taken = [];
+let midden = STAMBOOM.start, metOnbewezen = false;
+
+async function laad() {
+  try {
+    [eigen, fotos, taken] = await Promise.all([DB.alles('personen'), DB.alles('fotos'), DB.alles('taken')]);
+    eigen = new Map(eigen.map(p => [p.id, p]));
+  } catch { eigen = new Map(); fotos = []; taken = []; meld('Deze browser staat opslaan niet toe. Je kunt kijken, maar toevoegingen blijven niet bewaard.'); }
+  voegSamen();
+}
+function voegSamen() {
+  P = new Map(STAMBOOM.personen.map(p => [p.id, p]));
+  for (const p of eigen.values()) p.weg ? P.delete(p.id) : P.set(p.id, p);
+  if (!P.has(midden)) midden = STAMBOOM.start;
+}
+
+const naam = p => p.afgeschermd ? 'Afgeschermd' : [p.voornamen, p.achternaam].filter(Boolean).join(' ') || 'Naam onbekend';
+const jaar = d => (String(d ?? '').match(/\d{4}/) || [''])[0];
+const jaren = p => { const g = jaar(p.geb), o = jaar(p.ovl); return g || o ? `${/ca|ged/.test(p.geb || '') && g ? 'ca. ' : ''}${g || '?'}${o ? '–' + o : ''}` : ''; };
+const bewezen = p => p.afgeschermd || !(p.bronnen || []).length || p.bronnen.some(b => b.soort !== 'stamboom');
+// Zonder het vinkje stopt elke lijn bij de laatste persoon met een akte of eigen opgave.
+const ouder = (p, w) => { const o = p && P.get(p[w]); return o && (metOnbewezen || bewezen(o)) ? o : null; };
+const verborgen = (p, w) => { const o = p && P.get(p[w]); return !!o && !bewezen(o) && !metOnbewezen; };
+const kinderen = p => [...P.values()].filter(k => k.vader === p.id || k.moeder === p.id).sort((a, b) => sorteer(a.geb).localeCompare(sorteer(b.geb)));
+const sorteer = d => { const m = String(d ?? '').match(/(\d{1,2})-(\d{1,2})-(\d{4})/); return m ? m[3] + m[2].padStart(2, 0) + m[1].padStart(2, 0) : jaar(d) || '9'; };
+function partners(p) {
+  const uit = new Map();
+  for (const h of p.huwelijken || []) if (P.has(h.partner)) uit.set(h.partner, h);
+  for (const q of P.values()) for (const h of q.huwelijken || []) if (h.partner === p.id && !uit.has(q.id)) uit.set(q.id, h);
+  return uit;
+}
+
+function meld(t) { const m = $('#melding'); m.textContent = t; m.hidden = !t; }
+
+/* ---------- waaier ---------- */
+const STRALEN = [0, 118, 222, 336, 462, 600, 742], TINT = ['#f6b873', '#e59aa8', '#b3a6e6', '#8fcdc1'];
+const punt = (r, a) => `${(r * Math.cos(a)).toFixed(1)} ${(-r * Math.sin(a)).toFixed(1)}`;
+function ring(r1, r2, a1, a2) { // a1 > a2, van links naar rechts
+  const boog = a1 - a2 > Math.PI ? 1 : 0;
+  return r1 ? `M${punt(r1, a1)}A${r1} ${r1} 0 ${boog} 1 ${punt(r1, a2)}L${punt(r2, a2)}A${r2} ${r2} 0 ${boog} 0 ${punt(r2, a1)}Z`
+    : `M${punt(r2, a1)}A${r2} ${r2} 0 0 1 ${punt(r2, a2)}Z`;
+}
+function regels(t, max) {
+  const uit = ['']; for (const w of t.split(' ')) { const l = uit.length - 1; if (uit[l] && (uit[l] + ' ' + w).length > max) uit.push(w); else uit[l] += (uit[l] ? ' ' : '') + w; }
+  return uit;
+}
+// Lange rijen voornamen passen niet in een smal vak: daarna volgen voorletters.
+function kort(p, max) {
+  const v = (p.voornamen || '').split(' ').filter(Boolean), a = p.achternaam || '';
+  if (naam(p).length <= max || v.length < 2) return naam(p);
+  return [v[0], ...v.slice(1).map(x => x[0] + '.'), a].join(' ');
+}
+function tekenWaaier() {
+  const s = $('#waaier'), W = STRALEN[6]; let h = '';
+  s.setAttribute('viewBox', `${-W - 8} ${-W - 8} ${2 * W + 16} ${W + 16}`);
+  const vakken = [[P.get(midden)]];
+  for (let g = 1; g < 6; g++) vakken[g] = vakken[g - 1].flatMap(p => [ouder(p, 'vader'), ouder(p, 'moeder')]);
+  vakken.forEach((rij, g) => rij.forEach((p, i) => {
+    const stap = Math.PI / rij.length, a1 = Math.PI - i * stap, a2 = a1 - stap, m = (a1 + a2) / 2;
+    const r1 = STRALEN[g], r2 = STRALEN[g + 1], kind = g ? vakken[g - 1][i >> 1] : null, w = i % 2 ? 'moeder' : 'vader';
+    const d = ring(r1, r2, a1, a2), kleur = g > 1 ? TINT[Math.floor(i / (rij.length / 4))] : g ? '#d9d4ea' : '';
+    if (!p && !kind) { h += `<g class="niks"><path d="${d}"/></g>`; return; }
+    const radiaal = g >= 4, graden = 90 - m * 180 / Math.PI, r = g ? (r1 + r2) / 2 : 52;
+    let draai = graden; if (radiaal) draai = graden + (m > Math.PI / 2 ? 90 : -90);
+    const plek = `translate(${punt(r, m)}) rotate(${draai.toFixed(1)})`;
+    const maat = g === 5 ? 15 : g === 4 ? 14 : 17;
+    let rg, klas = 'vak', label;
+    if (p) {
+      const max = g === 0 ? 17 : g === 1 ? 24 : g === 2 ? 20 : g === 3 ? 17 : 19;
+      rg = regels(kort(p, g === 5 ? 34 : 46), max).slice(0, g === 5 ? 2 : 3).map(t => ['naam', t]);
+      if (jaren(p)) rg.push(['', jaren(p)]);
+      klas += g ? '' : ' midden'; if (!bewezen(p)) klas += ' zonder'; label = `${naam(p)} ${jaren(p)}`;
+    } else { rg = [['', verborgen(kind, w) ? 'Geen akte' : kind.afgeschermd ? '' : `+ ${w}`]]; klas += ' leeg'; label = `${w} van ${naam(kind)} ontbreekt`; }
+    const lh = maat * 1.08, y0 = -(rg.length - 1) * lh / 2 + maat * .33;
+    h += `<g class="${klas}" tabindex="0" role="button" aria-label="${esc(label)}" data-${p ? `id="${esc(p.id)}"` : `kind="${esc(kind.id)}" data-w="${w}"`}><path d="${d}"${p && kleur ? ` fill="${kleur}"` : ''}/>`
+      + `<text transform="${plek}" font-size="${maat}">${rg.map(([k, t], n) => `<tspan class="${k}" x="0" y="${(y0 + n * lh).toFixed(1)}">${esc(t)}</tspan>`).join('')}</text>`
+      + (p && g === 5 && (ouder(p, 'vader') || ouder(p, 'moeder')) ? `<circle class="meer" cx="${punt(r2 - 9, m).split(' ')[0]}" cy="${punt(r2 - 9, m).split(' ')[1]}" r="4.5"/>` : '') + '</g>';
+  }));
+  s.innerHTML = h;
+  const v = ['vader', 'moeder'], leg = vakken[2].map((p, i) => p ? `<li><i style="background:${TINT[i]}"></i>${esc(p.achternaam || 'Afgeschermd')}</li>` : '').join('');
+  $('#legenda').innerHTML = leg + '<li>Leeg vak: voorouder nog niet gevonden. Klik om toe te voegen.</li><li>Zwarte stip: deze lijn gaat verder terug. Klik en kies "Zet in het midden".</li>'
+    + (metOnbewezen ? '<li>Lichte kleur met stippellijn: alleen gevonden in een online stamboom, zonder akte.</li>' : '');
+}
+function kiesVak(e) {
+  const g = e.target.closest('.vak'); if (!g) return;
+  if (g.dataset.id) return toonPersoon(g.dataset.id);
+  const kind = P.get(g.dataset.kind), w = g.dataset.w;
+  if (verborgen(kind, w)) return toonPersoon(kind[w]);
+  if (kind.afgeschermd) return paneel(`<h2>Afgeschermd</h2><p>Deze persoon leeft mogelijk nog en staat daarom niet in de openbare versie. Open het privébestand onder Archief om de namen op dit apparaat te zien.</p>`);
+  bewerkPersoon(null, { kind: kind.id, w });
+}
+$('#waaier').addEventListener('click', kiesVak);
+$('#waaier').addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); kiesVak(e); } });
+
+/* ---------- kwartierstaat ---------- */
+const GEN = ['Kwartierdrager', 'Ouders', 'Grootouders', 'Overgrootouders', 'Betovergrootouders', 'Oudouders', 'Oudgrootouders', 'Oudovergrootouders', 'Oudbetovergrootouders', 'Stamouders', 'Stamgrootouders'];
+function kwartieren() {
+  const uit = []; let rij = [[1, P.get(midden)]];
+  while (rij.length && uit.length < 40) {
+    uit.push(rij);
+    rij = rij.flatMap(([n, p]) => [[n * 2, ouder(p, 'vader')], [n * 2 + 1, ouder(p, 'moeder')]]).filter(x => x[1]);
+  }
+  return uit;
+}
+function regelOver(p) {
+  const d = [];
+  if (p.geb || p.gebplaats) d.push('geb. ' + [p.geb, p.gebplaats].filter(Boolean).join(', '));
+  if (p.ovl || p.ovlplaats) d.push('overl. ' + [p.ovl, p.ovlplaats].filter(Boolean).join(', '));
+  if (p.beroep) d.push(p.beroep.toLowerCase());
+  return d.join('; ');
+}
+function tekenLijst() {
+  $('#tab-lijst').innerHTML = '<p>De vader heeft altijd het dubbele nummer van zijn kind, de moeder dat plus één.</p>' + kwartieren().map((rij, g) =>
+    `<div class="generatie"><h3>${GEN[g] || `Generatie ${g + 1}`}</h3>${g ? `<p class="stil">${rij.length} van ${2 ** g} bekend</p>` : ''}<ol>${rij.map(([n, p]) =>
+      `<li><button data-id="${esc(p.id)}"><span class="nr">${n}</span><span><b>${esc(naam(p))}</b>${bewezen(p) ? '' : ' <span class="zonderakte">geen akte</span>'}<br><span class="stil">${esc(regelOver(p))}</span></span></button></li>`).join('')}</ol></div>`).join('');
+}
+
+/* ---------- detailpaneel ---------- */
+const dlg = $('#paneel');
+let tijdelijk = [];
+const fotoUrl = b => { const u = URL.createObjectURL(b); tijdelijk.push(u); return u; };
+function paneel(html) { dlg.innerHTML = `<button class="sluit" data-sluit>Sluiten</button>${html}`; if (!dlg.open) dlg.showModal(); dlg.scrollTop = 0; }
+dlg.addEventListener('close', () => { tijdelijk.forEach(URL.revokeObjectURL); tijdelijk = []; });
+dlg.addEventListener('click', e => {
+  if (e.target === dlg || e.target.closest('[data-sluit]')) return dlg.close();
+  const b = e.target.closest('[data-doe]'); if (!b) return;
+  const { doe, id } = b.dataset;
+  if (doe === 'persoon') toonPersoon(id);
+  if (doe === 'foto') toonFoto(id);
+  if (doe === 'midden') { midden = id; dlg.close(); teken(); scrollTo(0, 0); }
+  if (doe === 'bewerk') bewerkPersoon(id);
+  if (doe === 'ouder') bewerkPersoon(null, { kind: id, w: b.dataset.w });
+  if (doe === 'kindvan') bewerkPersoon(null, { ouder: id });
+  if (doe === 'wispersoon') wisPersoon(id);
+  if (doe === 'wisfoto') wisFoto(id);
+  if (doe === 'download') { const f = fotos.find(x => x.id === id); bewaarBestand(f.blob, f.bestand); }
+});
+const plink = p => `<button class="link" data-doe="persoon" data-id="${esc(p.id)}">${esc(naam(p))}</button>${jaren(p) ? ` <span class="stil">${jaren(p)}</span>` : ''}${bewezen(p) ? '' : ' <span class="zonderakte">geen akte</span>'}`;
+const SOORT = { akte: 'Akte', familie: 'Familie', stamboom: 'Online stamboom' };
+const veiligeUrl = u => /^https?:\/\//i.test(u || '') ? u : '';
+
+function toonPersoon(id) {
+  const p = P.get(id); if (!p) return;
+  if (p.afgeschermd) return paneel(`<h2>Afgeschermd</h2><p>Deze persoon leeft mogelijk nog en staat daarom niet in de openbare versie. Open het privébestand onder Archief om de namen op dit apparaat te zien.</p><div class="rij"><button data-doe="midden" data-id="${esc(id)}">Zet in het midden</button></div>`);
+  const va = P.get(p.vader), mo = P.get(p.moeder), rij = (k, v) => v ? `<dt>${k}</dt><dd>${v}</dd>` : '';
+  const zelf = fotos.filter(f => (f.personen || []).includes(id));
+  const broers = [...P.values()].filter(q => q.id !== id && ((p.vader && q.vader === p.vader) || (p.moeder && q.moeder === p.moeder)));
+  const lijst = l => l.map(q => `<li>${plink(q)}</li>`).join('');
+  paneel(`<h2>${esc(naam(p))}</h2>
+    ${bewezen(p) ? '' : '<p class="zonderakte">Van deze persoon is nog geen akte gevonden. Alles hieronder komt uit een online stamboom.</p>'}
+    <dl>${rij('Roepnaam', esc(p.roepnaam))}${rij('Geboren', esc([p.geb, p.gebplaats].filter(Boolean).join(', ')))}${rij('Overleden', esc([p.ovl, p.ovlplaats].filter(Boolean).join(', ')))}${rij('Beroep', esc(p.beroep))}
+    ${rij('Vader', va && plink(va))}${rij('Moeder', mo && plink(mo))}
+    ${[...partners(p)].map(([q, h]) => rij('Partner', plink(P.get(q)) + (h.datum || h.plaats ? `<br><span class="stil">Getrouwd ${esc([h.datum, h.plaats].filter(Boolean).join(', '))}</span>` : ''))).join('')}</dl>
+    ${p.notitie ? `<p>${esc(p.notitie).replace(/\n/g, '<br>')}</p>` : ''}
+    <div class="rij">${id !== midden ? `<button class="hoofd" data-doe="midden" data-id="${esc(id)}">Zet in het midden</button>` : ''}<button data-doe="bewerk" data-id="${esc(id)}">Bewerken</button>
+      ${va ? '' : `<button data-doe="ouder" data-w="vader" data-id="${esc(id)}">Vader toevoegen</button>`}${mo ? '' : `<button data-doe="ouder" data-w="moeder" data-id="${esc(id)}">Moeder toevoegen</button>`}<button data-doe="kindvan" data-id="${esc(id)}">Kind toevoegen</button></div>
+    ${kinderen(p).length ? `<h3>Kinderen</h3><ul>${lijst(kinderen(p))}</ul>` : ''}
+    ${broers.length ? `<h3>Broers en zussen</h3><ul>${lijst(broers)}</ul>` : ''}
+    ${zelf.length ? `<h3>Foto's</h3><div class="mini">${zelf.map(f => `<button data-doe="foto" data-id="${esc(f.id)}"><img src="${fotoUrl(f.klein)}" alt="${esc(f.titel || f.bestand)}"></button>`).join('')}</div>` : ''}
+    ${(p.bronnen || []).length ? `<h3>Bronnen</h3><ul>${p.bronnen.map(b => `<li><b>${SOORT[b.soort] || 'Bron'}:</b> ${veiligeUrl(b.url) ? `<a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.tekst)}</a>` : esc(b.tekst)}</li>`).join('')}</ul>` : '<p class="stil">Nog geen bron vermeld.</p>'}`);
+}
+
+/* ---------- persoon bewerken ---------- */
+const keuzes = (gekozen, zonder) => '<option value="">Onbekend</option>' + [...P.values()].filter(p => !p.afgeschermd && p.id !== zonder).sort((a, b) => naam(a).localeCompare(naam(b), 'nl')).map(p => `<option value="${esc(p.id)}"${p.id === gekozen ? ' selected' : ''}>${esc(naam(p))}${jaren(p) ? ` (${jaren(p)})` : ''}</option>`).join('');
+function bewerkPersoon(id, nieuw) {
+  const p = id ? P.get(id) : { geslacht: nieuw.w === 'moeder' ? 'v' : 'm', achternaam: nieuw.w === 'vader' ? P.get(nieuw.kind).achternaam : '', bronnen: [] };
+  if (nieuw?.ouder) { const o = P.get(nieuw.ouder), q = [...partners(o).keys()]; p[o.geslacht === 'v' ? 'moeder' : 'vader'] = o.id; if (q.length === 1) p[o.geslacht === 'v' ? 'vader' : 'moeder'] = q[0]; p.achternaam = P.get(p.vader)?.achternaam || ''; }
+  const titel = id ? naam(p) : nieuw.w ? `${nieuw.w === 'vader' ? 'Vader' : 'Moeder'} van ${naam(P.get(nieuw.kind))}` : `Kind van ${naam(P.get(nieuw.ouder))}`;
+  const v = (n, l, x = '') => `<label ${x}>${l}<input name="${n}" value="${esc(p[n])}"></label>`;
+  paneel(`<h2>${esc(titel)}</h2><form class="veld">
+    ${v('voornamen', 'Voornamen')}${v('achternaam', 'Achternaam')}${v('roepnaam', 'Roepnaam')}
+    <label>Geslacht<select name="geslacht"><option value="m">Man</option><option value="v"${p.geslacht === 'v' ? ' selected' : ''}>Vrouw</option><option value="o"${p.geslacht === 'o' ? ' selected' : ''}>Onbekend</option></select></label>
+    ${v('geb', 'Geboren (dd-mm-jjjj of ca. 1900)')}${v('gebplaats', 'Geboorteplaats')}${v('ovl', 'Overleden')}${v('ovlplaats', 'Plaats van overlijden')}${v('beroep', 'Beroep', 'class="breed"')}
+    <label>Vader<select name="vader">${keuzes(p.vader, id)}</select></label><label>Moeder<select name="moeder">${keuzes(p.moeder, id)}</select></label>
+    <label class="breed">Notitie<textarea name="notitie" rows="4">${esc(p.notitie)}</textarea></label>
+    <label>Bron erbij: soort<select name="bsoort"><option value="akte">Akte</option><option value="familie">Familie</option><option value="stamboom">Online stamboom</option></select></label>
+    <label>Bron erbij: omschrijving<input name="btekst" placeholder="Bijvoorbeeld: geboorteakte 460"></label>
+    <label class="breed">Bron erbij: webadres<input name="burl" type="url" placeholder="https://"></label>
+    <div class="rij breed"><button class="hoofd">Opslaan</button><button type="button" data-sluit>Annuleren</button>${id && id !== STAMBOOM.start ? `<button type="button" class="weg" data-doe="wispersoon" data-id="${esc(id)}">Persoon verwijderen</button>` : ''}</div></form>`);
+  dlg.querySelector('form').onsubmit = async e => {
+    e.preventDefault();
+    const d = Object.fromEntries(new FormData(e.target)), q = { ...p, id: id || nieuwId('p'), bronnen: [...(p.bronnen || [])] };
+    for (const k of ['voornamen', 'achternaam', 'roepnaam', 'geslacht', 'geb', 'gebplaats', 'ovl', 'ovlplaats', 'beroep', 'vader', 'moeder', 'notitie']) { const w = d[k].trim(); if (w) q[k] = w; else delete q[k]; }
+    if (d.btekst.trim() || d.burl.trim()) q.bronnen.push({ soort: d.bsoort, tekst: d.btekst.trim() || d.burl.trim(), url: d.burl.trim() });
+    if (maaktKring(q)) return alert('Dit kan niet: iemand zou dan een voorouder van zichzelf zijn.');
+    const op = [q]; if (nieuw?.kind) op.push({ ...P.get(nieuw.kind), [nieuw.w]: q.id });
+    if (await bewaar('personen', op)) { op.forEach(x => eigen.set(x.id, x)); voegSamen(); teken(); toonPersoon(q.id); }
+  };
+}
+function maaktKring(q) {
+  const langs = [q.vader, q.moeder], gezien = new Set();
+  while (langs.length) { const i = langs.pop(); if (!i || gezien.has(i)) continue; if (i === q.id) return true; gezien.add(i); const p = P.get(i); if (p) langs.push(p.vader, p.moeder); }
+  return false;
+}
+async function bewaar(vak, items) {
+  try { await DB.zet(vak, items); navigator.storage?.persist?.(); return true; }
+  catch (e) { alert(e?.name === 'QuotaExceededError' ? 'De opslag van deze browser is vol. Sla het archief op als zip en maak ruimte.' : 'Opslaan is niet gelukt. Privévenster? Probeer het in een gewoon venster.'); return false; }
+}
+async function wisPersoon(id) {
+  if (!confirm(`${naam(P.get(id))} verwijderen? Kinderen en foto's blijven staan.`)) return;
+  const op = [{ id, weg: true }];
+  for (const k of P.values()) if (k.vader === id || k.moeder === id) { const q = { ...k }; if (q.vader === id) delete q.vader; if (q.moeder === id) delete q.moeder; op.push(q); }
+  if (await bewaar('personen', op)) { op.forEach(x => eigen.set(x.id, x)); voegSamen(); dlg.close(); teken(); }
+}
+
+/* ---------- foto's ---------- */
+async function verklein(blob) {
+  const b = await createImageBitmap(blob), s = Math.min(1, 640 / Math.max(b.width, b.height)), c = document.createElement('canvas');
+  c.width = Math.max(1, b.width * s); c.height = Math.max(1, b.height * s);
+  const x = c.getContext('2d'); x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, c.height); x.drawImage(b, 0, 0, c.width, c.height); b.close();
+  return new Promise(ok => c.toBlob(ok, 'image/jpeg', .82));
+}
+async function voegFotos(lijst) {
+  const mis = [], bij = [];
+  for (const f of lijst) {
+    if (fotos.some(x => x.bestand === f.name && x.blob.size === f.size)) { mis.push(`${f.name} (staat er al)`); continue; }
+    try { const n = { id: nieuwId('f'), bestand: f.name, blob: new Blob([await f.arrayBuffer()], { type: f.type }), klein: await verklein(f), titel: '', jaar: '', plaats: '', personen: [], bron: '', achterop: '' };
+      if (!await bewaar('fotos', n)) break; fotos.push(n); bij.push(n); } catch { mis.push(`${f.name} (deze browser kan dit formaat niet lezen)`); }
+  }
+  tekenFotos(); stand(); meld(mis.length ? `Niet toegevoegd: ${mis.join(', ')}` : '');
+  if (bij.length === 1) toonFoto(bij[0].id);
+}
+let albumUrls = [];
+function tekenFotos() {
+  const k = $('#fotoFilter').value, inFoto = new Set(fotos.flatMap(f => f.personen || []));
+  $('#fotoFilter').innerHTML = `<option value="">Alle foto's</option><option value="-"${k === '-' ? ' selected' : ''}>Nog zonder namen</option>` + [...inFoto].map(i => P.get(i)).filter(Boolean).sort((a, b) => naam(a).localeCompare(naam(b), 'nl')).map(p => `<option value="${esc(p.id)}"${k === p.id ? ' selected' : ''}>${esc(naam(p))}</option>`).join('');
+  const l = fotos.filter(f => !k || (k === '-' ? !(f.personen || []).length : (f.personen || []).includes(k))).sort((a, b) => (jaar(a.jaar) || '9999').localeCompare(jaar(b.jaar) || '9999'));
+  albumUrls.forEach(URL.revokeObjectURL); albumUrls = [];
+  $('#album').innerHTML = l.length ? l.map(f => { const u = URL.createObjectURL(f.klein); albumUrls.push(u);
+    const wie = (f.personen || []).map(i => P.get(i)).filter(Boolean).map(naam).join(', ');
+    return `<figure><button data-id="${esc(f.id)}"><img loading="lazy" src="${u}" alt="${esc(f.titel || wie || f.bestand)}"><figcaption><b>${esc(f.titel || wie || 'Nog geen bijschrift')}</b><br>${esc([f.jaar, f.plaats].filter(Boolean).join(', '))}</figcaption></button></figure>`; }).join('')
+    : `<p class="leegte">${fotos.length ? 'Geen foto\'s bij deze keuze.' : 'Sleep foto\'s hierheen of kies Foto\'s toevoegen. Daarna zet je erbij wie erop staat.'}</p>`;
+}
+$('#album').addEventListener('click', e => { const b = e.target.closest('[data-id]'); if (b) toonFoto(b.dataset.id); });
+$('#fotoFilter').onchange = tekenFotos;
+$('#fotoKies').onchange = async e => { await voegFotos([...e.target.files]); e.target.value = ''; };
+addEventListener('dragover', e => { e.preventDefault(); if (!$('#tab-fotos').hidden) $('#album').classList.add('sleep'); });
+addEventListener('dragleave', e => { if (!e.relatedTarget) $('#album').classList.remove('sleep'); });
+addEventListener('drop', e => { e.preventDefault(); $('#album').classList.remove('sleep'); if (!$('#tab-fotos').hidden) voegFotos([...e.dataTransfer.files].filter(f => f.type.startsWith('image/'))); });
+
+function toonFoto(id) {
+  const f = fotos.find(x => x.id === id); if (!f) return;
+  const v = (n, l, x = '') => `<label ${x}>${l}<input name="${n}" value="${esc(f[n])}"></label>`, wie = new Set(f.personen || []);
+  const mensen = [...P.values()].filter(p => !p.afgeschermd).sort((a, b) => wie.has(b.id) - wie.has(a.id) || naam(a).localeCompare(naam(b), 'nl'));
+  paneel(`<h2>${esc(f.titel || 'Foto')}</h2><img class="groot" src="${fotoUrl(f.blob)}" alt="${esc(f.titel || f.bestand)}"><form class="veld">
+    ${v('titel', 'Bijschrift', 'class="breed"')}${v('jaar', 'Jaar of datum')}${v('plaats', 'Plaats')}
+    <div class="breed"><span class="stil">Wie staan erop?</span><div class="kiezer">${mensen.map(p => `<label><input type="checkbox" name="personen" value="${esc(p.id)}"${wie.has(p.id) ? ' checked' : ''}>${esc(naam(p))}${jaren(p) ? ` (${jaren(p)})` : ''}</label>`).join('')}</div></div>
+    ${v('bron', 'Van wie komt de foto?')}${v('achterop', 'Tekst achterop')}
+    <div class="rij breed"><button class="hoofd">Opslaan</button><button type="button" data-doe="download" data-id="${esc(id)}">Origineel downloaden</button><button type="button" class="weg" data-doe="wisfoto" data-id="${esc(id)}">Foto verwijderen</button></div></form>`);
+  dlg.querySelector('form').onsubmit = async e => {
+    e.preventDefault(); const d = new FormData(e.target), n = { ...f, personen: d.getAll('personen') };
+    ['titel', 'jaar', 'plaats', 'bron', 'achterop'].forEach(k => n[k] = d.get(k).trim());
+    if (await bewaar('fotos', n)) { fotos[fotos.indexOf(f)] = n; dlg.close(); tekenFotos(); }
+  };
+}
+async function wisFoto(id) { if (!confirm('Deze foto uit het archief op dit apparaat verwijderen?')) return; await DB.weg('fotos', id); fotos = fotos.filter(f => f.id !== id); dlg.close(); tekenFotos(); stand(); }
+
+/* ---------- uitzoeken ---------- */
+function tekenZoek() {
+  const gaten = kwartieren().flat().filter(([, p]) => !p.afgeschermd).flatMap(([n, p]) => ['vader', 'moeder'].filter(w => !P.has(p[w])).map(w => [p, w]));
+  $('#tab-zoek').innerHTML = `<h2>Uitzoeken</h2>${taken.map(t => `<div class="taak${t.klaar ? ' klaar' : ''}"><label><input type="checkbox" data-taak="${esc(t.id)}"${t.klaar ? ' checked' : ''}><span>${esc(t.tekst)}</span></label><button class="weg" data-wistaak="${esc(t.id)}" aria-label="Verwijder: ${esc(t.tekst)}">Verwijder</button></div>`).join('') || '<p>Er staan nog geen vragen op de lijst.</p>'}
+    <form class="nieuw"><input name="t" placeholder="Wat wil je uitzoeken?" aria-label="Wat wil je uitzoeken?" required><button>Toevoegen</button></form>
+    <h3>Ontbrekende ouders</h3><p class="stil">Gezien vanaf ${esc(naam(P.get(midden)))}.</p><ul class="gaten">${gaten.map(([p, w]) => `<li><button class="link" data-gat="${esc(p.id)}" data-w="${w}">${w === 'vader' ? 'Vader' : 'Moeder'} van ${esc(naam(p))}</button></li>`).join('')}</ul>`;
+}
+$('#tab-zoek').addEventListener('submit', async e => { e.preventDefault(); const t = { id: nieuwId('t'), tekst: new FormData(e.target).get('t').trim(), klaar: false }; if (t.tekst && await bewaar('taken', t)) { taken.push(t); tekenZoek(); } });
+$('#tab-zoek').addEventListener('change', async e => { const t = taken.find(x => x.id === e.target.dataset.taak); if (t) { t.klaar = e.target.checked; await bewaar('taken', t); tekenZoek(); } });
+$('#tab-zoek').addEventListener('click', async e => {
+  const g = e.target.closest('[data-gat]'), w = e.target.closest('[data-wistaak]');
+  if (g) bewerkPersoon(null, { kind: g.dataset.gat, w: g.dataset.w });
+  if (w) { await DB.weg('taken', w.dataset.wistaak); taken = taken.filter(t => t.id !== w.dataset.wistaak); tekenZoek(); }
+});
+
+/* ---------- archief ---------- */
+function bewaarBestand(blob, n) { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = n; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 60000); }
+const vandaag = () => new Date().toLocaleDateString('sv');
+function stand() {
+  const n = [...eigen.values()].filter(p => !p.weg).length;
+  $('#stand').textContent = n || fotos.length || taken.length ? `Op dit apparaat: ${n} eigen of aangepaste personen, ${fotos.length} foto's en ${taken.length} zoekvragen.` : 'Op dit apparaat staat nog niets extra\'s. Je ziet alleen de openbare gegevens.';
+}
+$('#bewaar').onclick = async e => {
+  e.target.disabled = true;
+  try {
+    const lijst = fotos.map(({ blob, klein, ...f }) => ({ ...f, type: blob.type, pad: `fotos/${f.id}-${f.bestand.replace(/[^\w.\-]+/g, '_')}` }));
+    const j = { type: 'familiearchief', versie: 1, gemaakt: vandaag(), personen: [...eigen.values()], taken, fotos: lijst };
+    bewaarBestand(await Zip.maak([{ naam: 'archief.json', blob: new Blob([JSON.stringify(j, null, 1)]) }, ...lijst.map((f, i) => ({ naam: f.pad, blob: fotos[i].blob }))]), `familiearchief-${vandaag()}.zip`);
+  } catch (x) { alert(x.message); }
+  e.target.disabled = false;
+};
+$('#open').onchange = async e => {
+  const f = e.target.files[0]; e.target.value = ''; if (!f) return;
+  try {
+    const zip = /\.zip$/i.test(f.name) ? await Zip.lees(f) : null, tekst = zip ? zip.get('archief.json') : f;
+    if (!tekst) throw new Error('In deze zip zit geen archief.json. Kies een zip die hier is opgeslagen.');
+    let j; try { j = JSON.parse(await tekst.text()); } catch { throw new Error('Dit bestand is niet te lezen als archief.'); }
+    if (j.type !== 'familiearchief') throw new Error('Dit is geen bestand van dit familiearchief.');
+    const ps = (j.personen || []).filter(p => typeof p.id === 'string'), dubbel = ps.filter(p => eigen.has(p.id)).length;
+    if (dubbel && !confirm(`${dubbel} personen staan al op dit apparaat. Vervangen door de versie uit het bestand?`)) return;
+    const fs = []; let mis = 0;
+    for (const { pad, type, ...x } of j.fotos || []) { const b = zip?.get(pad); if (!b) { mis++; continue; } const blob = new Blob([await b.arrayBuffer()], { type }); fs.push({ ...x, blob, klein: await verklein(blob) }); }
+    if (!(await bewaar('personen', ps) && await bewaar('taken', j.taken || []) && await bewaar('fotos', fs))) return;
+    await laad(); teken(); meld(`Geopend: ${ps.length} personen, ${fs.length} foto's en ${(j.taken || []).length} zoekvragen.${mis ? ` ${mis} foto's ontbraken in de zip.` : ''}`);
+  } catch (x) { alert(x.message); }
+};
+$('#wis').onclick = async () => {
+  if (!confirm('Alle eigen gegevens en foto\'s van dit apparaat wissen? Dit kan niet ongedaan worden gemaakt. Heb je een zip opgeslagen?')) return;
+  await Promise.all(['personen', 'fotos', 'taken'].map(v => DB.leeg(v))); await laad(); teken(); meld('Alles van dit apparaat is gewist.');
+};
+$('#gedcom').onclick = () => {
+  const M = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'];
+  const datum = d => { const m = String(d).match(/(\d{1,2})-(\d{1,2})-(\d{4})/); return m ? `${+m[1]} ${M[m[2] - 1]} ${m[3]}` : (/ca/.test(d) ? 'ABT ' : '') + jaar(d); };
+  const L = ['0 HEAD', '1 SOUR FAMILIEARCHIEF', '1 GEDC', '2 VERS 5.5.1', '2 FORM LINEAGE-LINKED', '1 CHAR UTF-8', '1 SUBM @SUB@', '0 @SUB@ SUBM', '1 NAME Familiearchief'], gez = new Map(), sch = t => String(t).replace(/\s*\n\s*/g, ' ').replace(/@/g, '@@');
+  const wie = [...P.values()].filter(p => metOnbewezen || bewezen(p)), er = new Set(wie.map(p => p.id));
+  const gezin = (v, m) => { const k = `${v || ''}|${m || ''}`; if (!gez.has(k)) gez.set(k, { nr: gez.size + 1, v, m, kids: [] }); return gez.get(k); };
+  for (const p of wie) {
+    const v = er.has(p.vader) ? p.vader : '', m = er.has(p.moeder) ? p.moeder : ''; if (v || m) gezin(v, m).kids.push(p.id);
+    for (const h of p.huwelijken || []) if (er.has(h.partner)) { const g = p.geslacht === 'v' ? gezin(h.partner, p.id) : gezin(p.id, h.partner); g.h = h; }
+  }
+  const lang = (n, tag, t) => { const s = sch(t); L.push(`${n} ${tag} ${s.slice(0, 200)}`); for (let i = 200; i < s.length; i += 200) L.push(`${n + 1} CONC ${s.slice(i, i + 200)}`); };
+  for (const p of wie) {
+    L.push(`0 @${p.id}@ INDI`, `1 NAME ${p.afgeschermd ? 'Afgeschermd //' : `${sch(p.voornamen || '')} /${sch(p.achternaam || '')}/`}`, `1 SEX ${{ m: 'M', v: 'F' }[p.geslacht] || 'U'}`);
+    for (const [t, d, pl] of [['BIRT', p.geb, p.gebplaats], ['DEAT', p.ovl, p.ovlplaats]]) if (d || pl) { L.push(`1 ${t}`); if (d) L.push(`2 DATE ${datum(d)}`); if (pl) L.push(`2 PLAC ${sch(pl)}`); }
+    if (p.beroep) L.push(`1 OCCU ${sch(p.beroep)}`); if (p.notitie) lang(1, 'NOTE', p.notitie);
+    for (const b of p.bronnen || []) lang(1, 'NOTE', `Bron: ${b.tekst} ${b.url || ''}`);
+    for (const g of gez.values()) { if (g.kids.includes(p.id)) L.push(`1 FAMC @F${g.nr}@`); if (g.v === p.id || g.m === p.id) L.push(`1 FAMS @F${g.nr}@`); }
+  }
+  for (const g of gez.values()) {
+    L.push(`0 @F${g.nr}@ FAM`); if (g.v) L.push(`1 HUSB @${g.v}@`); if (g.m) L.push(`1 WIFE @${g.m}@`); g.kids.forEach(k => L.push(`1 CHIL @${k}@`));
+    if (g.h) { L.push('1 MARR'); if (g.h.datum) L.push(`2 DATE ${datum(g.h.datum)}`); if (g.h.plaats) L.push(`2 PLAC ${sch(g.h.plaats)}`); }
+  }
+  bewaarBestand(new Blob(['\ufeff' + [...L, '0 TRLR', ''].join('\r\n')], { type: 'text/plain' }), `familiearchief-${vandaag()}.ged`);
+};
+
+/* ---------- tabs en start ---------- */
+function teken() {
+  const m = P.get(midden);
+  $('#waaierTitel').textContent = m.afgeschermd ? 'Voorouders' : `Voorouders van ${naam(m)}`;
+  $('#terug').hidden = midden === STAMBOOM.start;
+  $('#namen').innerHTML = [...P.values()].filter(p => !p.afgeschermd).map(p => `<option value="${esc(naam(p) + (jaren(p) ? ` (${jaren(p)})` : ''))}">`).join('');
+  tekenWaaier(); tekenLijst(); tekenFotos(); tekenZoek(); stand();
+}
+function tab(n) {
+  if (!document.getElementById('tab-' + n)) n = 'waaier';
+  document.querySelectorAll('main>section').forEach(s => s.hidden = s.id !== 'tab-' + n);
+  document.querySelectorAll('nav button').forEach(b => b.dataset.tab === n ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current'));
+  if (n === 'waaier') { const v = $('.waaiervak'); v.scrollLeft = (v.scrollWidth - v.clientWidth) / 2; }
+  $('#boombalk').hidden = !['waaier', 'lijst'].includes(n);
+}
+document.querySelector('nav').addEventListener('click', e => { const t = e.target.dataset.tab; if (t) location.hash = t; });
+addEventListener('hashchange', () => tab(location.hash.slice(1)));
+$('#tab-lijst').addEventListener('click', e => { const b = e.target.closest('[data-id]'); if (b) toonPersoon(b.dataset.id); });
+$('#terug').onclick = () => { midden = STAMBOOM.start; teken(); };
+$('#onbewezen').onchange = e => { metOnbewezen = e.target.checked; teken(); };
+$('#zoekNaam').addEventListener('change', e => {
+  const t = e.target.value.trim().toLowerCase(); if (!t) return;
+  const p = [...P.values()].filter(p => !p.afgeschermd), met = q => (naam(q) + (jaren(q) ? ` (${jaren(q)})` : '')).toLowerCase();
+  const r = p.find(q => met(q) === t) || p.find(q => met(q).includes(t)); if (r) { toonPersoon(r.id); e.target.value = ''; } else meld(`Niemand gevonden met de naam "${e.target.value}".`);
+});
+laad().then(() => { teken(); tab(location.hash.slice(1)); });

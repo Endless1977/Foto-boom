@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Familiearchief Zuijdervliet en Van Zeeland</title>
+<link rel="icon" href="img/wapen.png">
+<link rel="stylesheet" href="stijl.css">
+</head>
+<body>
+<header class="kop">
+  <img src="img/wapen.png" alt="Wapen met zwaan, vijf sterren en golven" width="60" height="78">
+  <div>
+    <h1>Familiearchief</h1>
+    <p>Zuijdervliet en Van Zeeland</p>
+  </div>
+  <nav aria-label="Onderdelen">
+    <button data-tab="waaier" aria-current="page">Stamboom</button>
+    <button data-tab="lijst">Kwartierstaat</button>
+    <button data-tab="fotos">Foto's</button>
+    <button data-tab="zoek">Uitzoeken</button>
+    <button data-tab="beheer">Archief</button>
+  </nav>
+</header>
+
+<p id="melding" class="melding" role="status" hidden></p>
+
+<main>
+  <div class="balk" id="boombalk">
+    <h2 id="waaierTitel"></h2>
+    <button id="terug" hidden>Terug naar het begin</button>
+    <label class="vink"><input type="checkbox" id="onbewezen"> Toon ook lijnen zonder akte</label>
+    <input id="zoekNaam" type="search" list="namen" placeholder="Zoek een naam" aria-label="Zoek een naam">
+    <datalist id="namen"></datalist>
+  </div>
+
+  <section id="tab-waaier">
+    <div class="waaiervak"><svg id="waaier" role="group" aria-label="Waaier met voorouders"></svg></div>
+    <ul class="uitleg" id="legenda"></ul>
+  </section>
+
+  <section id="tab-lijst" hidden></section>
+
+  <section id="tab-fotos" hidden>
+    <div class="balk">
+      <h2>Foto's</h2>
+      <label class="knop hoofd">Foto's toevoegen<input id="fotoKies" type="file" accept="image/*" multiple></label>
+      <select id="fotoFilter" aria-label="Toon foto's van"></select>
+    </div>
+    <div id="album"></div>
+  </section>
+
+  <section id="tab-zoek" hidden></section>
+
+  <section id="tab-beheer" hidden>
+    <h2>Archief bewaren en openen</h2>
+    <p id="stand"></p>
+    <div class="acties">
+      <label class="knop hoofd">Bestand openen<input id="open" type="file" accept=".json,.zip,application/json,application/zip"></label>
+      <button id="bewaar">Archief opslaan als zip</button>
+      <button id="gedcom">Stamboom opslaan als GEDCOM</button>
+      <button id="wis" class="weg">Alles van dit apparaat wissen</button>
+    </div>
+    <h3>Waar staan de gegevens?</h3>
+    <p>Alles wat je toevoegt of opent blijft in deze browser op dit apparaat. Er wordt niets naar GitHub of naar een server gestuurd. Een ander apparaat ziet het dus pas als je daar de zip opent.</p>
+    <p>Browsers kunnen opgeslagen gegevens opruimen. Sla daarom na elke sessie een zip op. Die bevat de originele foto's, de bijschriften en alle personen.</p>
+    <p>GEDCOM is het uitwisselformaat van stamboomprogramma's. Foto's gaan daar niet in mee, levende familieleden wel.</p>
+  </section>
+</main>
+
+<dialog id="paneel" aria-label="Details"></dialog>
+<script src="data/stamboom.js"></script>
+<script src="zip.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
