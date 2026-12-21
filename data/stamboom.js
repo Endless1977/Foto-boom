@@ -36,11 +36,17 @@ window.STAMBOOM = {
    "moeder": "k13",
    "huwelijken": [
     {
-     "partner": "k7"
+     "partner": "k7",
+     "datum": "17-06-1953",
+     "plaats": "Den Haag"
     }
    ],
    "notitie": "Begraven in Ugchelen, samen met zijn vrouw. De plaats van overlijden is nog niet bekend. In het trouwboekje van zijn ouders staat hij als zesde van twaalf kinderen. De geboortedatum staat ook op hun gezinskaart.",
    "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Trouwboekje van Barend van Zeeland en Martha Ivens, Den Haag 17-06-1953 (in bezit van de familie)"
+    },
     {
      "soort": "akte",
      "tekst": "Trouwboekje van Wilhelmus van Zeeland en Margaretha Vogel, Den Haag 17-09-1919 (in bezit van de familie)"
@@ -66,11 +72,16 @@ window.STAMBOOM = {
    "achternaam": "Ivens",
    "geslacht": "v",
    "geb": "14-02-1932",
+   "gebplaats": "Rotterdam",
    "ovl": "24-05-2011",
    "vader": "k14",
    "moeder": "k15",
    "notitie": "Begraven in Ugchelen, samen met haar man. De plaats van overlijden is nog niet bekend. De geboorteakte is volgens de familie bij het archief in Rotterdam te vinden. In Open Archieven stond zij nog niet.",
    "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Trouwboekje van Barend van Zeeland en Martha Ivens, Den Haag 17-06-1953 (in bezit van de familie)"
+    },
     {
      "soort": "familie",
      "tekst": "Eigen opgave, december 2026"
