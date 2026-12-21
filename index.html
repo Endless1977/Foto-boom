@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>Familiearchief Zuijdervliet en Van Zeeland</title>
 <link rel="icon" href="img/wapen.png">
-<link rel="stylesheet" href="stijl.css">
+<link rel="stylesheet" href="stijl.css?v=20261221c">
 </head>
 <body>
 <header class="kop">
@@ -17,6 +17,7 @@
   </div>
   <nav aria-label="Onderdelen">
     <button data-tab="waaier" aria-current="page">Stamboom</button>
+    <button data-tab="families">Families</button>
     <button data-tab="lijst">Kwartierstaat</button>
     <button data-tab="fotos">Foto's</button>
     <button data-tab="zoek">Uitzoeken</button>
@@ -38,7 +39,22 @@
   <section id="tab-waaier">
     <div class="waaiervak"><svg id="waaier" role="group" aria-label="Waaier met voorouders"></svg></div>
     <ul class="uitleg" id="legenda"></ul>
+    <div id="lijnen"></div>
   </section>
+
+  <section id="tab-begin" hidden>
+    <h2>Welkom bij het familiearchief</h2>
+    <p>Je hebt een bestand gekregen met de familie erin. Dat open je hier één keer. Daarna onthoudt deze telefoon het.</p>
+    <ol class="stappen">
+      <li><b>Bewaar het bestand op je telefoon.</b> Tik het in WhatsApp of je mail aan en kies bewaren of downloaden. Pak het niet uit.</li>
+      <li><b>Tik op de knop hieronder</b> en kies het bestand. De naam begint met "familiearchief".</li>
+    </ol>
+    <label class="knop hoofd groteknop">Kies het bestand<input id="openBegin" type="file" accept=".zip,.json,application/zip,application/json"></label>
+    <p><b>Heb je een iPhone?</b> Zet deze pagina dan eerst op je beginscherm: tik op delen en kies "Zet op beginscherm". Open hem daarna vanaf je beginscherm en kies daar het bestand. Anders kan de telefoon het na een week vergeten.</p>
+    <p class="stil">De gegevens blijven op jouw telefoon. Niemand anders kan ze zien.</p>
+  </section>
+
+  <section id="tab-families" hidden></section>
 
   <section id="tab-lijst" hidden></section>
 
@@ -70,8 +86,8 @@
 </main>
 
 <dialog id="paneel" aria-label="Details"></dialog>
-<script src="data/stamboom.js"></script>
-<script src="zip.js"></script>
-<script src="app.js"></script>
+<script src="data/stamboom.js?v=20261221c"></script>
+<script src="zip.js?v=20261221c"></script>
+<script src="app.js?v=20261221c"></script>
 </body>
 </html>

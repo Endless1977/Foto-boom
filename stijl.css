@@ -30,7 +30,7 @@ main{padding:1.4rem clamp(1rem,3vw,2.5rem) 4rem;max-width:1500px;margin:auto}
 .vink{display:flex;align-items:center;gap:.5rem;cursor:pointer;min-height:44px}
 .vink input{width:1.3rem;height:1.3rem;accent-color:var(--golf)}
 button,.knop,input,select,textarea{font:inherit;color:inherit}
-.balk button,.knop,.acties button,dialog button,.taak button,.nieuw button{background:var(--zwaan);border:1.5px solid var(--inkt);padding:.4rem .9rem;border-radius:3px;cursor:pointer;min-height:44px;display:inline-flex;align-items:center}
+.balk button,.knop,#tab-families .rij button,.acties button,dialog button,.taak button,.nieuw button{background:var(--zwaan);border:1.5px solid var(--inkt);padding:.4rem .9rem;border-radius:3px;cursor:pointer;min-height:44px;display:inline-flex;align-items:center}
 .knop{position:relative}
 .knop:focus-within{outline:3px solid var(--oranje);outline-offset:2px}
 .knop input[type=file]{position:absolute;opacity:0;width:1px;height:1px}
@@ -40,7 +40,7 @@ button.weg{border-color:#a02036!important;color:#a02036}
 input:not([type=checkbox]):not([type=file]),select,textarea{background:var(--zwaan);border:1.5px solid #8a82a6;border-radius:3px;padding:.45rem .6rem;min-height:44px;max-width:100%}
 
 .waaiervak{overflow-x:auto}
-#waaier{display:block;width:100%;min-width:900px;height:auto}
+#waaier{display:block;width:100%;min-width:1050px;height:auto}
 #waaier text{font-family:"Alegreya Sans",sans-serif;fill:var(--inkt);text-anchor:middle;pointer-events:none}
 #waaier .naam{font-weight:700}
 #waaier .vak{cursor:pointer}
@@ -55,6 +55,20 @@ input:not([type=checkbox]):not([type=file]),select,textarea{background:var(--zwa
 #waaier .meer{fill:var(--inkt);stroke:none}
 .uitleg{list-style:none;display:flex;flex-wrap:wrap;gap:.3rem 1.6rem;padding:0;margin:1rem 0;color:var(--stil)}
 .uitleg i{display:inline-block;width:1em;height:1em;vertical-align:-.12em;margin-right:.4em}
+
+.stappen{max-width:60ch;padding-left:1.4rem} .stappen li{margin:.8rem 0}
+.groteknop{font-size:1.3rem;padding:.9rem 1.6rem;margin:.6rem 0 1.2rem}
+#lijnen{margin-top:2.4rem}
+.lijnen{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,26rem),1fr));gap:0 2.5rem;align-items:start}
+.lijnen details{border-bottom:1px solid var(--lijn)}
+.lijnen summary{cursor:pointer;padding:.55rem 0;min-height:44px}
+.lijnen summary b{font-size:1.15rem}
+.lijnen ol{margin:.2rem 0 1rem;padding-left:1.8rem} .lijnen li{padding:.2rem 0}
+#tab-families .rij button[aria-pressed=true]{background:var(--inkt);color:var(--zwaan)}
+.takken,.takken ul{list-style:none;margin:0;padding:0}
+.takken ul{margin:.3rem 0 .3rem .5rem;padding-left:1.3rem;border-left:2px solid var(--golf)}
+.takken li{padding:.35rem 0}
+.tip{background:#ffe2bd;color:#442500;padding:.6rem .9rem}
 
 .generatie{border-top:2px solid var(--inkt);margin-top:1.6rem;padding-top:.6rem}
 .generatie h3{margin-top:0}

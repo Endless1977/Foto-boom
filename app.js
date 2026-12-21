@@ -41,8 +41,9 @@ const eigenFotos = () => fotos.filter(f => !f.url);
 function voegSamen() {
   P = new Map(STAMBOOM.personen.map(p => [p.id, p]));
   for (const p of eigen.values()) {
-    // Ongewijzigde kopieën uit het eerste privébestand wijken voor de openbare versie, zodat updates zichtbaar worden.
-    if (['k6', 'k7'].includes(p.id) && !p.weg && !p.gewijzigd && !p.ovl && (p.bronnen || []).length === (p.id === 'k6' ? 2 : 1)) continue;
+    const o = P.get(p.id);
+    // Een ongewijzigde kopie uit een oudere zip mag nieuwere openbare gegevens niet verbergen.
+    if (o && !p.weg && !p.gewijzigd) { P.set(p.id, o.afgeschermd ? { ...p, vader: p.vader || o.vader, moeder: p.moeder || o.moeder } : o); continue; }
     p.weg ? P.delete(p.id) : P.set(p.id, p);
   }
   if (!P.has(midden)) midden = STAMBOOM.start;
@@ -72,7 +73,7 @@ function partners(p) {
 function meld(t) { const m = $('#melding'); m.textContent = t; m.hidden = !t; }
 
 /* ---------- waaier ---------- */
-const STRALEN = [0, 118, 222, 336, 462, 600, 742], TINT = ['#f6b873', '#e59aa8', '#b3a6e6', '#8fcdc1'];
+const STRALEN = [0, 118, 222, 336, 462, 600, 742, 890], TINT = ['#f6b873', '#e59aa8', '#b3a6e6', '#8fcdc1'];
 const punt = (r, a) => `${(r * Math.cos(a)).toFixed(1)} ${(-r * Math.sin(a)).toFixed(1)}`;
 function ring(r1, r2, a1, a2) { // a1 > a2, van links naar rechts
   const boog = a1 - a2 > Math.PI ? 1 : 0;
@@ -90,10 +91,10 @@ function kort(p, max) {
   return [v[0], ...v.slice(1).map(x => x[0] + '.'), a].join(' ');
 }
 function tekenWaaier() {
-  const s = $('#waaier'), W = STRALEN[6]; let h = '';
+  const s = $('#waaier'), W = STRALEN[7]; let h = '';
   s.setAttribute('viewBox', `${-W - 8} ${-W - 8} ${2 * W + 16} ${W + 16}`);
   const vakken = [[P.get(midden)]];
-  for (let g = 1; g < 6; g++) vakken[g] = vakken[g - 1].flatMap(p => [ouder(p, 'vader'), ouder(p, 'moeder')]);
+  for (let g = 1; g < 7; g++) vakken[g] = vakken[g - 1].flatMap(p => [ouder(p, 'vader'), ouder(p, 'moeder')]);
   vakken.forEach((rij, g) => rij.forEach((p, i) => {
     const stap = Math.PI / rij.length, a1 = Math.PI - i * stap, a2 = a1 - stap, m = (a1 + a2) / 2;
     const r1 = STRALEN[g], r2 = STRALEN[g + 1], kind = g ? vakken[g - 1][i >> 1] : null, w = i % 2 ? 'moeder' : 'vader';
@@ -102,18 +103,18 @@ function tekenWaaier() {
     const radiaal = g >= 4, graden = 90 - m * 180 / Math.PI, r = g ? (r1 + r2) / 2 : 52;
     let draai = graden; if (radiaal) draai = graden + (m > Math.PI / 2 ? 90 : -90);
     const plek = `translate(${punt(r, m)}) rotate(${draai.toFixed(1)})`;
-    const maat = g === 5 ? 15 : g === 4 ? 14 : 17;
+    const maat = g === 6 ? 15 : g === 5 ? 16 : g === 4 ? 14 : 17;
     let rg, klas = 'vak', label;
     if (p) {
-      const max = g === 0 ? 17 : g === 1 ? 24 : g === 2 ? 20 : g === 3 ? 17 : 19;
-      rg = regels(kort(p, g === 5 ? 34 : 46), max).slice(0, g === 5 ? 2 : 3).map(t => ['naam', t]);
+      const max = g === 0 ? 17 : g === 1 ? 24 : g === 2 ? 20 : g === 3 ? 17 : g === 6 ? 24 : 19;
+      rg = regels(kort(p, g === 6 ? 19 : g === 5 ? 34 : 46), max).slice(0, g === 6 ? 1 : g === 5 ? 2 : 3).map(t => ['naam', t]);
       if (jaren(p)) rg.push(['', jaren(p)]);
       klas += g ? '' : ' midden'; if (!bewezen(p)) klas += ' zonder'; label = `${naam(p)} ${jaren(p)}`;
     } else { rg = [['', verborgen(kind, w) ? 'Geen akte' : kind.afgeschermd ? '' : `+ ${w}`]]; klas += ' leeg'; label = `${w} van ${naam(kind)} ontbreekt`; }
     const lh = maat * 1.08, y0 = -(rg.length - 1) * lh / 2 + maat * .33;
     h += `<g class="${klas}" tabindex="0" role="button" aria-label="${esc(label)}" data-${p ? `id="${esc(p.id)}"` : `kind="${esc(kind.id)}" data-w="${w}"`}><path d="${d}"${p && kleur ? ` fill="${kleur}"` : ''}/>`
       + `<text transform="${plek}" font-size="${maat}">${rg.map(([k, t], n) => `<tspan class="${k}" x="0" y="${(y0 + n * lh).toFixed(1)}">${esc(t)}</tspan>`).join('')}</text>`
-      + (p && g === 5 && (ouder(p, 'vader') || ouder(p, 'moeder')) ? `<circle class="meer" cx="${punt(r2 - 9, m).split(' ')[0]}" cy="${punt(r2 - 9, m).split(' ')[1]}" r="4.5"/>` : '') + '</g>';
+      + (p && g === 6 && (ouder(p, 'vader') || ouder(p, 'moeder')) ? `<circle class="meer" cx="${punt(r2 - 1, m).split(' ')[0]}" cy="${punt(r2 - 1, m).split(' ')[1]}" r="4.5"/>` : '') + '</g>';
   }));
   s.innerHTML = h;
   const v = ['vader', 'moeder'], leg = vakken[2].map((p, i) => p ? `<li><i style="background:${TINT[i]}"></i>${esc(p.achternaam || naam(p))}</li>` : '').join('');
@@ -130,6 +131,39 @@ function kiesVak(e) {
 }
 $('#waaier').addEventListener('click', kiesVak);
 $('#waaier').addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); kiesVak(e); } });
+
+/* ---------- lijnen voorbij de waaier ---------- */
+function tekenLijnen() {
+  const kant = kanten(), uit = [], gezien = new Set();
+  const start = P.get(midden), rij = [[start, 0]];
+  for (let n = 0; n < rij.length && n < 4000; n++) {
+    const [kop, g0] = rij[n]; const lijn = []; let p = kop;
+    while (p && !gezien.has(p.id)) { gezien.add(p.id); lijn.push(p); const m = ouder(p, 'moeder'); if (m) rij.push([m, g0 + lijn.length]); p = ouder(p, 'vader'); }
+    const naamgever = lijn.find(x => !x.afgeschermd && x.achternaam), eind = lijn[lijn.length - 1];
+    if (naamgever && lijn.length > 1 && g0 + lijn.length > 6) uit.push({ lijn, g0, kop: naamgever.achternaam, eind, kant: [...(kant.get(lijn[lijn.length - 1].id) || ['v'])][0] });
+  }
+  uit.sort((a, b) => (b.g0 + b.lijn.length) - (a.g0 + a.lijn.length));
+  const blok = l => `<details><summary><b>${esc(l.kop)}</b> <span>tot ${esc(l.eind.schakel ? 'een onbekende schakel' : naam(l.eind))}${jaren(l.eind) ? `, ${jaren(l.eind)}` : ''}</span> ${merk(l.eind)}</summary><ol>${l.lijn.map(p => `<li><button class="link" data-id="${esc(p.id)}">${esc(naam(p))}</button> <span class="stil">${esc(regelOver(p))}</span> ${merk(p)}</li>`).join('')}</ol></details>`;
+  const deel = (k, t) => { const r = uit.filter(l => l.kant === k); return r.length ? `<div><h3>${t}</h3>${r.map(blok).join('')}</div>` : ''; };
+  $('#lijnen').innerHTML = uit.length ? `<h2>Hoe ver gaat elke lijn terug?</h2><p>Dit zijn de families die verder gaan dan de waaier. Open een naam om de lijn van kind naar vader te zien.</p><div class="lijnen">${deel('v', 'Kant van vader')}${deel('m', 'Kant van moeder')}</div>` : '';
+}
+$('#lijnen').addEventListener('click', e => { const b = e.target.closest('[data-id]'); if (b) toonPersoon(b.dataset.id); });
+
+/* ---------- families: nakomelingen ---------- */
+let stamouder = 'k8'; try { stamouder = localStorage.stam || stamouder; } catch {}
+function tekenFamilies() {
+  const keus = [['k8', 'Zuijdervliet en Lips'], ['k12', 'Van Zeeland en Vogel'], ['k14', 'Ivens en Müller'], ['k30', 'Müller en Althaus']].filter(([i]) => P.has(i));
+  let aantal = 0, dicht = 0;
+  const tak = (p, pad) => {
+    const ps = [...partners(p)].map(([q]) => P.get(q)), ks = pad.includes(p.id) ? [] : kinderen(p); aantal++; if (p.afgeschermd) dicht++;
+    const wie = q => q.afgeschermd ? '<span class="stil">Afgeschermd</span>' : `<button class="link" data-id="${esc(q.id)}">${esc(naam(q))}</button>${q.roepnaam ? ` (${esc(q.roepnaam)})` : ''}${jaren(q) ? ` <span class="stil">${jaren(q)}</span>` : ''}`;
+    return `<li>${wie(p)}${ps.length ? `<br><span class="stil">met</span> ${ps.map(wie).join(' <span class="stil">en</span> ')}` : ''}${ks.length ? `<ul>${ks.map(k => tak(k, [...pad, p.id])).join('')}</ul>` : ''}</li>`;
+  };
+  const boom = P.has(stamouder) ? `<ul class="takken">${tak(P.get(stamouder), [])}</ul>` : '';
+  $('#tab-families').innerHTML = `<h2>Families</h2><p>Kies een echtpaar en zie al hun kinderen, kleinkinderen en verder.</p><div class="rij">${keus.map(([i, t]) => `<button data-stam="${i}" aria-pressed="${i === stamouder}">${t}</button>`).join('')}</div>
+    <p class="stil">${aantal} ${aantal === 1 ? 'persoon' : 'personen'}, zonder de partners.</p>${dicht || !eigen.size ? '<p class="tip">Hier ontbreken mensen. Levende familie en een deel van de broers en zussen staan alleen in de privé-zip. Open die onder Archief.</p>' : ''}${boom}`;
+}
+$('#tab-families').addEventListener('click', e => { const s = e.target.closest('[data-stam]'), b = e.target.closest('[data-id]'); if (s) { stamouder = s.dataset.stam; tekenFamilies(); } else if (b) toonPersoon(b.dataset.id); });
 
 /* ---------- kwartierstaat ---------- */
 const GEN = ['Kwartierdrager', 'Ouders', 'Grootouders', 'Overgrootouders', 'Betovergrootouders', 'Oudouders', 'Oudgrootouders', 'Oudovergrootouders', 'Oudbetovergrootouders', 'Stamouders', 'Stamgrootouders', 'Stamovergrootouders'];
@@ -329,6 +363,7 @@ $('#tab-zoek').addEventListener('click', async e => {
 
 /* ---------- archief ---------- */
 function bewaarBestand(blob, n) { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = n; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 60000); }
+const uitgave = () => { try { return localStorage.uitgave || ''; } catch { return ''; } };
 const vandaag = () => new Date().toLocaleDateString('sv');
 function stand() {
   const n = [...eigen.values()].filter(p => !p.weg).length, fn = eigenFotos().length;
@@ -338,12 +373,12 @@ $('#bewaar').onclick = async e => {
   e.target.disabled = true;
   try {
     const mijn = eigenFotos(), lijst = mijn.map(({ blob, klein, ...f }) => ({ ...f, type: blob.type, pad: `fotos/${f.id}-${f.bestand.replace(/[^\w.\-]+/g, '_')}` }));
-    const j = { type: 'familiearchief', versie: 1, gemaakt: vandaag(), personen: [...eigen.values()], taken, fotos: lijst };
+    const j = { type: 'familiearchief', versie: 1, uitgave: uitgave(), gemaakt: vandaag(), personen: [...eigen.values()], taken, fotos: lijst };
     bewaarBestand(await Zip.maak([{ naam: 'archief.json', blob: new Blob([JSON.stringify(j, null, 1)]) }, ...lijst.map((f, i) => ({ naam: f.pad, blob: mijn[i].blob }))]), `familiearchief-${vandaag()}.zip`);
   } catch (x) { alert(x.message); }
   e.target.disabled = false;
 };
-$('#open').onchange = async e => {
+$('#open').onchange = $('#openBegin').onchange = async e => {
   const f = e.target.files[0]; e.target.value = ''; if (!f) return;
   try {
     const zip = /\.zip$/i.test(f.name) ? await Zip.lees(f) : null, tekst = zip ? zip.get('archief.json') : f;
@@ -355,7 +390,10 @@ $('#open').onchange = async e => {
     const fs = []; let mis = 0;
     for (const { pad, type, ...x } of j.fotos || []) { const b = zip?.get(pad); if (!b) { mis++; continue; } const blob = new Blob([await b.arrayBuffer()], { type }); fs.push({ ...x, blob, klein: await verklein(blob) }); }
     if (!(await bewaar('personen', ps) && await bewaar('taken', j.taken || []) && await bewaar('fotos', fs))) return;
+    try { localStorage.uitgave = j.uitgave || ''; if (j.stam) localStorage.stam = j.stam; } catch {}
+    if (j.stam) stamouder = j.stam;
     await laad(); teken(); meld(`Geopend: ${ps.length} personen, ${fs.length} foto's en ${(j.taken || []).length} zoekvragen.${mis ? ` ${mis} foto's ontbraken in de zip.` : ''}`);
+    if (location.hash === '#begin') { location.hash = 'families'; scrollTo(0, 0); }
   } catch (x) { alert(x.message); }
 };
 $('#wis').onclick = async () => {
@@ -393,7 +431,7 @@ function teken() {
   $('#waaierTitel').textContent = m.afgeschermd ? 'Voorouders' : `Voorouders van ${naam(m)}`;
   $('#terug').hidden = midden === STAMBOOM.start;
   $('#namen').innerHTML = [...P.values()].filter(p => !p.afgeschermd).map(p => `<option value="${esc(naam(p) + (jaren(p) ? ` (${jaren(p)})` : ''))}">`).join('');
-  tekenWaaier(); tekenLijst(); tekenFotos(); tekenZoek(); stand();
+  tekenWaaier(); tekenLijnen(); tekenFamilies(); tekenLijst(); tekenFotos(); tekenZoek(); stand();
 }
 function tab(n) {
   if (!document.getElementById('tab-' + n)) n = 'waaier';
@@ -412,4 +450,7 @@ $('#zoekNaam').addEventListener('change', e => {
   const p = [...P.values()].filter(p => !p.afgeschermd), met = q => (naam(q) + (jaren(q) ? ` (${jaren(q)})` : '')).toLowerCase();
   const r = p.find(q => met(q) === t) || p.find(q => met(q).includes(t)); if (r) { toonPersoon(r.id); e.target.value = ''; } else meld(`Niemand gevonden met de naam "${e.target.value}".`);
 });
-laad().then(() => { teken(); tab(location.hash.slice(1)); });
+laad().then(() => {
+  teken(); tab(location.hash.slice(1));
+  if (eigen.size && uitgave() < (STAMBOOM.uitgave || '')) meld('De privégegevens op dit apparaat zijn van een oudere zip. Open de nieuwste zip onder Archief om alles te zien.');
+});
