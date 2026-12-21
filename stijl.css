@@ -68,6 +68,9 @@ input:not([type=checkbox]):not([type=file]),select,textarea{background:var(--zwa
 .zonderakte{color:#8b3d00}
 
 #album{background:var(--schild);padding:clamp(1rem,3vw,2.5rem);display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:2rem 1.6rem;align-items:start;min-height:320px}
+#album h3{grid-column:1/-1;margin:0;padding-bottom:.5rem;border-bottom:3px solid var(--oranje);color:#fff;font-size:1.5rem;display:flex;flex-wrap:wrap;gap:.2rem 1rem;align-items:baseline;justify-content:space-between}
+#album figure+h3{margin-top:2.5rem}
+#album h3 span{font-size:1rem;font-weight:400;color:#cfc7ee}
 #album figure{margin:0;color:#e6e1f7}
 #album figure button{all:unset;cursor:pointer;display:block;width:100%}
 #album figure button:focus-visible{outline:3px solid var(--oranje);outline-offset:4px}

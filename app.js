@@ -261,14 +261,30 @@ async function voegFotos(lijst) {
   if (bij.length === 1) toonFoto(bij[0].id);
 }
 let albumUrls = [];
+// Verdeelt iedereen over de kant van vader (v) en de kant van moeder (m), gezien vanaf het startpunt van de boom.
+function kanten() {
+  const uit = new Map(), start = P.get(STAMBOOM.start), zet = (id, k) => { const o = uit.get(id) || new Set(), n = o.size; [...k].forEach(x => o.add(x)); uit.set(id, o); return o.size > n; };
+  const omhoog = (id, k) => { while (id && P.has(id) && !uit.get(id)?.has(k)) { zet(id, k); omhoog(P.get(id).moeder, k); id = P.get(id).vader; } };
+  omhoog(start?.vader, 'v'); omhoog(start?.moeder, 'm');
+  const voor = new Set(uit.keys());
+  for (let bezig = true; bezig;) { // broers, zussen en nakomelingen volgen hun ouders, hun partners volgen hen
+    bezig = false;
+    for (const p of P.values()) if (!voor.has(p.id)) for (const o of [p.vader, p.moeder]) if (uit.has(o) && zet(p.id, uit.get(o))) bezig = true;
+    for (const p of P.values()) for (const h of p.huwelijken || []) for (const [a, b] of [[p.id, h.partner], [h.partner, p.id]]) if (uit.has(a) && !voor.has(b) && P.has(b) && zet(b, uit.get(a))) bezig = true;
+  }
+  return uit;
+}
+const ALBUMDELEN = [['v', 'Zuijdervliet, de kant van vader'], ['m', 'Van Zeeland, de kant van moeder'], ['vm', 'Beide kanten'], ['', 'Nog niet ingedeeld']];
 function tekenFotos() {
   const k = $('#fotoFilter').value, inFoto = new Set(fotos.flatMap(f => f.personen || []));
-  $('#fotoFilter').innerHTML = `<option value="">Alle foto's</option><option value="-"${k === '-' ? ' selected' : ''}>Nog zonder namen</option>` + [...inFoto].map(i => P.get(i)).filter(Boolean).sort((a, b) => naam(a).localeCompare(naam(b), 'nl')).map(p => `<option value="${esc(p.id)}"${k === p.id ? ' selected' : ''}>${esc(naam(p))}</option>`).join('');
-  const l = fotos.filter(f => !k || (k === '-' ? !(f.personen || []).length : (f.personen || []).includes(k))).sort((a, b) => (jaar(a.jaar) || '9999').localeCompare(jaar(b.jaar) || '9999'));
+  $('#fotoFilter').innerHTML = `<option value="">Alle foto's</option><option value="=v"${k === '=v' ? ' selected' : ''}>Alleen Zuijdervliet</option><option value="=m"${k === '=m' ? ' selected' : ''}>Alleen Van Zeeland</option><option value="-"${k === '-' ? ' selected' : ''}>Nog zonder namen</option>` + [...inFoto].map(i => P.get(i)).filter(Boolean).sort((a, b) => naam(a).localeCompare(naam(b), 'nl')).map(p => `<option value="${esc(p.id)}"${k === p.id ? ' selected' : ''}>${esc(naam(p))}</option>`).join('');
+  const kant = kanten(), deel = f => { const d = new Set((f.personen || []).flatMap(i => [...(kant.get(i) || [])])); return (d.has('v') ? 'v' : '') + (d.has('m') ? 'm' : ''); };
+  const l = fotos.filter(f => !k || (k[0] === '=' ? deel(f).includes(k[1]) : k === '-' ? !(f.personen || []).length : (f.personen || []).includes(k))).sort((a, b) => (jaar(a.jaar) || '9999').localeCompare(jaar(b.jaar) || '9999'));
   albumUrls.forEach(URL.revokeObjectURL); albumUrls = [];
-  $('#album').innerHTML = l.length ? l.map(f => { const u = f.url || URL.createObjectURL(f.klein); if (!f.url) albumUrls.push(u);
+  const figuur = f => { const u = f.url || URL.createObjectURL(f.klein); if (!f.url) albumUrls.push(u);
     const wie = (f.personen || []).map(i => P.get(i)).filter(Boolean).map(naam).join(', ');
-    return `<figure><button data-id="${esc(f.id)}"><img loading="lazy" src="${u}" alt="${esc(f.titel || wie || f.bestand)}"><figcaption><b>${esc(f.titel || wie || 'Nog geen bijschrift')}</b><br>${esc([f.jaar, f.plaats].filter(Boolean).join(', '))}</figcaption></button></figure>`; }).join('')
+    return `<figure><button data-id="${esc(f.id)}"><img loading="lazy" src="${u}" alt="${esc(f.titel || wie || f.bestand)}"><figcaption><b>${esc(f.titel || wie || 'Nog geen bijschrift')}</b><br>${esc([f.jaar, f.plaats].filter(Boolean).join(', '))}</figcaption></button></figure>`; };
+  $('#album').innerHTML = l.length ? ALBUMDELEN.map(([d, kop]) => { const r = l.filter(f => deel(f) === d); return r.length ? `<h3>${kop}<span>${r.length} ${r.length === 1 ? 'foto' : "foto's"}</span></h3>${r.map(figuur).join('')}` : ''; }).join('')
     : `<p class="leegte">${fotos.length ? 'Geen foto\'s bij deze keuze.' : 'Sleep foto\'s hierheen of kies Foto\'s toevoegen. Daarna zet je erbij wie erop staat.'}</p>`;
 }
 $('#album').addEventListener('click', e => { const b = e.target.closest('[data-id]'); if (b) toonFoto(b.dataset.id); });
