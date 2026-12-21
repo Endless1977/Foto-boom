@@ -30,7 +30,7 @@ window.STAMBOOM = {
    "achternaam": "van Zeeland",
    "geslacht": "m",
    "geb": "08-03-1927",
-   "gebplaats": "Den Haag",
+   "gebplaats": "Scheveningen (Den Haag)",
    "ovl": "07-02-1999",
    "vader": "k12",
    "moeder": "k13",
@@ -39,8 +39,12 @@ window.STAMBOOM = {
      "partner": "k7"
     }
    ],
-   "notitie": "Begraven in Ugchelen, samen met zijn vrouw. De plaats van overlijden is nog niet bekend. Naam volgens eigen opgave. Geboortedatum van de gezinskaart van zijn ouders, waarop één Barend staat.",
+   "notitie": "Begraven in Ugchelen, samen met zijn vrouw. De plaats van overlijden is nog niet bekend. In het trouwboekje van zijn ouders staat hij als zesde van twaalf kinderen. De geboortedatum staat ook op hun gezinskaart.",
    "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Trouwboekje van Wilhelmus van Zeeland en Margaretha Vogel, Den Haag 17-09-1919 (in bezit van de familie)"
+    },
     {
      "soort": "familie",
      "tekst": "Eigen opgave, december 2026"
