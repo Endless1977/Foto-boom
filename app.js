@@ -38,7 +38,11 @@ async function laad() {
 }
 function voegSamen() {
   P = new Map(STAMBOOM.personen.map(p => [p.id, p]));
-  for (const p of eigen.values()) p.weg ? P.delete(p.id) : P.set(p.id, p);
+  for (const p of eigen.values()) {
+    // Ongewijzigde kopieën uit het eerste privébestand wijken voor de openbare versie, zodat updates zichtbaar worden.
+    if (['k6', 'k7'].includes(p.id) && !p.weg && !p.gewijzigd && !p.ovl && (p.bronnen || []).length === (p.id === 'k6' ? 2 : 1)) continue;
+    p.weg ? P.delete(p.id) : P.set(p.id, p);
+  }
   if (!P.has(midden)) midden = STAMBOOM.start;
 }
 
@@ -207,7 +211,7 @@ function bewerkPersoon(id, nieuw) {
     <div class="rij breed"><button class="hoofd">Opslaan</button><button type="button" data-sluit>Annuleren</button>${id && id !== STAMBOOM.start ? `<button type="button" class="weg" data-doe="wispersoon" data-id="${esc(id)}">Persoon verwijderen</button>` : ''}</div></form>`);
   dlg.querySelector('form').onsubmit = async e => {
     e.preventDefault();
-    const d = Object.fromEntries(new FormData(e.target)), q = { ...p, id: id || nieuwId('p'), bronnen: [...(p.bronnen || [])] };
+    const d = Object.fromEntries(new FormData(e.target)), q = { ...p, gewijzigd: true, id: id || nieuwId('p'), bronnen: [...(p.bronnen || [])] };
     for (const k of ['voornamen', 'achternaam', 'roepnaam', 'geslacht', 'geb', 'gebplaats', 'ovl', 'ovlplaats', 'beroep', 'vader', 'moeder', 'notitie']) { const w = d[k].trim(); if (w) q[k] = w; else delete q[k]; }
     if (d.btekst.trim() || d.burl.trim()) q.bronnen.push({ soort: d.bsoort, tekst: d.btekst.trim() || d.burl.trim(), url: d.burl.trim() });
     if (maaktKring(q)) return alert('Dit kan niet: iemand zou dan een voorouder van zichzelf zijn.');

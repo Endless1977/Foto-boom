@@ -24,17 +24,46 @@ window.STAMBOOM = {
   },
   {
    "id": "k6",
+   "voornamen": "Barend",
+   "achternaam": "van Zeeland",
    "geslacht": "m",
-   "afgeschermd": true,
+   "geb": "08-03-1927",
+   "gebplaats": "Den Haag",
    "vader": "k12",
-   "moeder": "k13"
+   "moeder": "k13",
+   "huwelijken": [
+    {
+     "partner": "k7"
+    }
+   ],
+   "notitie": "Overleden; datum en plaats zijn nog niet bekend. Naam volgens eigen opgave. Geboortedatum van de gezinskaart van zijn ouders, waarop één Barend staat.",
+   "bronnen": [
+    {
+     "soort": "familie",
+     "tekst": "Eigen opgave, december 2026"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Gezinskaart Den Haag, vanaf 1913",
+     "url": "https://www.openarchieven.nl/hga:57481267-C4E6-494C-A6D3-08E25AF58236"
+    }
+   ]
   },
   {
    "id": "k7",
+   "voornamen": "Martha Henriette",
+   "achternaam": "Ivens",
    "geslacht": "v",
-   "afgeschermd": true,
+   "geb": "14-02-1932",
    "vader": "k14",
-   "moeder": "k15"
+   "moeder": "k15",
+   "notitie": "Overleden; datum en plaats zijn nog niet bekend. De geboorteakte is volgens de familie bij het archief in Rotterdam te vinden. In Open Archieven stond zij nog niet.",
+   "bronnen": [
+    {
+     "soort": "familie",
+     "tekst": "Eigen opgave, december 2026"
+    }
+   ]
   },
   {
    "id": "k12",
@@ -163,7 +192,7 @@ window.STAMBOOM = {
    "geslacht": "v",
    "geb": "19-07-1900",
    "gebplaats": "Woithal (nu Wojtal, Polen)",
-   "notitie": "De geboorteplaats is verteld door haar kleindochter, als Woital of Wojtal in Oost-Pruisen, tussen Königsberg en Danzig. Er bestaat een dorp waarvan beide spellingen voorkomen: Woithal, nu Wojtal bij Czersk in Polen. Het viel in 1900 onder de Kreis Berent in het Regierungsbezirk Danzig, dus West-Pruisen, en onder het Standesamt Grenzort. De geboorteakte moet dit nog bevestigen en noemt dan ook haar ouders.",
+   "notitie": "Verteld door haar kleindochter: als kind woonde zij op het riddergoed (Rittergut) van Paul von Bennicken, waar haar vader knecht was. De spelling van die naam is nog niet bevestigd.\n\nDe geboorteplaats is ook door haar kleindochter verteld, als Woital of Wojtal in Oost-Pruisen, tussen Königsberg en Danzig. Er bestaat een dorp waarvan beide spellingen voorkomen: Woithal, nu Wojtal bij Czersk in Polen. Het viel in 1900 onder de Kreis Berent in het Regierungsbezirk Danzig, dus West-Pruisen, en onder het Standesamt Grenzort. De geboorteakte moet dit nog bevestigen en noemt dan ook haar ouders.",
    "bronnen": [
     {
      "soort": "akte",
