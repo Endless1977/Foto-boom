@@ -883,7 +883,7 @@ window.STAMBOOM = {
     },
     {
      "soort": "stamboom",
-     "tekst": "Kwartierstaat Lieke van Driel, zonder bronvermelding",
+     "tekst": "Kwartierstaat Lieke van Driel (Otto P. van Driel)",
      "url": "https://www.genealogieonline.nl/kwartierstaat-lieke-van-driel/I23608.php"
     }
    ]
@@ -913,7 +913,7 @@ window.STAMBOOM = {
     },
     {
      "soort": "stamboom",
-     "tekst": "Kwartierstaat Lieke van Driel, zonder bronvermelding",
+     "tekst": "Kwartierstaat Lieke van Driel (Otto P. van Driel)",
      "url": "https://www.genealogieonline.nl/kwartierstaat-lieke-van-driel/I23611.php"
     }
    ]
@@ -1283,14 +1283,22 @@ window.STAMBOOM = {
    "voornamen": "Nicolaas",
    "achternaam": "van Zeeland",
    "geslacht": "m",
+   "roepnaam": "Claes",
+   "geb": "ged. 11-11-1747",
+   "gebplaats": "Voorburg",
+   "ovl": "09-03-1809",
+   "ovlplaats": "Den Haag",
+   "beroep": "Schoenmaker en herbergier",
    "vader": "k384",
    "moeder": "k385",
    "huwelijken": [
     {
-     "partner": "k193"
+     "partner": "k193",
+     "datum": "09-11-1783",
+     "plaats": "Den Haag"
     }
    ],
-   "notitie": "Zijn naam staat in de overlijdensakte van zijn zoon. Een online stamboom zonder bronvermelding geeft: gedoopt 11 november 1747 in Voorburg, getrouwd 9 november 1783, overleden 9 maart 1809, herbergier en schoenmaker. Dat moet nog in de kerkboeken worden nagekeken.",
+   "notitie": "Zijn naam staat in de overlijdensakte van zijn zoon Lambertus. De andere gegevens komen uit twee online stambomen, die dezelfde doopdatum geven. Volgens een van de twee was het een rooms-katholieke doop. In het doopboek van Voorburg moet dat nog worden nagekeken.\n\nIn 1786 kocht hij een huis met tapperij aan de Warmoesstraat in Den Haag voor 1000 gulden. Op 8 maart 1809, een dag voor zijn dood, werd het voor 450 gulden verkocht. De stambomen noemen daarbij het transportregister van Den Haag: nr. 1146, fo. 201, en 1801-1811, nr. 46, fo. 105.\n\nDat hij een zoon was van Lambert en Grietje, blijkt volgens die stambomen uit een notariële akte van 1 mei 1771. Daarin staat Klaas van Zeeland als een van de zes kinderen en erfgenamen (notarieel archief Den Haag, inv. nr. 2993).",
    "bronnen": [
     {
      "soort": "akte",
@@ -1299,8 +1307,13 @@ window.STAMBOOM = {
     },
     {
      "soort": "stamboom",
-     "tekst": "Kwartierstaat Lieke van Driel, zonder bronvermelding",
+     "tekst": "Kwartierstaat Lieke van Driel (Otto P. van Driel)",
      "url": "https://www.genealogieonline.nl/kwartierstaat-lieke-van-driel/I23606.php"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Stamboom Van Zeeland (A. v Z.)",
+     "url": "https://www.genealogieonline.nl/stamboom_van_zeeland/I32570070.php"
     }
    ]
   },
@@ -1309,6 +1322,8 @@ window.STAMBOOM = {
    "voornamen": "Petronella",
    "achternaam": "Eversteijn",
    "geslacht": "v",
+   "vader": "k386",
+   "moeder": "k387",
    "notitie": "In de overlijdensakte van haar zoon staat zij als Pieternella Everstijn.",
    "bronnen": [
     {
@@ -1318,8 +1333,44 @@ window.STAMBOOM = {
     },
     {
      "soort": "stamboom",
-     "tekst": "Kwartierstaat Lieke van Driel, zonder bronvermelding",
+     "tekst": "Kwartierstaat Lieke van Driel (Otto P. van Driel)",
      "url": "https://www.genealogieonline.nl/kwartierstaat-lieke-van-driel/I23607.php"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Stamboom Van Zeeland (A. v Z.)",
+     "url": "https://www.genealogieonline.nl/stamboom_van_zeeland/I635899.php"
+    }
+   ]
+  },
+  {
+   "id": "k386",
+   "voornamen": "Cornelis",
+   "achternaam": "Eversteijn",
+   "geslacht": "m",
+   "huwelijken": [
+    {
+     "partner": "k387"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Stamboom Van Zeeland (A. v Z.)",
+     "url": "https://www.genealogieonline.nl/stamboom_van_zeeland/I83947992.php"
+    }
+   ]
+  },
+  {
+   "id": "k387",
+   "voornamen": "Maria Pieterse",
+   "achternaam": "Vermeulen",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Stamboom Van Zeeland (A. v Z.)",
+     "url": "https://www.genealogieonline.nl/stamboom_van_zeeland/I83947992.php"
     }
    ]
   },
@@ -1342,7 +1393,7 @@ window.STAMBOOM = {
     },
     {
      "soort": "stamboom",
-     "tekst": "Kwartierstaat Lieke van Driel, zonder bronvermelding",
+     "tekst": "Kwartierstaat Lieke van Driel (Otto P. van Driel)",
      "url": "https://www.genealogieonline.nl/kwartierstaat-lieke-van-driel/I23609.php"
     }
    ]
@@ -1361,7 +1412,7 @@ window.STAMBOOM = {
     },
     {
      "soort": "stamboom",
-     "tekst": "Kwartierstaat Lieke van Driel, zonder bronvermelding",
+     "tekst": "Kwartierstaat Lieke van Driel (Otto P. van Driel)",
      "url": "https://www.genealogieonline.nl/kwartierstaat-lieke-van-driel/I23610.php"
     }
    ]
@@ -1448,11 +1499,17 @@ window.STAMBOOM = {
      "plaats": "Den Haag"
     }
    ],
+   "notitie": "Volgens twee online stambomen is hij in notariële akten te volgen. Op 12 juni 1739 verkopen hij en zijn zus Elisabeth land in Lexmond, geërfd van Joost de Weijer. Hun ouders Gerrit van Zeeland en Emmigje de Weijer staan ook in die akte (notarieel archief Den Haag, inv. nr. 3040, akte 27).\\n\\nIn 1749 huurde hij 22 morgen weiland onder Rijswijk en verhuisde hij van Voorburg naar Den Haag. Daar had hij een huis met een stal voor veertien beesten. Als doodsoorzaak staat er borstziekte.\\n\\nDe akten zelf moeten nog worden bekeken.",
    "bronnen": [
     {
      "soort": "stamboom",
-     "tekst": "Kwartierstaat Lieke van Driel, zonder bronvermelding",
+     "tekst": "Kwartierstaat Lieke van Driel (Otto P. van Driel)",
      "url": "https://www.genealogieonline.nl/kwartierstaat-lieke-van-driel/I24470.php"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Stamboom Van Zeeland (A. v Z.)",
+     "url": "https://www.genealogieonline.nl/stamboom_van_zeeland/I19963520.php"
     }
    ]
   },
@@ -1468,7 +1525,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "stamboom",
-     "tekst": "Kwartierstaat Lieke van Driel, zonder bronvermelding",
+     "tekst": "Kwartierstaat Lieke van Driel (Otto P. van Driel)",
      "url": "https://www.genealogieonline.nl/kwartierstaat-lieke-van-driel/I24471.php"
     }
    ]
@@ -1491,12 +1548,17 @@ window.STAMBOOM = {
      "plaats": "Rijswijk"
     }
    ],
-   "notitie": "Zou eerst op 21 mei 1685 in Nieuwkuijk (Brabant) zijn getrouwd met Jenneke Daniels Pullen. De trouw- en doopboeken van Nieuwkuijk en omgeving zijn de plek om verder te zoeken.",
+   "notitie": "Zou eerst op 21 mei 1685 in Nieuwkuijk (Brabant) zijn getrouwd met Jenneke Daniels Pullen. De trouw- en doopboeken van Nieuwkuijk en omgeving zijn de plek om verder te zoeken. Een tweede stamboom noemt ook Den Bosch als woonplaats.\\n\\nDat Emmeke zijn vrouw was en hun kinderen erfden van haar oom Joost de Weijer, staat volgens die stamboom in een akte van notaris Tukker in Vianen, 17 mei 1723 (inv. nr. 7838). De akte zelf moet nog worden bekeken.",
    "bronnen": [
     {
      "soort": "stamboom",
-     "tekst": "Kwartierstaat Lieke van Driel, zonder bronvermelding",
+     "tekst": "Kwartierstaat Lieke van Driel (Otto P. van Driel)",
      "url": "https://www.genealogieonline.nl/kwartierstaat-lieke-van-driel/I24497.php"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Stamboom Van Zeeland (A. v Z.)",
+     "url": "https://www.genealogieonline.nl/stamboom_van_zeeland/I83205965.php"
     }
    ]
   },
@@ -1509,7 +1571,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "stamboom",
-     "tekst": "Kwartierstaat Lieke van Driel, zonder bronvermelding",
+     "tekst": "Kwartierstaat Lieke van Driel (Otto P. van Driel)",
      "url": "https://www.genealogieonline.nl/kwartierstaat-lieke-van-driel/I24498.php"
     }
    ]
@@ -1528,7 +1590,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "stamboom",
-     "tekst": "Kwartierstaat Lieke van Driel, zonder bronvermelding",
+     "tekst": "Kwartierstaat Lieke van Driel (Otto P. van Driel)",
      "url": "https://www.genealogieonline.nl/kwartierstaat-lieke-van-driel/I24501.php"
     }
    ]
@@ -1542,7 +1604,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "stamboom",
-     "tekst": "Kwartierstaat Lieke van Driel, zonder bronvermelding",
+     "tekst": "Kwartierstaat Lieke van Driel (Otto P. van Driel)",
      "url": "https://www.genealogieonline.nl/kwartierstaat-lieke-van-driel/I24502.php"
     }
    ]
@@ -1558,12 +1620,17 @@ window.STAMBOOM = {
      "partner": "k1537"
     }
    ],
-   "notitie": "Hier stopt de online stamboom. Volgens de familie bestaat er een kwartierstaat die doorloopt tot een Diederik van Seeland, rond 1300 in Brabant. Alles hierboven is een mogelijke lijn die nog bewezen moet worden.",
+   "notitie": "Hier stoppen beide online stambomen. Volgens de familie bestaat er een kwartierstaat die doorloopt tot een Diederik van Seeland, rond 1300 in Brabant. Alles hierboven is een mogelijke lijn die nog bewezen moet worden.",
    "bronnen": [
     {
      "soort": "stamboom",
-     "tekst": "Kwartierstaat Lieke van Driel, zonder bronvermelding",
+     "tekst": "Kwartierstaat Lieke van Driel (Otto P. van Driel)",
      "url": "https://www.genealogieonline.nl/kwartierstaat-lieke-van-driel/I35665.php"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Stamboom Van Zeeland (A. v Z.)",
+     "url": "https://www.genealogieonline.nl/stamboom_van_zeeland/I62973060.php"
     }
    ]
   },
@@ -1575,7 +1642,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "stamboom",
-     "tekst": "Kwartierstaat Lieke van Driel, zonder bronvermelding",
+     "tekst": "Kwartierstaat Lieke van Driel (Otto P. van Driel)",
      "url": "https://www.genealogieonline.nl/kwartierstaat-lieke-van-driel/I35666.php"
     }
    ]
@@ -1588,7 +1655,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "stamboom",
-     "tekst": "Kwartierstaat Lieke van Driel, zonder bronvermelding",
+     "tekst": "Kwartierstaat Lieke van Driel (Otto P. van Driel)",
      "url": "https://www.genealogieonline.nl/kwartierstaat-lieke-van-driel/I34375.php"
     }
    ]
