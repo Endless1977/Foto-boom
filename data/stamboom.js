@@ -236,7 +236,7 @@ window.STAMBOOM = {
    "beroep": "Hausangestellte (dienstbode)",
    "vader": "k30",
    "moeder": "k31",
-   "notitie": "Verteld door haar kleindochter: als kind woonde zij op het riddergoed (Rittergut) van Paul von Hindenburg, voluit Von Beneckendorff und von Hindenburg, waar haar vader knecht was. Alma noemde die naam zelf. Volgens haar kleindochter is het zeker om dit landgoed gegaan en bestaat het herenhuis niet meer.\n\nDat past bij het riddergoed Neudeck in de Kreis Rosenberg, nu Ogrodzieniec in Polen. Het was van de familie Von Hindenburg: eerst van Pauls broer Otto (overleden in 1908) en diens vrouw Lina, en vanaf 1927 van Paul zelf. Het herenhuis werd in 1945 in brand gestoken en rond 1950 gesloopt. Een akte of lijst waarop het gezin Müller in Neudeck voorkomt, is nog niet gevonden.\n\n\"We waren slaven\", zei Alma zelf over die tijd: het gezin werkte op het goed zonder loon. Ze kregen wel onderdak en verbouwden hun eigen groente. Eén keer per jaar mochten alle knechtenkinderen naar het herenhuis voor warme chocolademelk en feestbrood. Haar eerste schoenen kreeg ze toen ze 13 was. De vader van de knecht, dus Alma's grootvader, was volgens haar kleindochter waarschijnlijk molenaar bij het landgoed. Dat is nog niet bevestigd.\n\nRond 1913 of 1914 trok ze met haar moeder en haar broers Gustaf en Adrian weg, in de winter over een bevroren rivier: de Weichsel of de Oder. Ze vestigden zich in het Ruhrgebied, in de buurt van Wuppertal, omdat daar werk was. Gustaf woonde in Vohwinkel bij Wuppertal. Adrian werkte bij het spoor en kwam jong om het leven bij een treinongeluk.\n\nIn het Ruhrgebied werkte Alma in een Wirtshaus, een herberg met café. Daar leerde ze de schipper Petrus Josephus Ivens kennen, met wie ze trouwde. Volgens de familie moet dat ergens in de havens zijn geweest. Dat past bij het Familienbuch: daarin staat zij als Hausangestellte (dienstbode), wonend in Duisburg-Ruhrort, een havenplaats aan de Rijn. Daar trouwden ze op 18 oktober, en een dag later in Duisburg voor de katholieke kerk. Het laatste cijfer van het jaar is niet meer te lezen, maar uit het boek volgt dat het waarschijnlijk tussen 1920 en 1925 was. De naam van het Wirtshaus is nog niet bekend.\n\nIn de Tweede Wereldoorlog woonde zij als Duitse in Rotterdam. Haar man en haar oudste zoon moesten weg voor de Arbeitseinsatz, en er was honger. Op haar gehuurde etagewoning met één koudwaterkraan was ze trots. Ze is ongeveer 89 jaar geworden.\n\nIn het Familienbuch staat haar geboorteplaats als Woythal. Haar kleindochter noemde die plaats ook, als Woital of Wojtal, tussen Königsberg en Danzig. Het gaat om Woithal, nu Wojtal bij Czersk in Polen. Het viel in 1900 onder de Kreis Berent in het Regierungsbezirk Danzig, dus West-Pruisen, en onder het Standesamt Grenzort. Waarschijnlijk ging het gezin pas later naar Neudeck.",
+   "notitie": "Verteld door haar kleindochter: als kind woonde zij op het riddergoed (Rittergut) van Paul von Hindenburg, voluit Von Beneckendorff und von Hindenburg, waar haar vader knecht was. Alma noemde die naam zelf. Volgens haar kleindochter is het zeker om dit landgoed gegaan en bestaat het herenhuis niet meer.\n\nDat past bij het riddergoed Neudeck in de Kreis Rosenberg, nu Ogrodzieniec in Polen. Het was van de familie Von Hindenburg: eerst van Pauls broer Otto (overleden in 1908) en diens vrouw Lina, en vanaf 1927 van Paul zelf. Het herenhuis werd in 1945 in brand gestoken en rond 1950 gesloopt. Een akte of lijst waarop het gezin Müller in Neudeck voorkomt, is nog niet gevonden.\n\n\"We waren slaven\", zei Alma zelf over die tijd: het gezin werkte op het goed zonder loon. Ze kregen wel onderdak en verbouwden hun eigen groente. Eén keer per jaar mochten alle knechtenkinderen naar het herenhuis voor warme chocolademelk en feestbrood. Haar eerste schoenen kreeg ze toen ze 13 was. De vader van de knecht, dus Alma's grootvader, was volgens haar kleindochter waarschijnlijk molenaar bij het landgoed. Dat is nog niet bevestigd.\n\nRond 1913 of 1914 trok ze met haar moeder en haar broers Gustaf en Adrian weg, in de winter over een bevroren rivier: de Weichsel of de Oder. Ze vestigden zich in het Ruhrgebied, in de buurt van Wuppertal, omdat daar werk was. Gustaf woonde in Vohwinkel bij Wuppertal. Adrian werkte bij het spoor en kwam jong om het leven bij een treinongeluk.\n\nIn het Ruhrgebied werkte Alma in een Wirtshaus, een herberg met café. Daar leerde ze de schipper Petrus Josephus Ivens kennen, met wie ze trouwde. Volgens de familie moet dat ergens in de havens zijn geweest. Dat past bij het Familienbuch: daarin staat zij als Hausangestellte (dienstbode), wonend in Duisburg-Ruhrort, een havenplaats aan de Rijn. Daar trouwden ze op 18 oktober, en een dag later in Duisburg voor de katholieke kerk. Het laatste cijfer van het jaar is niet meer te lezen, maar uit het boek volgt dat het waarschijnlijk tussen 1920 en 1925 was. De naam van het Wirtshaus is nog niet bekend.\n\nIn de Tweede Wereldoorlog woonde zij als Duitse in Rotterdam. Haar man en haar oudste zoon moesten weg voor de Arbeitseinsatz, en er was honger. Op haar gehuurde etagewoning met één koudwaterkraan was ze trots. Ze is ongeveer 89 jaar geworden.\n\nIn het Familienbuch staat haar geboorteplaats als Woythal. Haar kleindochter noemde die plaats ook, als Woital of Wojtal, tussen Königsberg en Danzig. Het gaat om Woithal, nu Wojtal bij Czersk in Polen. Het viel in 1900 onder de Kreis Berent in het Regierungsbezirk Danzig, dus West-Pruisen, en onder het Standesamt Grenzort. Waarschijnlijk ging het gezin pas later naar Neudeck.\n\nHaar geboorte staat in het register van Standesamt Grenzort: 1900, akte 4. Zij was minstens het vijfde kind van Emil Carl Müller en Henriette Marie Mathilde Althaus. Broer Adrian is in dat register nog niet gevonden. Hij kan later en ergens anders zijn geboren.",
    "bronnen": [
     {
      "soort": "akte",
@@ -275,24 +275,36 @@ window.STAMBOOM = {
      "soort": "naslag",
      "tekst": "Neudeck in woord en beeld, met foto's van het oude Gutshaus",
      "url": "http://www.aefl.de/ordld/Neudeck/neudeck1/neudeck_1.htm"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Index PomGenBaza, Staatsarchief Gdansk: geboorte Grenzort 1900, akte 4, boek 10/3260/0/31, beeld 4. De scan zelf is nog niet bekeken",
+     "url": "https://www.ptg.gda.pl/language/en/database/vital-records/"
     }
    ]
   },
   {
    "id": "k30",
-   "voornamen": "Emil",
+   "voornamen": "Emil Carl",
    "achternaam": "Müller",
    "geslacht": "m",
    "huwelijken": [
     {
-     "partner": "k31"
+     "partner": "k31",
+     "datum": "1890",
+     "plaats": "Karsin (West-Pruisen)"
     }
    ],
-   "notitie": "Vader van Alma. Volgens de familie was hij knecht op het landgoed Neudeck. Zijn naam komt uit het Familienbuch van Alma en Petrus. Geboorte en overlijden zijn nog niet gevonden.",
+   "notitie": "Vader van Alma. Hij trouwde in 1890 in Karsin met Henriette Althaus. Hun kinderen werden aangegeven bij het Standesamt Grenzort, waar Woithal onder viel: Reinhold Paul (1890), Max Gustav (1892), Robert Emil (1893), Agnes Bertha (1895) en Alma Henriette (1900). Het oudste kind stierf in 1891, negen maanden oud.\n\nWoithal telde veel Müllers: in de registers van het Standesamt staan er ruim honderd geboorten met die naam. Wie de ouders van Emil waren, is nog niet bekend. Dat staat normaal wel op de trouwakte.\n\nVolgens de familie was hij later knecht op het landgoed Neudeck. Zijn geboorte en overlijden zijn nog niet gevonden.",
    "bronnen": [
     {
      "soort": "akte",
      "tekst": "Familienbuch van Petrus Ivens en Alma Müller, met trouwakte Duisburg-Ruhrort nr. 104 (in bezit van de familie)"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Index PomGenBaza, Staatsarchief Gdansk: huwelijk Karsin 1890, akte 2, boek 10/2018/0/44, beeld 3 en 4. De scan zelf is nog niet bekeken",
+     "url": "https://www.ptg.gda.pl/language/en/database/vital-records/"
     },
     {
      "soort": "familie",
@@ -302,18 +314,107 @@ window.STAMBOOM = {
   },
   {
    "id": "k31",
-   "voornamen": "Henriette",
+   "voornamen": "Henriette Marie Mathilde",
    "achternaam": "Althaus",
    "geslacht": "v",
-   "notitie": "Moeder van Alma. Volgens de familie trok zij rond 1913 of 1914 met haar kinderen Alma, Gustaf en Adrian naar het Ruhrgebied. Haar naam komt uit het Familienbuch van Alma en Petrus. Geboorte en overlijden zijn nog niet gevonden.",
+   "notitie": "Moeder van Alma. Zij trouwde in 1890 in Karsin met Emil Carl Müller. Tussen 1890 en 1900 kreeg zij in Woithal minstens vijf kinderen. Haar eerste kind verloor ze in 1891, negen maanden oud.\n\nVolgens de familie trok zij rond 1913 of 1914 met haar kinderen Alma, Gustaf en Adrian naar het Ruhrgebied.\n\nIn het buurdorp Wielle overleden twee mensen die haar ouders zouden kunnen zijn: Albertine Althaus-Schmidt (1901, 71 jaar) en Johann Just Althaus (1903, 73 jaar). Dat is niet bewezen: alleen de naam, de leeftijd en de streek passen. Haar geboorte en overlijden zijn nog niet gevonden.",
    "bronnen": [
     {
      "soort": "akte",
      "tekst": "Familienbuch van Petrus Ivens en Alma Müller, met trouwakte Duisburg-Ruhrort nr. 104 (in bezit van de familie)"
     },
     {
+     "soort": "akte",
+     "tekst": "Index PomGenBaza, Staatsarchief Gdansk: huwelijk Karsin 1890, akte 2, boek 10/2018/0/44, beeld 3 en 4. De scan zelf is nog niet bekeken",
+     "url": "https://www.ptg.gda.pl/language/en/database/vital-records/"
+    },
+    {
      "soort": "familie",
      "tekst": "Verteld door familie, december 2026"
+    },
+    {
+     "soort": "naslag",
+     "tekst": "Overlijden Wielle 1901, akte 38 (Albertine Althaus-Schmidt) en 1903, akte 17 (Johann Just Althaus), index PomGenBaza",
+     "url": "https://www.ptg.gda.pl/language/en/database/vital-records/"
+    }
+   ]
+  },
+  {
+   "id": "b301",
+   "voornamen": "Reinhold Paul",
+   "achternaam": "Müller",
+   "geslacht": "m",
+   "geb": "1890",
+   "gebplaats": "Woithal (nu Wojtal, Polen)",
+   "ovl": "1891",
+   "ovlplaats": "Woithal (nu Wojtal, Polen)",
+   "vader": "k30",
+   "moeder": "k31",
+   "notitie": "Werd negen maanden oud. In de index van de geboorteakte heet hij Reinhardt Paul, in die van de overlijdensakte Reinhold Paul.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Index PomGenBaza, Staatsarchief Gdansk: geboorte Grenzort 1890, akte 16, boek 10/3260/0/7. De scan zelf is nog niet bekeken",
+     "url": "https://www.ptg.gda.pl/language/en/database/vital-records/"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Index PomGenBaza, Staatsarchief Gdansk: overlijden Grenzort 1891, akte 8, boek 10/3260/0/12. De scan zelf is nog niet bekeken",
+     "url": "https://www.ptg.gda.pl/language/en/database/vital-records/"
+    }
+   ]
+  },
+  {
+   "id": "b302",
+   "voornamen": "Max Gustav",
+   "achternaam": "Müller",
+   "geslacht": "m",
+   "geb": "1892",
+   "gebplaats": "Woithal (nu Wojtal, Polen)",
+   "vader": "k30",
+   "moeder": "k31",
+   "notitie": "Mogelijk is dit de broer Gustaf die volgens de familie in Vohwinkel bij Wuppertal woonde. Dat is nog niet bewezen.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Index PomGenBaza, Staatsarchief Gdansk: geboorte Grenzort 1892, akte 5, boek 10/3260/0/13. De scan zelf is nog niet bekeken",
+     "url": "https://www.ptg.gda.pl/language/en/database/vital-records/"
+    }
+   ]
+  },
+  {
+   "id": "b303",
+   "voornamen": "Robert Emil",
+   "achternaam": "Müller",
+   "geslacht": "m",
+   "geb": "1893",
+   "gebplaats": "Woithal (nu Wojtal, Polen)",
+   "vader": "k30",
+   "moeder": "k31",
+   "notitie": "Hoe het hem verging, is nog niet bekend.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Index PomGenBaza, Staatsarchief Gdansk: geboorte Grenzort 1893, akte 11, boek 10/3260/0/16. De scan zelf is nog niet bekeken",
+     "url": "https://www.ptg.gda.pl/language/en/database/vital-records/"
+    }
+   ]
+  },
+  {
+   "id": "b304",
+   "voornamen": "Agnes Bertha",
+   "achternaam": "Müller",
+   "geslacht": "v",
+   "geb": "1895",
+   "gebplaats": "Woithal (nu Wojtal, Polen)",
+   "vader": "k30",
+   "moeder": "k31",
+   "notitie": "In de index heet zij Agnis. Hoe het haar verging, is nog niet bekend.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Index PomGenBaza, Staatsarchief Gdansk: geboorte Grenzort 1895, akte 3, boek 10/3260/0/22. De scan zelf is nog niet bekeken",
+     "url": "https://www.ptg.gda.pl/language/en/database/vital-records/"
     }
    ]
   },
@@ -2101,10 +2202,12 @@ window.STAMBOOM = {
    "moeder": "k9",
    "huwelijken": [
     {
-     "partner": "k5"
+     "partner": "k5",
+     "datum": "08-06-1948",
+     "plaats": "Pijnacker"
     }
    ],
-   "notitie": "Opa van Joris. Volgens de familie woonde het gezin in Poeldijk. Zijn geboortedatum en daarmee de aansluiting op deze lijn zijn in december 2026 door de familie bevestigd. Datum en plaats van overlijden zijn nog niet bekend.",
+   "notitie": "Opa van Joris. Volgens de familie woonde het gezin in Poeldijk. Zijn geboortedatum en daarmee de aansluiting op deze lijn zijn in december 2026 door de familie bevestigd. Zijn trouwdatum en overlijdensdatum komen uit een stamboom van de familie. De akten zijn nog niet gezien, en de plaats van overlijden is nog niet bekend.",
    "bronnen": [
     {
      "soort": "akte",
@@ -2119,8 +2222,13 @@ window.STAMBOOM = {
     {
      "soort": "familie",
      "tekst": "Eigen opgave, december 2026"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
     }
-   ]
+   ],
+   "ovl": "10-06-1986"
   },
   {
    "id": "k5",
@@ -2132,7 +2240,7 @@ window.STAMBOOM = {
    "gebplaats": "Berkel en Rodenrijs",
    "ovl": "25-03-2016",
    "ovlplaats": "Venlo",
-   "notitie": "Oma van Joris. Haar ouders zijn nog niet gevonden: haar geboorteakte staat nog niet in Open Archieven. Volgens het Gemeentearchief Venlo staat er een foto op haar bidprentje.",
+   "notitie": "Oma van Joris. Haar ouders zijn nog niet gevonden: haar geboorteakte staat nog niet in Open Archieven. Volgens het Gemeentearchief Venlo staat er een foto op haar bidprentje.\n\nDe proefdruk van haar gedachtenisprentje noemt 26 maart 2016 als dag van overlijden, het Venlose archief 25 maart. Op 31 maart 2016 nam de familie afscheid in Venlo-Blerick.",
    "bronnen": [
     {
      "soort": "familie",
@@ -2142,12 +2250,16 @@ window.STAMBOOM = {
      "soort": "akte",
      "tekst": "Bidprentje Gemeentearchief Venlo, 2016",
      "url": "https://www.openarchieven.nl/gav:11a8847f-e496-7fe9-7cb0-fe560ffbced1"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
     }
    ]
   },
   {
    "id": "k8",
-   "voornamen": "Cornelis",
+   "voornamen": "Cornelis Wilhelmus",
    "achternaam": "Zuijdervliet",
    "geslacht": "m",
    "koppeling": "k4",
@@ -2164,7 +2276,7 @@ window.STAMBOOM = {
      "plaats": "Monster"
     }
    ],
-   "notitie": "Woonde bij zijn overlijden in de gemeente Monster, waar Poeldijk bij hoorde. In de index van de geboorteakte van 1917 staat zijn voornaam als Cornelia. Dat is waarschijnlijk een leesfout, want bij de geboorte van Anna Lucia in 1915 staat Cornelis.",
+   "notitie": "Woonde bij zijn overlijden in de gemeente Monster, waar Poeldijk bij hoorde. In de index van de geboorteakte van 1917 staat zijn voornaam als Cornelia. Dat is waarschijnlijk een leesfout, want bij de geboorte van Anna Lucia in 1915 staat Cornelis.\n\nKees was schipper in Poeldijk. Hij begon met een duwschuit. In 1925 liet hij bij de werf Van Munster in Delft een schuit met motor bouwen, een Scherpsteven. Die kreeg de naam Johanna, net als zijn vrouw. Hij voer over de Gantel met hout voor aannemers en legde aan bij de kistenfabriek in Poeldijk. Een paar keer per jaar bracht hij producten uit het Westland naar een fabriek bij Breda. Rond het midden van de eeuw verkocht hij de schuit aan schipper Van Ruiten in Roelofarendsveen, die haar Maria noemde.",
    "bronnen": [
     {
      "soort": "akte",
@@ -2190,8 +2302,18 @@ window.STAMBOOM = {
      "soort": "akte",
      "tekst": "Overlijden Delft 06-07-1967, akte 440",
      "url": "https://www.openarchieven.nl/ade:62273bc6-4025-11e5-bf9f-d32308e38487"
+    },
+    {
+     "soort": "naslag",
+     "tekst": "Poeldijk Nieuws, 17 februari 2021, blz. 10 en 11, door Koos van Leeuwen"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
     }
-   ]
+   ],
+   "roepnaam": "Kees",
+   "beroep": "Schipper"
   },
   {
    "id": "k9",
@@ -2203,7 +2325,7 @@ window.STAMBOOM = {
    "gebplaats": "Princenhage",
    "vader": "k18",
    "moeder": "k19",
-   "notitie": "De index van haar trouwakte noemt Den Haag als geboorteplaats. Haar ouders en leeftijd passen bij de geboorteakte uit Princenhage.",
+   "notitie": "De index van haar trouwakte noemt Den Haag als geboorteplaats. Haar ouders en leeftijd passen bij de geboorteakte uit Princenhage.\n\nVolgens een stamboom van de familie overleed zij op 5 november 1983 in Poeldijk. De schuit van haar man heette ook Johanna.",
    "bronnen": [
     {
      "soort": "akte",
@@ -2214,8 +2336,15 @@ window.STAMBOOM = {
      "soort": "akte",
      "tekst": "Huwelijk Monster 16-05-1914, akte 20",
      "url": "https://www.openarchieven.nl/haw:e568997c-fc34-4fbb-b83b-000971e33e73"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
     }
-   ]
+   ],
+   "roepnaam": "Jo",
+   "ovl": "05-11-1983",
+   "ovlplaats": "Poeldijk"
   },
   {
    "id": "k16",
@@ -2412,13 +2541,15 @@ window.STAMBOOM = {
   },
   {
    "id": "k34",
-   "voornamen": "Johannes",
+   "voornamen": "Johannes Valentinus",
    "achternaam": "Tangel",
    "geslacht": "m",
    "koppeling": "k4",
    "huwelijken": [
     {
-     "partner": "k35"
+     "partner": "k35",
+     "datum": "01-05-1852",
+     "plaats": "Westland"
     }
    ],
    "bronnen": [
@@ -2431,8 +2562,18 @@ window.STAMBOOM = {
      "soort": "akte",
      "tekst": "Huwelijk Monster 18-06-1887, akte 18",
      "url": "https://www.openarchieven.nl/haw:02f0b009-408f-4712-8f8b-01e2231d1b9f"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
     }
-   ]
+   ],
+   "geb": "02-03-1826",
+   "gebplaats": "'s-Gravenzande",
+   "ovl": "19-02-1900",
+   "ovlplaats": "Westland",
+   "vader": "k68",
+   "moeder": "k69"
   },
   {
    "id": "k35",
@@ -2450,8 +2591,18 @@ window.STAMBOOM = {
      "soort": "akte",
      "tekst": "Huwelijk Monster 18-06-1887, akte 18",
      "url": "https://www.openarchieven.nl/haw:02f0b009-408f-4712-8f8b-01e2231d1b9f"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
     }
-   ]
+   ],
+   "geb": "18-03-1831",
+   "gebplaats": "Westland",
+   "ovl": "01-08-1908",
+   "ovlplaats": "Westland",
+   "vader": "k70",
+   "moeder": "k71"
   },
   {
    "id": "k36",
@@ -2555,10 +2706,12 @@ window.STAMBOOM = {
    "moeder": "k129",
    "huwelijken": [
     {
-     "partner": "k65"
+     "partner": "k65",
+     "datum": "03-02-1806",
+     "plaats": "Nieuwkoop en Noorden"
     }
    ],
-   "notitie": "Heet in de akten Klaas, Claas en Nikolaas. In 1811 woonde hij als schipper in Nieuwkoop.",
+   "notitie": "Heet in de akten Klaas, Claas en Nikolaas. In 1811 woonde hij als schipper in Nieuwkoop.\n\nEen stamboom van de familie geeft als geboorte 28 oktober 1780 in Aarlanderveen, en als huwelijk 3 februari 1806 in Nieuwkoop en Noorden. De akten noemen Nieuwkoop als geboorteplaats.",
    "bronnen": [
     {
      "soort": "akte",
@@ -2574,6 +2727,10 @@ window.STAMBOOM = {
      "soort": "akte",
      "tekst": "Huwelijk Naaldwijk 21-11-1835, akte 37",
      "url": "https://www.openarchieven.nl/haw:5d1e9abd-afd9-4ead-b410-0bf682fffc7b"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
     }
    ]
   },
@@ -2616,7 +2773,9 @@ window.STAMBOOM = {
    "moeder": "k133",
    "huwelijken": [
     {
-     "partner": "k67"
+     "partner": "k67",
+     "datum": "05-02-1804",
+     "plaats": "Monster"
     }
    ],
    "bronnen": [
@@ -2629,8 +2788,13 @@ window.STAMBOOM = {
      "soort": "akte",
      "tekst": "Huwelijk Naaldwijk 21-11-1835, akte 37",
      "url": "https://www.openarchieven.nl/haw:5d1e9abd-afd9-4ead-b410-0bf682fffc7b"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
     }
-   ]
+   ],
+   "notitie": "Een stamboom van de familie geeft als geboorte 10 april 1779 in Monster."
   },
   {
    "id": "k67",
@@ -2660,27 +2824,39 @@ window.STAMBOOM = {
   },
   {
    "id": "k128",
-   "voornamen": "Arie",
+   "voornamen": "Arij Klaasz",
    "achternaam": "Zuijdervliet",
    "geslacht": "m",
    "koppeling": "k4",
    "huwelijken": [
     {
-     "partner": "k129"
+     "partner": "k129",
+     "datum": "03-06-1776",
+     "plaats": "Aarlanderveen"
     }
    ],
-   "notitie": "Van hem is alleen bekend dat hij de vader van Nikolaas was. Verder terug zijn er veel Zuijdervliets in Hazerswoude, de streek die mama ook noemde. Een verband is nog niet gevonden.",
+   "notitie": "Heet ook Arie. De overlijdensakte van Nikolaas noemt hem als vader. Zijn data en zijn ouders komen uit een stamboom van de familie. Die loopt via Aarlanderveen terug naar Hazerswoude, de streek die ook in de familie werd genoemd.",
    "bronnen": [
     {
      "soort": "akte",
      "tekst": "Overlijden Naaldwijk 25-11-1843, akte 75",
      "url": "https://www.openarchieven.nl/haw:55781101-4856-41c4-bb78-6bc64f377fb5"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
     }
-   ]
+   ],
+   "geb": "27-04-1755",
+   "gebplaats": "Aarlanderveen",
+   "ovl": "09-08-1828",
+   "ovlplaats": "Aarlanderveen",
+   "vader": "k256",
+   "moeder": "k257"
   },
   {
    "id": "k129",
-   "voornamen": "Maria",
+   "voornamen": "Marijtje Pieterse",
    "achternaam": "Kappel",
    "geslacht": "v",
    "koppeling": "k4",
@@ -2689,8 +2865,17 @@ window.STAMBOOM = {
      "soort": "akte",
      "tekst": "Overlijden Naaldwijk 25-11-1843, akte 75",
      "url": "https://www.openarchieven.nl/haw:55781101-4856-41c4-bb78-6bc64f377fb5"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
     }
-   ]
+   ],
+   "geb": "14-03-1750",
+   "gebplaats": "Aarlanderveen",
+   "vader": "k258",
+   "moeder": "k259",
+   "notitie": "In de stamboom van de familie staat dat zij voor 1768 overleed. Dat kan niet kloppen, want zij trouwde in 1776 en kreeg in 1780 een zoon."
   },
   {
    "id": "k130",
@@ -2929,6 +3114,404 @@ window.STAMBOOM = {
      "soort": "stamboom",
      "tekst": "Kwartierstaat Leliveld van H.J.M. Wijers",
      "url": "http://www.hjmwijers.nl/leliveld.htm"
+    }
+   ]
+  },
+  {
+   "id": "k68",
+   "voornamen": "Johannes Valentinus",
+   "achternaam": "Tangel",
+   "geslacht": "m",
+   "koppeling": "k4",
+   "geb": "04-08-1777",
+   "gebplaats": "Fulda, Hessen (Duitsland)",
+   "ovl": "03-01-1835",
+   "ovlplaats": "'s-Gravenzande",
+   "vader": "k136",
+   "moeder": "k137",
+   "huwelijken": [
+    {
+     "partner": "k69",
+     "datum": "1808",
+     "plaats": "'s-Gravenzande"
+    }
+   ],
+   "notitie": "Kwam uit Fulda in Duitsland en trouwde in het Westland. Zijn zoon kreeg dezelfde namen.",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
+    }
+   ]
+  },
+  {
+   "id": "k69",
+   "voornamen": "Anna Elizabeth Margaretha",
+   "achternaam": "Lis",
+   "geslacht": "v",
+   "koppeling": "k4",
+   "geb": "1784",
+   "gebplaats": "Hannover (Duitsland)",
+   "ovl": "01-08-1851",
+   "ovlplaats": "'s-Gravenzande",
+   "vader": "k138",
+   "moeder": "k139",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
+    }
+   ]
+  },
+  {
+   "id": "k70",
+   "voornamen": "Pieter",
+   "achternaam": "Kocks",
+   "geslacht": "m",
+   "koppeling": "k4",
+   "geb": "04-05-1797",
+   "gebplaats": "Roelofarendsveen",
+   "ovl": "31-08-1858",
+   "ovlplaats": "Naaldwijk",
+   "vader": "k140",
+   "moeder": "k141",
+   "huwelijken": [
+    {
+     "partner": "k71",
+     "datum": "08-01-1822",
+     "plaats": "Westland"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
+    }
+   ]
+  },
+  {
+   "id": "k71",
+   "voornamen": "Wilhelmina",
+   "achternaam": "Veerkamp",
+   "geslacht": "v",
+   "koppeling": "k4",
+   "geb": "17-05-1797",
+   "gebplaats": "Westland",
+   "ovl": "10-05-1866",
+   "ovlplaats": "Wateringen",
+   "vader": "k142",
+   "moeder": "k143",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
+    }
+   ]
+  },
+  {
+   "id": "k136",
+   "voornamen": "Machiel",
+   "achternaam": "Tangel",
+   "geslacht": "m",
+   "koppeling": "k4",
+   "geb": "1735",
+   "gebplaats": "Fulda, Hessen (Duitsland)",
+   "huwelijken": [
+    {
+     "partner": "k137",
+     "datum": "1755"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
+    }
+   ]
+  },
+  {
+   "id": "k137",
+   "voornamen": "Eva",
+   "achternaam": "Schulten",
+   "geslacht": "v",
+   "koppeling": "k4",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
+    }
+   ]
+  },
+  {
+   "id": "k138",
+   "voornamen": "Hermanus",
+   "achternaam": "Lis",
+   "geslacht": "m",
+   "koppeling": "k4",
+   "geb": "1746",
+   "huwelijken": [
+    {
+     "partner": "k139"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
+    }
+   ]
+  },
+  {
+   "id": "k139",
+   "voornamen": "Anna Maria",
+   "achternaam": "Aeman",
+   "geslacht": "v",
+   "koppeling": "k4",
+   "geb": "1749",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
+    }
+   ]
+  },
+  {
+   "id": "k140",
+   "voornamen": "Adrianus",
+   "achternaam": "Kocks",
+   "geslacht": "m",
+   "koppeling": "k4",
+   "geb": "07-10-1759",
+   "gebplaats": "Rijswijk (Zuid-Holland)",
+   "ovl": "10-05-1804",
+   "huwelijken": [
+    {
+     "partner": "k141",
+     "datum": "13-03-1796"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
+    }
+   ]
+  },
+  {
+   "id": "k141",
+   "voornamen": "Hendrika",
+   "achternaam": "Castricum",
+   "geslacht": "v",
+   "koppeling": "k4",
+   "geb": "15-05-1775",
+   "gebplaats": "Waddinxveen",
+   "ovl": "07-08-1858",
+   "ovlplaats": "Voorburg",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
+    }
+   ]
+  },
+  {
+   "id": "k142",
+   "voornamen": "Joannis",
+   "achternaam": "Veerkamp",
+   "geslacht": "m",
+   "koppeling": "k4",
+   "geb": "06-11-1757",
+   "ovl": "02-10-1817",
+   "ovlplaats": "Loosduinen",
+   "huwelijken": [
+    {
+     "partner": "k143",
+     "datum": "08-05-1791",
+     "plaats": "Westland"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
+    }
+   ]
+  },
+  {
+   "id": "k143",
+   "voornamen": "Catharina",
+   "achternaam": "van Luijk",
+   "geslacht": "v",
+   "koppeling": "k4",
+   "geb": "12-10-1766",
+   "gebplaats": "Wateringen",
+   "ovl": "13-02-1851",
+   "ovlplaats": "Wateringen",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
+    }
+   ]
+  },
+  {
+   "id": "k256",
+   "voornamen": "Claes Sijmensz",
+   "achternaam": "Suijdervliet",
+   "geslacht": "m",
+   "koppeling": "k4",
+   "geb": "01-07-1729",
+   "gebplaats": "Hazerswoude",
+   "vader": "k512",
+   "moeder": "k513",
+   "huwelijken": [
+    {
+     "partner": "k257",
+     "datum": "19-11-1753",
+     "plaats": "Aarlanderveen"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
+    }
+   ]
+  },
+  {
+   "id": "k257",
+   "voornamen": "Lena Arys",
+   "achternaam": "Bon",
+   "geslacht": "v",
+   "koppeling": "k4",
+   "gebplaats": "Bodegraven",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
+    }
+   ]
+  },
+  {
+   "id": "k258",
+   "voornamen": "Pieter Cornelisse",
+   "achternaam": "Capel",
+   "geslacht": "m",
+   "koppeling": "k4",
+   "huwelijken": [
+    {
+     "partner": "k259",
+     "datum": "07-10-1742",
+     "plaats": "Aarlanderveen"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
+    }
+   ]
+  },
+  {
+   "id": "k259",
+   "voornamen": "Johanna",
+   "achternaam": "Steekelenburg",
+   "geslacht": "v",
+   "koppeling": "k4",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
+    }
+   ]
+  },
+  {
+   "id": "k512",
+   "voornamen": "Sijmen Claesz",
+   "achternaam": "Zuijdervliet",
+   "geslacht": "m",
+   "koppeling": "k4",
+   "geb": "19-04-1705",
+   "gebplaats": "Hazerswoude",
+   "ovl": "02-11-1764",
+   "vader": "k1024",
+   "moeder": "k1025",
+   "huwelijken": [
+    {
+     "partner": "k513",
+     "datum": "26-05-1726",
+     "plaats": "Hazerswoude"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
+    }
+   ]
+  },
+  {
+   "id": "k513",
+   "voornamen": "Neeltje Leentje",
+   "achternaam": "van der Hidde",
+   "geslacht": "v",
+   "koppeling": "k4",
+   "gebplaats": "Hazerswoude",
+   "notitie": "De stamboom geeft haar dezelfde geboortedag als haar man, 19 april 1705. Dat is misschien een vergissing en moet in het doopboek worden nagekeken.",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
+    }
+   ]
+  },
+  {
+   "id": "k1024",
+   "voornamen": "Claes Jacobsz",
+   "achternaam": "Suijdervliet",
+   "geslacht": "m",
+   "koppeling": "k4",
+   "gebplaats": "Hazerswoude",
+   "vader": "k2048",
+   "huwelijken": [
+    {
+     "partner": "k1025",
+     "datum": "20-05-1696"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
+    }
+   ]
+  },
+  {
+   "id": "k1025",
+   "voornamen": "Annetje Simons",
+   "achternaam": "Groen",
+   "geslacht": "v",
+   "koppeling": "k4",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
+    }
+   ]
+  },
+  {
+   "id": "k2048",
+   "voornamen": "Jacob",
+   "achternaam": "Suijdervliet",
+   "geslacht": "m",
+   "koppeling": "k4",
+   "geb": "ca. 1630",
+   "gebplaats": "Hazerswoude",
+   "notitie": "De oudste Zuijdervliet die tot nu toe in een stamboom van de familie staat.",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
     }
    ]
   }
