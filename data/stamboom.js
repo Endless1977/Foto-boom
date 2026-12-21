@@ -256,7 +256,7 @@ window.STAMBOOM = {
    "beroep": "Hausangestellte (dienstbode)",
    "vader": "k30",
    "moeder": "k31",
-   "notitie": "Verteld door haar kleindochter: als kind woonde zij op het riddergoed (Rittergut) van Paul von Hindenburg, voluit Von Beneckendorff und von Hindenburg, waar haar vader knecht was. Alma noemde de naam Von Hindenburg zelf, maar heeft nooit gezegd hoe het landgoed heette. Ze beschreef een herenhuis met een groot ingangsportaal in het midden.\n\nHaar kleindochter denkt daarom aan het riddergoed Neudeck. Zeker is dat niet. Neudeck lag in de Kreis Rosenberg, nu Ogrodzieniec in Polen. Het was sinds 1755 van de familie Von Hindenburg. In Alma's jeugd was het eerst van Pauls broer Otto (overleden in 1908) en diens vrouw Lina, en vanaf 1927 van Paul zelf. Het herenhuis werd in 1945 in brand gestoken en rond 1950 gesloopt. Dat was het nieuwe huis uit 1928. Als Alma er als kind woonde, stond er nog het oude landhuis. Ook dat had een ingangsportaal in het midden, zoals Alma beschreef.\n\nNeudeck was klein: bij de volksstemming van 1920 stemden er 139 inwoners voor Duitsland. Een akte of lijst waarop het gezin Müller in Neudeck voorkomt, is nog niet gevonden.\n\n\"We waren slaven\", zei Alma zelf over die tijd: het gezin werkte op het goed zonder loon. Ze kregen wel onderdak en verbouwden hun eigen groente. Eén keer per jaar mochten alle knechtenkinderen naar het herenhuis voor warme chocolademelk en feestbrood. Haar eerste schoenen kreeg ze toen ze 13 was. De vader van de knecht, dus Alma's grootvader, was volgens haar kleindochter waarschijnlijk molenaar bij het landgoed. Dat is nog niet bevestigd.\n\nRond 1913 of 1914 trok ze met haar moeder en haar broers Gustaf en Adrian weg, in de winter over een bevroren rivier: de Weichsel of de Oder. Ze vestigden zich in het Ruhrgebied, in de buurt van Wuppertal, omdat daar werk was. Gustaf woonde in Vohwinkel bij Wuppertal. Adrian werkte bij het spoor en kwam jong om het leven bij een treinongeluk.\n\nIn het Ruhrgebied werkte Alma in een Wirtshaus, een herberg met café. Daar leerde ze de schipper Petrus Josephus Ivens kennen, met wie ze trouwde. Volgens de familie moet dat ergens in de havens zijn geweest. Dat past bij het Familienbuch: daarin staat zij als Hausangestellte (dienstbode), wonend in Duisburg-Ruhrort, een havenplaats aan de Rijn. Daar trouwden ze op 18 oktober, en een dag later in Duisburg voor de katholieke kerk. Het laatste cijfer van het jaar is niet meer te lezen, maar uit het boek volgt dat het tussen 1920 en 1924 was: het formulier is van na juni 1920, en hun eerste kind werd in november 1924 geboren. De naam van het Wirtshaus is nog niet bekend.\n\nIn de Tweede Wereldoorlog woonde zij als Duitse in Rotterdam. Haar man en haar oudste zoon moesten weg voor de Arbeitseinsatz, en er was honger. Op haar gehuurde etagewoning met één koudwaterkraan was ze trots. Ze is ongeveer 89 jaar geworden.\n\nIn het Familienbuch staat haar geboorteplaats als Woythal. Haar kleindochter noemde die plaats ook, als Woital of Wojtal, tussen Königsberg en Danzig. Het gaat om Woithal, nu Wojtal bij Czersk in Polen. Het viel in 1900 onder de Kreis Berent in het Regierungsbezirk Danzig, dus West-Pruisen, en onder het Standesamt Grenzort. Als het landgoed Neudeck was, ging het gezin daar pas later naartoe.\n\nHaar geboorte staat in het register van Standesamt Grenzort: 1900, akte 4. Zij was minstens het vijfde kind van Emil Carl Müller en Henriette Marie Mathilde Althaus. Broer Adrian is in dat register nog niet gevonden. Hij kan later en ergens anders zijn geboren.",
+   "notitie": "Verteld door haar kleindochter: als kind woonde zij op het riddergoed (Rittergut) van Paul von Hindenburg, voluit Von Beneckendorff und von Hindenburg, waar haar vader knecht was. Alma noemde de naam Von Hindenburg zelf, maar heeft nooit gezegd hoe het landgoed heette. Ze noemde hem Reichskanzler. Dat was hij niet: hij was veldmaarschalk en van 1925 tot 1934 Reichspräsident. Ze beschreef een herenhuis met een groot ingangsportaal in het midden.\n\nHaar kleindochter denkt daarom aan het riddergoed Neudeck. Zeker is dat niet. Neudeck lag in de Kreis Rosenberg, nu Ogrodzieniec in Polen. Het was sinds 1755 van de familie Von Hindenburg. In Alma's jeugd was het eerst van Pauls broer Otto (overleden in 1908) en diens vrouw Lina, en vanaf 1927 van Paul zelf. Het herenhuis werd in 1945 in brand gestoken en rond 1950 gesloopt. Dat was het nieuwe huis uit 1928. Als Alma er als kind woonde, stond er nog het oude landhuis. Ook dat had een ingangsportaal in het midden, zoals Alma beschreef.\n\nNeudeck was klein: bij de volksstemming van 1920 stemden er 139 inwoners voor Duitsland. Een akte of lijst waarop het gezin Müller in Neudeck voorkomt, is nog niet gevonden.\n\n\"We waren slaven\", zei Alma zelf over die tijd: het gezin werkte op het goed zonder loon. Ze kregen wel onderdak en verbouwden hun eigen groente. Eén keer per jaar mochten alle knechtenkinderen naar het herenhuis voor warme chocolademelk en feestbrood. Haar eerste schoenen kreeg ze toen ze 13 was. De vader van de knecht, dus Alma's grootvader, was volgens haar kleindochter waarschijnlijk molenaar bij het landgoed. Dat is nog niet bevestigd.\n\nRond 1913 of 1914 trok ze met haar moeder en haar broers Gustaf en Adrian weg, in de winter over een bevroren rivier: de Weichsel of de Oder. Ze vestigden zich in het Ruhrgebied, in de buurt van Wuppertal, omdat daar werk was. Gustaf woonde in Vohwinkel bij Wuppertal. Adrian werkte bij het spoor en kwam jong om het leven bij een treinongeluk. Van hem is nog geen akte gevonden. Opvallend is dat haar zwager Adrianus Ivens wegwerker bij het spoor was en op zijn 47e overleed. Misschien zijn die twee in de verhalen door elkaar gehaald.\n\nIn het Ruhrgebied werkte Alma in een Wirtshaus, een herberg met café. Daar leerde ze de schipper Petrus Josephus Ivens kennen, met wie ze trouwde. Volgens de familie moet dat ergens in de havens zijn geweest. Dat past bij het Familienbuch: daarin staat zij als Hausangestellte (dienstbode), wonend in Duisburg-Ruhrort, een havenplaats aan de Rijn. Daar trouwden ze op 18 oktober, en een dag later in Duisburg voor de katholieke kerk. Het laatste cijfer van het jaar is niet meer te lezen, maar uit het boek volgt dat het tussen 1920 en 1924 was: het formulier is van na juni 1920, en hun eerste kind werd in november 1924 geboren. De naam van het Wirtshaus is nog niet bekend.\n\nIn de Tweede Wereldoorlog woonde zij als Duitse in Rotterdam. Haar man en haar oudste zoon moesten weg voor de Arbeitseinsatz, en er was honger. Op haar gehuurde etagewoning met één koudwaterkraan was ze trots. Ze is ongeveer 89 jaar geworden.\n\nIn het Familienbuch staat haar geboorteplaats als Woythal. Haar kleindochter noemde die plaats ook, als Woital of Wojtal, tussen Königsberg en Danzig. Het gaat om Woithal, nu Wojtal bij Czersk in Polen. Het viel in 1900 onder de Kreis Berent in het Regierungsbezirk Danzig, dus West-Pruisen, en onder het Standesamt Grenzort. Als het landgoed Neudeck was, ging het gezin daar pas later naartoe.\n\nHaar geboorte staat in het register van Standesamt Grenzort: 1900, akte 4. Zij was minstens het vijfde kind van Emil Carl Müller en Henriette Marie Mathilde Althaus. Broer Adrian is in dat register nog niet gevonden. Hij kan later en ergens anders zijn geboren.",
    "bronnen": [
     {
      "soort": "akte",
@@ -591,7 +591,7 @@ window.STAMBOOM = {
      "plaats": "Graauw en Langendam"
     }
    ],
-   "notitie": "Was eerder weduwnaar van Stephanie de Letter en van Louisa Blondina de Valck.",
+   "notitie": "Trouwde drie keer: in 1869 met Stephanie de Letter, in 1871 met Louisa Blondina de Valck en in 1885 met Prudentia de Bakker. Stephanie overleed in 1870, Louisa in 1881.\n\nVerschillende van zijn kinderen overleden jong. Volwassen werden in elk geval Mathilde, Phelomina en Dorothea uit het tweede huwelijk, en Adrianus en Petrus Josephus uit het derde.",
    "bronnen": [
     {
      "soort": "akte",
@@ -637,6 +637,144 @@ window.STAMBOOM = {
      "soort": "akte",
      "tekst": "Overlijden Rotterdam 16-10-1940, akte 1940.5070",
      "url": "https://www.openarchieven.nl/srt:893e21aa-5e9a-2e60-ac08-c7cb6ed0192b"
+    }
+   ]
+  },
+  {
+   "id": "b281",
+   "voornamen": "Maria Cornelia",
+   "achternaam": "Ivens",
+   "geslacht": "v",
+   "geb": "30-03-1890",
+   "gebplaats": "Graauw en Langendam",
+   "vader": "k28",
+   "moeder": "k29",
+   "notitie": "Oudere zus van Petrus Josephus, en de enige dochter uit dit huwelijk die in de geboorteakten van Graauw is gevonden.\n\nVolgens de familie had Petrus een zus die begijntje was. Dat was waarschijnlijk Maria Cornelia: zijn drie volwassen halfzussen trouwden alle drie, en van haar is geen huwelijk gevonden. Het is nog niet bewezen. In welk begijnhof of klooster zij leefde en wanneer zij overleed, is nog niet bekend.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Geboorte Graauw en Langendam 1890, akte 12",
+     "url": "https://www.openarchieven.nl/zar:DA576D03-6972-4C85-AB11-E1AC3775B169"
+    },
+    {
+     "soort": "familie",
+     "tekst": "Verteld door familie, december 2026"
+    }
+   ]
+  },
+  {
+   "id": "b282",
+   "voornamen": "Adrianus",
+   "achternaam": "Ivens",
+   "geslacht": "m",
+   "geb": "22-05-1891",
+   "gebplaats": "Graauw en Langendam",
+   "ovl": "23-11-1938",
+   "ovlplaats": "Leidschendam",
+   "beroep": "Wegwerker bij de Nederlandse Spoorwegen",
+   "vader": "k28",
+   "moeder": "k29",
+   "notitie": "Oudere broer van Petrus Josephus. Hij trouwde op 23 juli 1924 in Rotterdam met Cornelia Steenvoorden. Zijn moeder Prudentia stond bij hen ingeschreven op de gezinskaart van Stompwijk. Hij werd 47 jaar.\n\nVolgens de familie had Alma een broer Adrian, die bij het spoor werkte en jong omkwam bij een treinongeluk. Van die broer is nog geen akte gevonden. Misschien zijn de twee door elkaar gehaald en gaat het verhaal over deze Adrianus, haar zwager. Dat is nog niet bewezen: hoe hij overleed, staat niet in de gegevens.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Geboorte Graauw en Langendam 1891",
+     "url": "https://www.openarchieven.nl/zar:F3A6F203-7246-45C0-949C-32501A7FFCF3"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Rotterdam 23-07-1924",
+     "url": "https://www.openarchieven.nl/srt:38c88d86-aebc-6db0-933d-56d17d4e7a37"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Gezinskaart Stompwijk 1922-1939",
+     "url": "https://www.openarchieven.nl/hga:CD423F3C-E35E-4824-AB29-A8A34E058E14"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Leidschendam 1938, akte 72",
+     "url": "https://www.openarchieven.nl/hga:133DDFA1-BAD8-45AF-8DC4-B75D3B6E02DE"
+    }
+   ]
+  },
+  {
+   "id": "b283",
+   "voornamen": "Mathilde",
+   "achternaam": "Ivens",
+   "geslacht": "v",
+   "geb": "16-02-1876",
+   "gebplaats": "Graauw en Langendam",
+   "ovl": "06-01-1945",
+   "ovlplaats": "Graauw en Langendam",
+   "vader": "k28",
+   "notitie": "Halfzus van Petrus Josephus. Haar moeder was Louisa Blondina de Valck, de tweede vrouw van Judocus. Trouwde op 4 juni 1909 in Graauw.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Geboorte Graauw 1876",
+     "url": "https://www.openarchieven.nl/zar:12537025-7C6D-4697-A594-2CD31CBA5D04"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Graauw 04-06-1909",
+     "url": "https://www.openarchieven.nl/zar:8647AED4-BC3B-4C42-A255-222B42BFC266"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Graauw 1945",
+     "url": "https://www.openarchieven.nl/zar:7C0B3061-1119-448A-8C5E-79DE6BB4B5FD"
+    }
+   ]
+  },
+  {
+   "id": "b284",
+   "voornamen": "Phelomina",
+   "achternaam": "Ivens",
+   "geslacht": "v",
+   "geb": "08-04-1877",
+   "gebplaats": "Graauw en Langendam",
+   "ovl": "23-03-1945",
+   "ovlplaats": "Graauw en Langendam",
+   "vader": "k28",
+   "notitie": "Halfzus van Petrus Josephus. Haar moeder was Louisa Blondina de Valck, de tweede vrouw van Judocus. Trouwde op 27 januari 1905 in Graauw.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Geboorte Graauw 1877",
+     "url": "https://www.openarchieven.nl/zar:C1BD6C5F-90EB-413F-8ADD-8DA7BFC9BEFC"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Graauw 27-01-1905",
+     "url": "https://www.openarchieven.nl/zar:B5B001D7-1EE3-4292-A79F-87BA8B905C24"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Graauw 1945",
+     "url": "https://www.openarchieven.nl/zar:34B4D502-FC64-46CA-B995-3AC7A6629E6B"
+    }
+   ]
+  },
+  {
+   "id": "b285",
+   "voornamen": "Dorothea",
+   "achternaam": "Ivens",
+   "geslacht": "v",
+   "geb": "08-09-1878",
+   "gebplaats": "Graauw en Langendam",
+   "vader": "k28",
+   "notitie": "Halfzus van Petrus Josephus. Haar moeder was Louisa Blondina de Valck, de tweede vrouw van Judocus. Trouwde op 12 augustus 1910 in Graauw.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Geboorte Graauw 1878",
+     "url": "https://www.openarchieven.nl/zar:97EEF680-0F98-4466-A704-ED7426DFD037"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Graauw 12-08-1910",
+     "url": "https://www.openarchieven.nl/zar:E735536D-F284-4167-9F86-D43072855A80"
     }
    ]
   },
