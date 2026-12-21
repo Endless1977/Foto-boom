@@ -34,8 +34,10 @@ async function laad() {
     [eigen, fotos, taken] = await Promise.all([DB.alles('personen'), DB.alles('fotos'), DB.alles('taken')]);
     eigen = new Map(eigen.map(p => [p.id, p]));
   } catch { eigen = new Map(); fotos = []; taken = []; meld('Deze browser staat opslaan niet toe. Je kunt kijken, maar toevoegingen blijven niet bewaard.'); }
+  fotos = [...(STAMBOOM.fotos || []), ...fotos]; // openbare afbeeldingen horen bij de site en gaan niet mee in de zip
   voegSamen();
 }
+const eigenFotos = () => fotos.filter(f => !f.url);
 function voegSamen() {
   P = new Map(STAMBOOM.personen.map(p => [p.id, p]));
   for (const p of eigen.values()) {
@@ -154,7 +156,7 @@ function tekenLijst() {
 /* ---------- detailpaneel ---------- */
 const dlg = $('#paneel');
 let tijdelijk = [];
-const fotoUrl = b => { const u = URL.createObjectURL(b); tijdelijk.push(u); return u; };
+const fotoUrl = (f, maat) => { if (f.url) return f.url; const b = f[maat]; const u = URL.createObjectURL(b); tijdelijk.push(u); return u; };
 function paneel(html) { dlg.innerHTML = `<button class="sluit" data-sluit>Sluiten</button>${html}`; if (!dlg.open) dlg.showModal(); dlg.scrollTop = 0; }
 dlg.addEventListener('close', () => { tijdelijk.forEach(URL.revokeObjectURL); tijdelijk = []; });
 dlg.addEventListener('click', e => {
@@ -192,7 +194,7 @@ function toonPersoon(id) {
       ${va ? '' : `<button data-doe="ouder" data-w="vader" data-id="${esc(id)}">Vader toevoegen</button>`}${mo ? '' : `<button data-doe="ouder" data-w="moeder" data-id="${esc(id)}">Moeder toevoegen</button>`}<button data-doe="kindvan" data-id="${esc(id)}">Kind toevoegen</button></div>
     ${kinderen(p).length ? `<h3>Kinderen</h3><ul>${lijst(kinderen(p))}</ul>` : ''}
     ${broers.length ? `<h3>Broers en zussen</h3><ul>${lijst(broers)}</ul>` : ''}
-    ${zelf.length ? `<h3>Foto's</h3><div class="mini">${zelf.map(f => `<button data-doe="foto" data-id="${esc(f.id)}"><img src="${fotoUrl(f.klein)}" alt="${esc(f.titel || f.bestand)}"></button>`).join('')}</div>` : ''}
+    ${zelf.length ? `<h3>Foto's</h3><div class="mini">${zelf.map(f => `<button data-doe="foto" data-id="${esc(f.id)}"><img src="${fotoUrl(f, 'klein')}" alt="${esc(f.titel || f.bestand)}"></button>`).join('')}</div>` : ''}
     ${(p.bronnen || []).length ? `<h3>Bronnen</h3><ul>${p.bronnen.map(b => `<li><b>${SOORT[b.soort] || 'Bron'}:</b> ${veiligeUrl(b.url) ? `<a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.tekst)}</a>` : esc(b.tekst)}</li>`).join('')}</ul>` : '<p class="stil">Nog geen bron vermeld.</p>'}`);
 }
 
@@ -249,7 +251,7 @@ async function verklein(blob) {
 async function voegFotos(lijst) {
   const mis = [], bij = [];
   for (const f of lijst) {
-    if (fotos.some(x => x.bestand === f.name && x.blob.size === f.size)) { mis.push(`${f.name} (staat er al)`); continue; }
+    if (fotos.some(x => x.bestand === f.name && x.blob?.size === f.size)) { mis.push(`${f.name} (staat er al)`); continue; }
     try { const n = { id: nieuwId('f'), bestand: f.name, blob: new Blob([await f.arrayBuffer()], { type: f.type }), klein: await verklein(f), titel: '', jaar: '', plaats: '', personen: [], bron: '', achterop: '' };
       if (!await bewaar('fotos', n)) break; fotos.push(n); bij.push(n); } catch { mis.push(`${f.name} (deze browser kan dit formaat niet lezen)`); }
   }
@@ -262,7 +264,7 @@ function tekenFotos() {
   $('#fotoFilter').innerHTML = `<option value="">Alle foto's</option><option value="-"${k === '-' ? ' selected' : ''}>Nog zonder namen</option>` + [...inFoto].map(i => P.get(i)).filter(Boolean).sort((a, b) => naam(a).localeCompare(naam(b), 'nl')).map(p => `<option value="${esc(p.id)}"${k === p.id ? ' selected' : ''}>${esc(naam(p))}</option>`).join('');
   const l = fotos.filter(f => !k || (k === '-' ? !(f.personen || []).length : (f.personen || []).includes(k))).sort((a, b) => (jaar(a.jaar) || '9999').localeCompare(jaar(b.jaar) || '9999'));
   albumUrls.forEach(URL.revokeObjectURL); albumUrls = [];
-  $('#album').innerHTML = l.length ? l.map(f => { const u = URL.createObjectURL(f.klein); albumUrls.push(u);
+  $('#album').innerHTML = l.length ? l.map(f => { const u = f.url || URL.createObjectURL(f.klein); if (!f.url) albumUrls.push(u);
     const wie = (f.personen || []).map(i => P.get(i)).filter(Boolean).map(naam).join(', ');
     return `<figure><button data-id="${esc(f.id)}"><img loading="lazy" src="${u}" alt="${esc(f.titel || wie || f.bestand)}"><figcaption><b>${esc(f.titel || wie || 'Nog geen bijschrift')}</b><br>${esc([f.jaar, f.plaats].filter(Boolean).join(', '))}</figcaption></button></figure>`; }).join('')
     : `<p class="leegte">${fotos.length ? 'Geen foto\'s bij deze keuze.' : 'Sleep foto\'s hierheen of kies Foto\'s toevoegen. Daarna zet je erbij wie erop staat.'}</p>`;
@@ -276,9 +278,10 @@ addEventListener('drop', e => { e.preventDefault(); $('#album').classList.remove
 
 function toonFoto(id) {
   const f = fotos.find(x => x.id === id); if (!f) return;
+  if (f.url) return paneel(`<h2>${esc(f.titel)}</h2><img class="groot" src="${esc(f.url)}" alt="${esc(f.titel)}"><p>${esc([f.jaar, f.plaats].filter(Boolean).join(', '))}</p><ul>${f.personen.map(i => P.get(i)).filter(Boolean).map(p => `<li>${plink(p)}</li>`).join('')}</ul><p class="stil">${esc(f.bron)}</p>`);
   const v = (n, l, x = '') => `<label ${x}>${l}<input name="${n}" value="${esc(f[n])}"></label>`, wie = new Set(f.personen || []);
   const mensen = [...P.values()].filter(p => !p.afgeschermd).sort((a, b) => wie.has(b.id) - wie.has(a.id) || naam(a).localeCompare(naam(b), 'nl'));
-  paneel(`<h2>${esc(f.titel || 'Foto')}</h2><img class="groot" src="${fotoUrl(f.blob)}" alt="${esc(f.titel || f.bestand)}"><form class="veld">
+  paneel(`<h2>${esc(f.titel || 'Foto')}</h2><img class="groot" src="${fotoUrl(f, 'blob')}" alt="${esc(f.titel || f.bestand)}"><form class="veld">
     ${v('titel', 'Bijschrift', 'class="breed"')}${v('jaar', 'Jaar of datum')}${v('plaats', 'Plaats')}
     <div class="breed"><span class="stil">Wie staan erop?</span><div class="kiezer">${mensen.map(p => `<label><input type="checkbox" name="personen" value="${esc(p.id)}"${wie.has(p.id) ? ' checked' : ''}>${esc(naam(p))}${jaren(p) ? ` (${jaren(p)})` : ''}</label>`).join('')}</div></div>
     ${v('bron', 'Van wie komt de foto?')}${v('achterop', 'Tekst achterop')}
@@ -310,15 +313,15 @@ $('#tab-zoek').addEventListener('click', async e => {
 function bewaarBestand(blob, n) { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = n; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 60000); }
 const vandaag = () => new Date().toLocaleDateString('sv');
 function stand() {
-  const n = [...eigen.values()].filter(p => !p.weg).length;
-  $('#stand').textContent = n || fotos.length || taken.length ? `Op dit apparaat: ${n} eigen of aangepaste personen, ${fotos.length} foto's en ${taken.length} zoekvragen.` : 'Op dit apparaat staat nog niets extra\'s. Je ziet alleen de openbare gegevens.';
+  const n = [...eigen.values()].filter(p => !p.weg).length, fn = eigenFotos().length;
+  $('#stand').textContent = n || fn || taken.length ? `Op dit apparaat: ${n} eigen of aangepaste personen, ${fn} foto's en ${taken.length} zoekvragen.` : 'Op dit apparaat staat nog niets extra\'s. Je ziet alleen de openbare gegevens.';
 }
 $('#bewaar').onclick = async e => {
   e.target.disabled = true;
   try {
-    const lijst = fotos.map(({ blob, klein, ...f }) => ({ ...f, type: blob.type, pad: `fotos/${f.id}-${f.bestand.replace(/[^\w.\-]+/g, '_')}` }));
+    const mijn = eigenFotos(), lijst = mijn.map(({ blob, klein, ...f }) => ({ ...f, type: blob.type, pad: `fotos/${f.id}-${f.bestand.replace(/[^\w.\-]+/g, '_')}` }));
     const j = { type: 'familiearchief', versie: 1, gemaakt: vandaag(), personen: [...eigen.values()], taken, fotos: lijst };
-    bewaarBestand(await Zip.maak([{ naam: 'archief.json', blob: new Blob([JSON.stringify(j, null, 1)]) }, ...lijst.map((f, i) => ({ naam: f.pad, blob: fotos[i].blob }))]), `familiearchief-${vandaag()}.zip`);
+    bewaarBestand(await Zip.maak([{ naam: 'archief.json', blob: new Blob([JSON.stringify(j, null, 1)]) }, ...lijst.map((f, i) => ({ naam: f.pad, blob: mijn[i].blob }))]), `familiearchief-${vandaag()}.zip`);
   } catch (x) { alert(x.message); }
   e.target.disabled = false;
 };

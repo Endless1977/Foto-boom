@@ -1920,5 +1920,20 @@ window.STAMBOOM = {
     }
    ]
   }
+ ],
+ "fotos": [
+  {
+   "id": "openbaar-neudeck",
+   "bestand": "neudeck-1860.jpg",
+   "url": "img/neudeck-1860.jpg",
+   "titel": "Landgoed Neudeck, waar Alma Müller als kind woonde",
+   "jaar": "ca. 1860",
+   "plaats": "Neudeck, West-Pruisen (nu Ogrodzieniec, Polen)",
+   "personen": [
+    "k15"
+   ],
+   "bron": "Lithografie uit de verzameling van Alexander Duncker, rechtenvrij",
+   "achterop": ""
+  }
  ]
 };
