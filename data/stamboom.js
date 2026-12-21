@@ -1983,6 +1983,10 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "akte",
+     "tekst": "Trouwboekje van Barend van Zeeland en Martha Ivens, Den Haag 17-06-1953 (in bezit van de familie)"
+    },
+    {
+     "soort": "akte",
      "tekst": "Officieel document uit 2021, in familiebezit"
     },
     {
@@ -1997,12 +2001,17 @@ window.STAMBOOM = {
    "achternaam": "van Zeeland",
    "geslacht": "m",
    "roepnaam": "Peter",
-   "geb": "1956",
+   "geb": "30-03-1956",
+   "gebplaats": "Den Haag",
    "ovl": "2017",
    "vader": "k6",
    "moeder": "k7",
    "notitie": "Overleden in de eerste helft van 2017; de precieze datum ontbreekt nog. Maakte een gedigitaliseerd familiealbum.",
    "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Trouwboekje van Barend van Zeeland en Martha Ivens, Den Haag 17-06-1953 (in bezit van de familie)"
+    },
     {
      "soort": "familie",
      "tekst": "Verteld door familie, december 2026"
