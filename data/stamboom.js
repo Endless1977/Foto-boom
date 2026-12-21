@@ -1499,7 +1499,7 @@ window.STAMBOOM = {
      "plaats": "Den Haag"
     }
    ],
-   "notitie": "Volgens twee online stambomen is hij in notariële akten te volgen. Op 12 juni 1739 verkopen hij en zijn zus Elisabeth land in Lexmond, geërfd van Joost de Weijer. Hun ouders Gerrit van Zeeland en Emmigje de Weijer staan ook in die akte (notarieel archief Den Haag, inv. nr. 3040, akte 27).\\n\\nIn 1749 huurde hij 22 morgen weiland onder Rijswijk en verhuisde hij van Voorburg naar Den Haag. Daar had hij een huis met een stal voor veertien beesten. Als doodsoorzaak staat er borstziekte.\\n\\nDe akten zelf moeten nog worden bekeken.",
+   "notitie": "Volgens twee online stambomen is hij in notariële akten te volgen. Op 12 juni 1739 gaven hij en zijn zus Elisabeth volmacht om land in Lexmond te verkopen, geërfd van Joost de Weijer. Hun ouders Gerrit van Zeeland en Emmigje de Weijer staan ook in die akte (notarieel archief Den Haag, inv. nr. 3040, akte 27).\n\nIn 1749 huurde hij 22 morgen weiland onder Rijswijk en verhuisde hij van Voorburg naar Den Haag. Daar had hij een huis met een stal voor veertien beesten. Als doodsoorzaak staat er borstziekte.\n\nDe akten zelf moeten nog worden bekeken.",
    "bronnen": [
     {
      "soort": "stamboom",
@@ -1548,7 +1548,7 @@ window.STAMBOOM = {
      "plaats": "Rijswijk"
     }
    ],
-   "notitie": "Zou eerst op 21 mei 1685 in Nieuwkuijk (Brabant) zijn getrouwd met Jenneke Daniels Pullen. De trouw- en doopboeken van Nieuwkuijk en omgeving zijn de plek om verder te zoeken. Een tweede stamboom noemt ook Den Bosch als woonplaats.\\n\\nDat Emmeke zijn vrouw was en hun kinderen erfden van haar oom Joost de Weijer, staat volgens die stamboom in een akte van notaris Tukker in Vianen, 17 mei 1723 (inv. nr. 7838). De akte zelf moet nog worden bekeken.",
+   "notitie": "Zou eerst op 21 mei 1685 in Nieuwkuijk (Brabant) zijn getrouwd met Jenneke Daniels Pullen. De trouw- en doopboeken van Nieuwkuijk en omgeving zijn de plek om verder te zoeken. Een tweede stamboom noemt ook Den Bosch als woonplaats.\n\nDat Emmeke zijn vrouw was en hun kinderen erfden van haar oom Joost de Weijer, staat volgens die stamboom in een akte van notaris Tukker in Vianen, 17 mei 1723 (inv. nr. 7838). De akte zelf moet nog worden bekeken.",
    "bronnen": [
     {
      "soort": "stamboom",
