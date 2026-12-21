@@ -125,6 +125,7 @@ window.STAMBOOM = {
    "gebplaats": "Graauw en Langendam",
    "ovl": "11-07-1965",
    "ovlplaats": "Rotterdam",
+   "beroep": "Schipper, later rijnaakschipper",
    "vader": "k28",
    "moeder": "k29",
    "huwelijken": [
@@ -132,6 +133,7 @@ window.STAMBOOM = {
      "partner": "k15"
     }
    ],
+   "notitie": "Verteld door zijn kleindochter: hij kwam uit Paal, in de gemeente Graauw. Eerst was hij schipper in Zeeland, samen met zijn broer. Later voer hij als schipper op de grote rijnaak Bamberg.\n\nHij woonde met zijn vrouw in het achterschip, bij de stuurbrug. In het voorschip woonden de knecht en diens vrouw. Er waren drie rijnaken van dezelfde maatschappij, vernoemd naar grote steden: Bamberg, Würzburg en een derde waarvan de naam nog ontbreekt.",
    "bronnen": [
     {
      "soort": "akte",
