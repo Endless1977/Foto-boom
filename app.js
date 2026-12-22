@@ -36,6 +36,7 @@ async function laad() {
     [eigen, fotos, taken] = await Promise.all([DB.alles('personen'), DB.alles('fotos'), DB.alles('taken')]);
     eigen = new Map(eigen.map(p => [p.id, p]));
   } catch { eigen = new Map(); fotos = []; taken = []; meld('Deze browser staat opslaan niet toe. Je kunt kijken, maar toevoegingen blijven niet bewaard.'); }
+  zetVerhalen();
   fotos = [...(STAMBOOM.fotos || []), ...fotos]; // openbare afbeeldingen horen bij de site en gaan niet mee in de zip
   voegSamen();
 }
@@ -383,7 +384,7 @@ $('#bewaar').onclick = async e => {
   e.target.disabled = true;
   try {
     const mijn = eigenFotos(), lijst = mijn.map(({ blob, klein, ...f }) => ({ ...f, type: blob.type, pad: `fotos/${f.id}-${f.bestand.replace(/[^\w.\-]+/g, '_')}` }));
-    const j = { type: 'familiearchief', versie: 1, uitgave: uitgave(), stam: stamouder, begin, gemaakt: vandaag(), personen: [...eigen.values()], taken, fotos: lijst };
+    const j = { type: 'familiearchief', versie: 1, uitgave: uitgave(), stam: stamouder, begin, gemaakt: vandaag(), personen: [...eigen.values()], taken, fotos: lijst, verhalen: eigenVerhalen() };
     bewaarBestand(await Zip.maak([{ naam: 'archief.json', blob: new Blob([JSON.stringify(j, null, 1)]) }, ...lijst.map((f, i) => ({ naam: f.pad, blob: mijn[i].blob }))]), `familiearchief-${vandaag()}.zip`);
   } catch (x) { alert(x.message); }
   e.target.disabled = false;
@@ -400,7 +401,7 @@ $('#open').onchange = $('#openBegin').onchange = async e => {
     const fs = []; let mis = 0;
     for (const { pad, type, ...x } of j.fotos || []) { const b = zip?.get(pad); if (!b) { mis++; continue; } const blob = new Blob([await b.arrayBuffer()], { type }); fs.push({ ...x, blob, klein: await verklein(blob) }); }
     if (!(await bewaar('personen', ps) && await bewaar('taken', j.taken || []) && await bewaar('fotos', fs))) return;
-    try { localStorage.uitgave = j.uitgave || ''; if (j.stam) localStorage.stam = j.stam; if (j.begin) localStorage.begin = j.begin; } catch {}
+    try { localStorage.uitgave = j.uitgave || ''; if (j.stam) localStorage.stam = j.stam; if (j.begin) localStorage.begin = j.begin; if ((j.verhalen || []).length) localStorage.verhalen = JSON.stringify(j.verhalen); else localStorage.removeItem('verhalen'); } catch {}
     if (j.begin) begin = midden = j.begin;
     if (j.stam) stamouder = j.stam;
     await laad(); teken(); meld(`Geopend: ${ps.length} personen, ${fs.length} foto's en ${(j.taken || []).length} zoekvragen.${mis ? ` ${mis} foto's ontbraken in de zip.` : ''}`);
@@ -409,7 +410,7 @@ $('#open').onchange = $('#openBegin').onchange = async e => {
 };
 $('#wis').onclick = async () => {
   if (!confirm('Alle eigen gegevens en foto\'s van dit apparaat wissen? Dit kan niet ongedaan worden gemaakt. Heb je een zip opgeslagen?')) return;
-  await Promise.all(['personen', 'fotos', 'taken'].map(v => DB.leeg(v))); try { ['uitgave', 'stam', 'begin'].forEach(k => localStorage.removeItem(k)); } catch {} begin = midden = STAMBOOM.start; stamouder = 'k8'; await laad(); teken(); meld('Alles van dit apparaat is gewist.');
+  await Promise.all(['personen', 'fotos', 'taken'].map(v => DB.leeg(v))); try { ['uitgave', 'stam', 'begin', 'verhalen'].forEach(k => localStorage.removeItem(k)); } catch {} begin = midden = STAMBOOM.start; stamouder = 'k8'; await laad(); teken(); meld('Alles van dit apparaat is gewist.');
 };
 $('#gedcom').onclick = () => {
   const M = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'];
@@ -445,18 +446,30 @@ function teken() {
   tekenWaaier(); tekenLijnen(); tekenFamilies(); tekenLijst(); tekenFotos(); tekenZoek(); stand();
 }
 /* ---------- verhalen ---------- */
-const VH = window.VERHALEN || [];
+// Openbare verhalen staan in data/verhalen.js. Privéverhalen komen uit een zip en blijven in deze browser.
+let VH = window.VERHALEN || [];
+const eigenVerhalen = () => { try { return JSON.parse(localStorage.verhalen || '[]'); } catch { return []; } };
+function zetVerhalen() { const e = eigenVerhalen(); VH = [...(window.VERHALEN || []).filter(v => !e.some(x => x.id === v.id)), ...e.map(v => ({ ...v, prive: true }))]; }
+let verhaalUrls = [];
+// Een foto-id wijst naar een openbare foto of naar een foto uit de zip op dit apparaat.
+function beeldVan(id) {
+  if (!id || /[/.]/.test(id)) return id ? { src: id } : null;
+  const o = (STAMBOOM.fotos || []).find(x => x.id === id); if (o) return { src: o.url, alt: o.titel, bron: o.bron, url: o.bronurl || '' };
+  const f = fotos.find(x => x.id === id && x.blob); if (!f) return null;
+  const u = URL.createObjectURL(f.blob); verhaalUrls.push(u); return { src: u, alt: f.titel, bron: f.bron, url: '' };
+}
 const verhalenVan = id => VH.filter(v => v.personen.includes(id) || v.tijdlijn.some(t => (t.personen || []).includes(id)));
 // [[k14|tekst]] wordt een knop naar die persoon, [[#1923|tekst]] een sprong naar de tijdlijn.
 const vtekst = t => esc(t).replace(/\[\[([#@]?)([^|\]]+)\|([^\]]+)\]\]/g, (_, h, d, w) => h === '#' ? `<a href="#" data-tl="${d}">${w}</a>` : h === '@' ? `<a href="#verhaal-${d}">${w}</a>` : P.get(d) && !P.get(d).afgeschermd ? `<button class="link" data-persoon="${d}">${w}</button>` : w);
-const vfoto = f => { if (f.id) { const o = (STAMBOOM.fotos || []).find(x => x.id === f.id); if (!o) return ''; f = { src: o.url, alt: o.titel, bron: o.bron, url: o.bronurl || '', ...f }; } return `<figure class="vfoto"><img src="${esc(f.src)}" alt="${esc(f.alt)}"><figcaption>${esc(f.bij)} <span class="stil">${esc(f.bron)}. ${f.url ? `<a href="${esc(f.url)}" target="_blank" rel="noopener">Origineel</a>` : ''}</span></figcaption></figure>`; };
+const vfoto = f => { if (f.id) { const o = beeldVan(f.id); if (!o) return ''; f = { ...o, ...f }; } return `<figure class="vfoto"><img src="${esc(f.src)}" alt="${esc(f.alt)}"><figcaption>${esc(f.bij)} <span class="stil">${esc(f.bron)}. ${f.url ? `<a href="${esc(f.url)}" target="_blank" rel="noopener">Origineel</a>` : ''}</span></figcaption></figure>`; };
 function tekenVerhalen(id, tl) {
+  verhaalUrls.forEach(URL.revokeObjectURL); verhaalUrls = [];
   const v = VH.find(x => x.id === id), el = $('#tab-verhalen');
   if (!v) {
-    el.innerHTML = `<h2>Verhalen</h2><p>Verhalen over het leven van de voorouders: hun werk, hun reizen en hun tijd.</p><div class="vlijst">${VH.map(x => `<a class="vkaart" href="#verhaal-${esc(x.id)}"><img src="${esc(x.beeld)}" alt=""><span><b>${esc(x.titel)}</b><br>${esc(x.ondertitel)}</span></a>`).join('')}</div>`;
+    el.innerHTML = `<h2>Verhalen</h2><p>Verhalen over het leven van de voorouders: hun werk, hun reizen en hun tijd.</p><div class="vlijst">${VH.map(x => `<a class="vkaart" href="#verhaal-${esc(x.id)}"><img src="${esc(beeldVan(x.beeld)?.src || '')}" alt=""><span><b>${esc(x.titel)}</b><br>${esc(x.ondertitel)}${x.prive ? '<br><em class="prive">Alleen in jouw archief</em>' : ''}</span></a>`).join('')}</div>`;
     return;
   }
-  el.innerHTML = `<article class="verhaal"><p><a href="#verhalen">Alle verhalen</a></p><h2>${esc(v.titel)}</h2><p class="stil">${esc(v.ondertitel)}. <a href="#" data-tl="">Naar de tijdlijn</a></p>
+  el.innerHTML = `<article class="verhaal"><p><a href="#verhalen">Alle verhalen</a></p><h2>${esc(v.titel)}</h2><p class="stil">${esc(v.ondertitel)}. <a href="#" data-tl="">Naar de tijdlijn</a></p>${v.prive ? '<p class="prive">Dit verhaal komt uit jouw zip en staat niet op de openbare site.</p>' : ''}
     <p>Over: ${v.personen.map(i => P.get(i)).filter(p => p && !p.afgeschermd).map(p => `<button class="link" data-persoon="${esc(p.id)}">${esc(naam(p))}</button>`).join(', ')}</p>
     ${v.delen.map(d => `${d.kop ? `<h3>${esc(d.kop)}</h3>` : ''}${(d.tekst || []).map(t => `<p>${vtekst(t)}</p>`).join('')}${d.lijst ? `<ul>${d.lijst.map(l => `<li>${l}</li>`).join('')}</ul>` : ''}${d.foto ? vfoto(d.foto) : ''}`).join('')}
     <h3 id="tijdlijn">Tijdlijn</h3><ol class="tijdlijn">${v.tijdlijn.map(t => `<li id="tl-${esc(t.id)}"><b>${esc(t.datum)}</b><span>${esc(t.tekst)}${(t.personen || []).map(i => P.get(i)).filter(p => p && !p.afgeschermd).map(p => `<button class="link" data-persoon="${esc(p.id)}">${esc(naam(p))}</button>`).join(', ').replace(/^(?=.)/, '<br>')}</span></li>`).join('')}</ol>
