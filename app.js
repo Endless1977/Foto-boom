@@ -548,7 +548,7 @@ async function tekenKaart() {
     ${los.size ? `<p class="stil">Nog niet op de kaart: ${[...los.values()].map(o => esc(o.naam)).join(', ')}.</p>` : ''}`;
   el.querySelector('#kaartFilter').onchange = tekenKaart;
   try { await laadLeaflet(); } catch { $('#kaartvak').innerHTML = '<p class="stil">De kaart kon niet worden geladen. Is er internet? De plaatsen staan hieronder.</p>'; return; }
-  kaartObj?.remove();
+  kaartObj?.remove(); $('#kaartvak').innerHTML = '';
   kaartObj = L.map('kaartvak', { scrollWheelZoom: false }); L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' }).addTo(kaartObj);
   kaartObj.on('popupopen', e => e.popup.getElement().addEventListener('click', x => { const b = x.target.closest('[data-persoon]'); if (b) toonPersoon(b.dataset.persoon); }));
   const stippen = [];
