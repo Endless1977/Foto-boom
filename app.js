@@ -7,6 +7,7 @@ const nieuwId = v => v + Date.now().toString(36) + Math.random().toString(36).sl
 const DB = {
   open() {
     return this.p ??= new Promise((ok, fout) => {
+      setTimeout(() => fout(new Error('wacht')), 5000); // nooit blijven wachten op een ander tabblad
       const r = indexedDB.open('familiearchief', 1);
       r.onupgradeneeded = () => ['personen', 'fotos', 'taken'].forEach(n => r.result.createObjectStore(n, { keyPath: 'id' }));
       r.onsuccess = () => ok(r.result); r.onerror = () => fout(r.error);
@@ -35,7 +36,7 @@ async function laad() {
   try {
     [eigen, fotos, taken] = await Promise.all([DB.alles('personen'), DB.alles('fotos'), DB.alles('taken')]);
     eigen = new Map(eigen.map(p => [p.id, p]));
-  } catch { eigen = new Map(); fotos = []; taken = []; meld('Deze browser staat opslaan niet toe. Je kunt kijken, maar toevoegingen blijven niet bewaard.'); }
+  } catch (x) { eigen = new Map(); fotos = []; taken = []; meld(x?.message === 'wacht' ? 'Je eigen gegevens zijn nu niet bereikbaar, maar ze zijn niet weg. Sluit andere tabbladen met deze site en ververs de pagina.' : 'Deze browser staat opslaan niet toe. Je kunt kijken, maar toevoegingen blijven niet bewaard.'); }
   zetVerhalen();
   fotos = [...(STAMBOOM.fotos || []), ...fotos]; // openbare afbeeldingen horen bij de site en gaan niet mee in de zip
   voegSamen();
@@ -536,12 +537,17 @@ function popupHtml(o) {
   const per = new Map(); o.regels.forEach(r => { if (!per.has(r.p.id)) per.set(r.p.id, { p: r.p, wat: [] }); if (r.wat) per.get(r.p.id).wat.push(r.wat); });
   return `<b class="kplek">${esc(o.naam)}</b>${o.uitleg ? `<p>${esc(o.uitleg)}.</p>` : ''}<ul class="kmensen">${[...per.values()].map(({ p, wat }) => `<li><button class="link" data-persoon="${esc(p.id)}">${esc(naam(p))}</button>${wat.length ? ` <span class="stil">${esc(wat.join(', '))}</span>` : ''}</li>`).join('')}</ul>${o.verhaal && VH.some(v => v.id === o.verhaal) ? `<p><a href="#verhaal-${esc(o.verhaal)}">Lees het verhaal</a></p>` : ''}`;
 }
+function tipHtml(o) {
+  const ps = [...new Map(o.regels.map(r => [r.p.id, r.p])).values()], j = o.regels.map(r => +jaar(r.wat)).filter(Boolean), van = Math.min(...j), tot = Math.max(...j);
+  const namen = [...new Set(ps.map(p => p.achternaam).filter(Boolean))];
+  return `<b class="kplek">${esc(o.naam)}</b><br>${ps.length} ${ps.length === 1 ? 'persoon' : 'personen'}${j.length ? `, ${van === tot ? van : `${van} tot ${tot}`}` : ''}${o.uitleg ? `<p>${esc(o.uitleg)}.</p>` : '<br>'}<span class="stil">${esc(namen.slice(0, 6).join(', '))}${namen.length > 6 ? ' en anderen' : ''}</span>`;
+}
 async function tekenKaart() {
   const el = $('#tab-kaart'), { uit, los } = plekken(), kant = kanten(), filter = el.querySelector('#kaartFilter')?.value || '';
   const kantVan = o => { const d = new Set(o.regels.flatMap(r => [...(kant.get(r.p.id) || [])])); return (d.has('v') ? 'v' : '') + (d.has('m') ? 'm' : ''); };
   const lijst = [...uit.values()].filter(o => !filter || kantVan(o).includes(filter)).sort((a, b) => b.regels.length - a.regels.length);
   el.innerHTML = `<div class="balk"><h2>Kaart</h2><select id="kaartFilter" aria-label="Toon plaatsen van"><option value="">Alle plaatsen</option><option value="v"${filter === 'v' ? ' selected' : ''}>Kant van ${esc(kantnaam('v'))}</option><option value="m"${filter === 'm' ? ' selected' : ''}>Kant van ${esc(kantnaam('m'))}</option></select></div>
-    <p class="stil">Waar de familie werd geboren, trouwde en overleed. Een grotere stip betekent meer gebeurtenissen. Klik op een stip voor de namen.</p>
+    <p class="stil">Waar de familie werd geboren, trouwde en overleed. Een grotere stip betekent meer gebeurtenissen. Houd de muis op een stip voor uitleg, of klik erop voor de namen.</p>
     <div id="kaartvak"><p class="stil">De kaart wordt geladen...</p></div>
     <ul class="uitleg"><li><i style="background:${KANTKLEUR.v}"></i>Kant van ${esc(kantnaam('v'))}</li><li><i style="background:${KANTKLEUR.m}"></i>Kant van ${esc(kantnaam('m'))}</li><li><i style="background:${KANTKLEUR.vm}"></i>Beide kanten</li><li><i style="background:${KANTKLEUR['']}"></i>Aangetrouwd of nog niet ingedeeld</li></ul>
     <h3>Alle plaatsen</h3><ul class="plaatslijst">${lijst.map(o => `<li><button class="link" data-plek="${esc(o.naam)}">${esc(o.naam)}</button> <span class="stil">${o.regels.length}</span></li>`).join('')}</ul>
@@ -552,9 +558,9 @@ async function tekenKaart() {
   kaartObj = L.map('kaartvak', { scrollWheelZoom: false }); L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' }).addTo(kaartObj);
   kaartObj.on('popupopen', e => e.popup.getElement().addEventListener('click', x => { const b = x.target.closest('[data-persoon]'); if (b) toonPersoon(b.dataset.persoon); }));
   const stippen = [];
-  for (const [k, o] of uit) {
+  for (const [k, o] of [...uit].sort((a, b) => b[1].regels.length - a[1].regels.length)) { // grote stippen onderop
     if (!lijst.includes(o)) continue;
-    const m = L.circleMarker(PL[k], { radius: Math.min(22, 6 + Math.sqrt(o.regels.length) * 3), color: '#241c3b', weight: 1.5, fillColor: KANTKLEUR[kantVan(o)], fillOpacity: .85 }).bindPopup(popupHtml(o), { maxWidth: 320 }).bindTooltip(o.naam);
+    const m = L.circleMarker(PL[k], { radius: Math.min(22, 6 + Math.sqrt(o.regels.length) * 3), color: '#241c3b', weight: 1.5, fillColor: KANTKLEUR[kantVan(o)], fillOpacity: .85 }).bindPopup(popupHtml(o), { maxWidth: 320 }).bindTooltip(tipHtml(o), { className: 'ktip', direction: 'top' }).on('popupopen', e => e.target.closeTooltip());
     m.addTo(kaartObj); m.plek = o.naam; stippen.push(m);
   }
   kaartLaag = stippen;
@@ -586,7 +592,10 @@ $('#zoekNaam').addEventListener('change', e => {
   const p = [...P.values()].filter(p => !p.afgeschermd), met = q => (naam(q) + (jaren(q) ? ` (${jaren(q)})` : '')).toLowerCase();
   const r = p.find(q => met(q) === t) || p.find(q => met(q).includes(t)); if (r) { toonPersoon(r.id); e.target.value = ''; } else meld(`Niemand gevonden met de naam "${e.target.value}".`);
 });
+// Duurt de opslag lang, toon dan alvast het openbare deel.
+const eerstBegin = begin;
+const alvast = setTimeout(() => { fotos = [...(STAMBOOM.fotos || [])]; voegSamen(); teken(); tab(location.hash.slice(1)); begin = midden = eerstBegin; }, 700);
 laad().then(() => {
-  teken(); tab(location.hash.slice(1));
+  clearTimeout(alvast); teken(); tab(location.hash.slice(1));
   if (eigen.size && uitgave() < (STAMBOOM.uitgave || '')) meld('De privégegevens op dit apparaat zijn van een oudere zip. Open de nieuwste zip onder Archief om alles te zien.');
 });

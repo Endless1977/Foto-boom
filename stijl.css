@@ -148,3 +148,4 @@ form.veld .breed{grid-column:1/-1}
 #kaartvak .leaflet-popup-content{font:400 16px/1.4 "Alegreya Sans",sans-serif;margin:.7rem .9rem}
 .kplek{font:700 1.3rem Grenze,serif}.kmensen{padding-left:1.1rem;margin:.4rem 0;max-height:14rem;overflow:auto}
 .plaatslijst{columns:14rem;padding-left:1.2rem}
+.leaflet-tooltip.ktip{white-space:normal;width:17rem;font:400 16px/1.35 "Alegreya Sans",sans-serif;color:var(--inkt);border:1.5px solid var(--inkt);border-radius:0;padding:.5rem .7rem}.ktip p{margin:.25rem 0}
