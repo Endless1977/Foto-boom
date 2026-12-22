@@ -2422,7 +2422,7 @@ window.STAMBOOM = {
      "plaats": "Pijnacker"
     }
    ],
-   "notitie": "Opa van Joris. Volgens de familie woonde het gezin in Poeldijk. Zijn geboortedatum en daarmee de aansluiting op deze lijn zijn in december 2026 door de familie bevestigd. Zijn trouwdatum en overlijdensdatum komen uit een stamboom van de familie. De akten zijn nog niet gezien, en de plaats van overlijden is nog niet bekend.",
+   "notitie": "Opa van Joris. Volgens de familie woonde het gezin in Poeldijk. Zijn geboortedatum en daarmee de aansluiting op deze lijn zijn in december 2026 door de familie bevestigd. Zijn trouwdatum en overlijdensdatum komen uit een stamboom van de familie. De akten zijn nog niet gezien, en de plaats van overlijden is nog niet bekend.\n\nEr is een oude foto op een ijzeren plaatje (een ferrotypie) van opa Toon als jongetje, voorop de fiets. De man achter hem is waarschijnlijk zijn vader Kees, maar dat is niet zeker.",
    "bronnen": [
     {
      "soort": "akte",
@@ -2441,6 +2441,10 @@ window.STAMBOOM = {
     {
      "soort": "stamboom",
      "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
+    },
+    {
+     "soort": "familie",
+     "tekst": "Prentjes van Valesca, 22 december 2026"
     }
    ],
    "ovl": "10-06-1986"
@@ -2499,7 +2503,7 @@ window.STAMBOOM = {
      "plaats": "Monster"
     }
    ],
-   "notitie": "Woonde bij zijn overlijden in de gemeente Monster, waar Poeldijk bij hoorde. In de index van de geboorteakte van 1917 staat zijn voornaam als Cornelia. Dat is waarschijnlijk een leesfout, want bij de geboorte van Anna Lucia in 1915 staat Cornelis.\n\nKees was schipper in Poeldijk. Hij begon met een duwschuit. In 1925 liet hij bij de werf Van Munster in Delft een schuit met motor bouwen, een Scherpsteven. Die kreeg de naam Johanna, net als zijn vrouw. Hij voer over de Gantel met hout voor aannemers en legde aan bij de kistenfabriek in Poeldijk. Een paar keer per jaar bracht hij producten uit het Westland naar een fabriek bij Breda. Rond het midden van de eeuw verkocht hij de schuit aan schipper Van Ruiten in Roelofarendsveen, die haar Maria noemde.",
+   "notitie": "Woonde bij zijn overlijden in de gemeente Monster, waar Poeldijk bij hoorde. In de index van de geboorteakte van 1917 staat zijn voornaam als Cornelia. Dat is waarschijnlijk een leesfout, want bij de geboorte van Anna Lucia in 1915 staat Cornelis.\n\nKees was schipper in Poeldijk. Hij begon met een duwschuit. In 1925 liet hij bij de werf Van Munster in Delft een schuit met motor bouwen, een Scherpsteven. Die kreeg de naam Johanna, net als zijn vrouw. Hij voer over de Gantel met hout voor aannemers en legde aan bij de kistenfabriek in Poeldijk. Een paar keer per jaar bracht hij producten uit het Westland naar een fabriek bij Breda. Rond het midden van de eeuw verkocht hij de schuit aan schipper Van Ruiten in Roelofarendsveen, die haar Maria noemde.\n\nOp zijn gedachtenisprentje staat dat hij op 6 juli 1967 overleed, 79 jaar oud, en op 10 juli in Poeldijk werd begraven. Hij was ziek geweest en woonde op het laatst in een bejaardencentrum. Het prentje noemt hem een goede en getrouwe knecht.",
    "bronnen": [
     {
      "soort": "akte",
@@ -2533,6 +2537,10 @@ window.STAMBOOM = {
     {
      "soort": "stamboom",
      "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
+    },
+    {
+     "soort": "familie",
+     "tekst": "Prentjes van Valesca, 22 december 2026"
     }
    ],
    "roepnaam": "Kees",
