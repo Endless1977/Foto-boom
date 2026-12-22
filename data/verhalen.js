@@ -98,6 +98,7 @@ window.VERHALEN = [{
     ], foto: { id: 'openbaar-ruhrort-haven-1931', bij: 'De Rijnhaven van Duisburg-Ruhrort in 1931. Hier woonde en werkte Alma, en hier trouwde ze.' } },
     { kop: 'Een Duitse in Rotterdam', tekst: [
       'Het gezin vestigde zich in Rotterdam. In de Tweede Wereldoorlog was Alma daar een Duitse vrouw in een Nederlandse stad. Haar man en haar oudste zoon moesten weg voor de Arbeitseinsatz, en er was honger.',
+      'Nederlands heeft Alma nooit geleerd. Thuis sprak ze Duits met de kinderen, die zo tweetalig opgroeiden.',
       'Op haar gehuurde etagewoning, met één koudwaterkraan, was ze trots. Na alles wat ze had meegemaakt, was het van haar. Alma is ongeveer 89 jaar geworden.'
     ] },
     { kop: 'Wat zeker is en wat niet', lijst: [
@@ -352,7 +353,7 @@ window.VERHALEN = [{
     ] },
     { kop: 'Soldaten onder de Wolphaertstraat', tekst: [
       'Onder de Wolphaertstraat in Rotterdam-Zuid zat een garage, een werkplaatsje. Martha woonde er recht tegenover. In die garage waren in de oorlog Duitse soldaten ingekwartierd. Het waren jonge jongens, niet veel ouder dan de grote kinderen uit de buurt.',
-      'Martha heeft weleens met die soldaten gepraat. Eén van hen heette Heinz. Of ze met hen Duits sprak, weten we niet. Ze had het wel van huis uit kunnen leren: haar moeder kwam uit Pruisen.'
+      'Martha heeft weleens met die soldaten gepraat. Eén van hen heette Heinz. Dat ging gewoon in het Duits: Martha was tweetalig opgevoed. Haar moeder Alma sprak geen Nederlands, dus thuis werd Duits gesproken en buiten Nederlands.'
     ], foto: { src: 'img/rotterdam-zuid-1940.jpg', alt: 'Oude topografische kaart van Rotterdam-Zuid met de Tarwewijk', bij: 'Rotterdam-Zuid op de topografische kaart van 1940. Het oranje rondje is de Wolphaertstraat, in de Tarwewijk, vlak onder de Maashaven. Hier woonde Martha in de oorlog.', bron: 'Kaart Kadaster, via Topotijdreis', url: 'https://www.topotijdreis.nl/' } },
     { kop: 'Het eten uit de gamelletjes', tekst: [
       'De soldaten kregen hun eten van een autootje dat rondreed vanuit een centrale keuken. De maaltijden zaten in gamelletjes: metalen etensbakjes met een deksel.',
@@ -372,7 +373,7 @@ window.VERHALEN = [{
       'Meer over Alma staat in [[@alma|Alma, van Woithal naar Rotterdam]].'
     ] },
     { kop: 'Wat zeker is en wat niet', lijst: [
-      '<b>Uit de familie:</b> dat Martha tegenover de garage onder de Wolphaertstraat woonde, de soldaten, Heinz, de gamelletjes, de bukshag en de scheldnamen.',
+      '<b>Uit de familie:</b> dat Martha tweetalig was, dat ze tegenover de garage onder de Wolphaertstraat woonde, de soldaten, Heinz, de gamelletjes, de bukshag en de scheldnamen.',
       '<b>Nog uit te zoeken:</b> het huisnummer van het gezin Ivens, en in welke jaren de soldaten daar zaten. De gezinskaart van Petrus Ivens in het Stadsarchief Rotterdam kan het adres geven.',
       '<b>Algemeen beeld:</b> wat er staat over de honger in Rotterdam, gaat over die tijd in het algemeen.'
     ] }
