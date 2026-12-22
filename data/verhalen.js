@@ -339,4 +339,49 @@ window.VERHALEN = [{
     ['NIOD: stukken over de controle op de IJsselbrug, 1945', 'https://portal.ehri-project.eu/units/nl-002896-mf1604970-mf1605286-mf1605521-mf1605834-mf1605841'],
     ['Louwman Museum: rijden op houtgas in de bezetting', 'https://louwmanmuseum.nl/?p=458']
   ]
+}, {
+  id: 'martha-oorlog',
+  titel: 'Etensbakjes uitschrapen',
+  ondertitel: 'Martha Ivens als kind in oorlogstijd in Rotterdam',
+  personen: ['k7', 'k15', 'k14'],
+  beeld: 'img/rotterdam-zuid-1940.jpg',
+  delen: [
+    { tekst: [
+      '[[k7|Martha Ivens]] was acht jaar toen de oorlog begon, en dertien toen hij voorbij was. Ze groeide op in Rotterdam, als dochter van de schipper [[k14|Petrus Ivens]] en de Duitse [[k15|Alma Müller]].',
+      'Dit is een klein verhaal uit die jaren, zoals het in de familie wordt verteld.'
+    ] },
+    { kop: 'Soldaten onder de Wolphaertstraat', tekst: [
+      'Onder de Wolphaertstraat in Rotterdam-Zuid zat een garage, een werkplaatsje. Daar waren in de oorlog Duitse soldaten ingekwartierd. Het waren jonge jongens, niet veel ouder dan de grote kinderen uit de buurt.',
+      'Martha heeft weleens met die soldaten gepraat. Eén van hen heette Heinz. Of ze met hen Duits sprak, weten we niet. Ze had het wel van huis uit kunnen leren: haar moeder kwam uit Pruisen.'
+    ], foto: { src: 'img/rotterdam-zuid-1940.jpg', alt: 'Oude topografische kaart van Rotterdam-Zuid met de Tarwewijk', bij: 'Rotterdam-Zuid op de topografische kaart van 1940. Het oranje rondje is de Wolphaertstraat, in de Tarwewijk.', bron: 'Kaart Kadaster, via Topotijdreis', url: 'https://www.topotijdreis.nl/' } },
+    { kop: 'Het eten uit de gamelletjes', tekst: [
+      'De soldaten kregen hun eten van een autootje dat rondreed vanuit een centrale keuken. De maaltijden zaten in gamelletjes: metalen etensbakjes met een deksel.',
+      'Martha heeft meerdere keren gevraagd of er nog eten over was. Dan mocht ze de gamelletjes uitschrapen. In een stad waar het eten steeds schaarser werd, en in de hongerwinter van 1944 op 1945 bijna op was, was elk restje de moeite waard.',
+      'Het zegt ook iets over die soldaten. Ze hadden haar kunnen wegsturen, en dat deden ze niet.'
+    ] },
+    { kop: '"Vieze Polak"', tekst: [
+      'Niet iedereen in de buurt zag het zo. Martha werd weleens uitgescholden voor "vieze Polak", en kreeg te horen dat ze heulde met de Duitsers. Die scheldnaam kwam van haar moeder: Alma kwam uit West-Pruisen, uit een dorp dat na de Eerste Wereldoorlog Pools was geworden.',
+      'Maar Martha heulde niet. Ze was een kind dat honger had en eten zocht. In een oorlog kijken mensen naar wie met wie praat, en een meisje met een Duitse moeder bij de soldaten viel op. Dat ze toch ging, zegt vooral hoe groot de honger was.'
+    ] },
+    { kop: 'Een Duitse moeder in een bezette stad', tekst: [
+      'Voor het gezin Ivens was de oorlog dubbel. Moeder Alma was zelf Duitse. Vader Petrus en de oudste zoon moesten naar Duitsland voor de Arbeitseinsatz. Thuis bleef Alma achter met de andere kinderen, en er was honger.',
+      'Meer over Alma staat in [[@alma|Alma, van Woithal naar Rotterdam]].'
+    ] },
+    { kop: 'Wat zeker is en wat niet', lijst: [
+      '<b>Uit de familie:</b> de garage onder de Wolphaertstraat, de soldaten, Heinz, de gamelletjes en de scheldnamen.',
+      '<b>Nog uit te zoeken:</b> of het gezin Ivens zelf in of bij de Wolphaertstraat woonde, en in welke jaren de soldaten daar zaten.',
+      '<b>Algemeen beeld:</b> wat er staat over de honger in Rotterdam, gaat over die tijd in het algemeen.'
+    ] }
+  ],
+  tijdlijn: [
+    { id: 'm1932', datum: '14 februari 1932', tekst: 'Martha Ivens wordt geboren in Rotterdam.', personen: ['k7'] },
+    { id: 'm1940', datum: 'mei 1940', tekst: 'Het bombardement op Rotterdam en het begin van de bezetting. Martha is acht.', personen: ['k7'] },
+    { id: 'm1944', datum: 'winter 1944-1945', tekst: 'De hongerwinter. Martha schraapt de etensbakjes van de soldaten uit.', personen: ['k7'] },
+    { id: 'm1945', datum: 'mei 1945', tekst: 'De bevrijding. Martha is dertien.', personen: ['k7'] },
+    { id: 'm1953', datum: '17 juni 1953', tekst: 'Martha trouwt in Den Haag met Barend van Zeeland.', personen: ['k7', 'k6'] }
+  ],
+  bronnen: [
+    ['Verhalen van de familie', ''],
+    ['Topotijdreis, Kadaster', 'https://www.topotijdreis.nl/']
+  ]
 }];

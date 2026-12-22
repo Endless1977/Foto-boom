@@ -500,7 +500,8 @@ const EXTRA = [
   ['vohwinkel', 'Vohwinkel', 'Hier woonde Gustaf, de broer van Alma', ['k15'], 'alma'],
   ['paal', 'Paal', 'Het schippersdorp van de familie Ivens', ['k56', 'k28', 'k14'], 'ivens-graauw'],
   ['walsum', 'Walsum', 'Hier werd de rijnaak Bamberg gebouwd', ['k14'], 'rijnaken'],
-  ['ugchelen', 'Ugchelen', 'Hier liggen Barend en Martha begraven', ['k6', 'k7']]
+  ['ugchelen', 'Ugchelen', 'Hier liggen Barend en Martha begraven', ['k6', 'k7']],
+  ['wolphaertstraat', 'Wolphaertstraat, Rotterdam', 'In de garage onder deze straat lagen in de oorlog Duitse soldaten. Martha mocht er de etensbakjes uitschrapen', ['k7'], 'martha-oorlog']
 ];
 function plaatsSleutel(t) {
   let s = String(t || '').toLowerCase().replace(/^waarschijnlijk\s+/, '').trim();

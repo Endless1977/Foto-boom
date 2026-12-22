@@ -16,5 +16,5 @@ window.PLAATSEN = {
   woithal: [53.930, 17.830], wojtal: [53.930, 17.830], 'zeeland (noord-brabant)': [51.700, 5.670],
   eerbeek: [52.105, 6.060], haan: [51.193, 7.010], 'heeswijk-dinther': [51.650, 5.470], kwintsheul: [52.015, 4.255],
   ospel: [51.300, 5.780], schiedam: [51.917, 4.400], walsum: [51.530, 6.700], winschoten: [53.140, 7.035],
-  zuidbroek: [53.165, 6.860], neudeck: [53.610, 19.270], ugchelen: [52.180, 5.940], vohwinkel: [51.235, 7.070]
+  zuidbroek: [53.165, 6.860], neudeck: [53.610, 19.270], ugchelen: [52.180, 5.940], vohwinkel: [51.235, 7.070], wolphaertstraat: [51.8925, 4.4870]
 };
