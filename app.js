@@ -112,16 +112,17 @@ function tekenWaaier() {
       const max = g === 0 ? 17 : g === 1 ? 24 : g === 2 ? 20 : g === 3 ? 17 : g === 6 ? 24 : 19;
       rg = regels(kort(p, g === 6 ? 19 : g === 5 ? 34 : 46), max).slice(0, g === 6 ? 1 : g === 5 ? 2 : 3).map(t => ['naam', t]);
       if (jaren(p)) rg.push(['', jaren(p)]);
-      klas += g ? '' : ' midden'; if (!bewezen(p)) klas += ' zonder'; label = `${naam(p)} ${jaren(p)}`;
+      klas += g ? '' : ' midden'; if (!bewezen(p)) klas += ' zonder'; label = `${naam(p)} ${jaren(p)}${verhalenVan(p.id).length ? ', heeft een verhaal' : ''}`;
     } else { rg = [['', verborgen(kind, w) ? 'Geen akte' : kind.afgeschermd ? '' : `+ ${w}`]]; klas += ' leeg'; label = `${w} van ${naam(kind)} ontbreekt`; }
     const lh = maat * 1.08, y0 = -(rg.length - 1) * lh / 2 + maat * .33;
     h += `<g class="${klas}" tabindex="0" role="button" aria-label="${esc(label)}" data-${p ? `id="${esc(p.id)}"` : `kind="${esc(kind.id)}" data-w="${w}"`}><path d="${d}"${p && kleur ? ` fill="${kleur}"` : ''}/>`
       + `<text transform="${plek}" font-size="${maat}">${rg.map(([k, t], n) => `<tspan class="${k}" x="0" y="${(y0 + n * lh).toFixed(1)}">${esc(t)}</tspan>`).join('')}</text>`
-      + (p && g === 6 && (ouder(p, 'vader') || ouder(p, 'moeder')) ? `<circle class="meer" cx="${punt(r2 - 1, m).split(' ')[0]}" cy="${punt(r2 - 1, m).split(' ')[1]}" r="4.5"/>` : '') + '</g>';
+      + (p && g === 6 && (ouder(p, 'vader') || ouder(p, 'moeder')) ? `<circle class="meer" cx="${punt(r2 - 1, m).split(' ')[0]}" cy="${punt(r2 - 1, m).split(' ')[1]}" r="4.5"/>` : '')
+      + (p && verhalenVan(p.id).length ? (([x, y]) => `<circle class="verhaalstip" cx="${x}" cy="${y}" r="${g > 4 ? 5 : 7}"/>`)(punt(g ? r1 + (g > 4 ? 8 : 11) : 100, g ? m : Math.PI / 2).split(' ')) : '') + '</g>';
   }));
   s.innerHTML = h;
   const v = ['vader', 'moeder'], leg = vakken[2].map((p, i) => p ? `<li><i style="background:${TINT[i]}"></i>${esc(p.achternaam || naam(p))}</li>` : '').join('');
-  $('#legenda').innerHTML = leg + '<li>Leeg vak: voorouder nog niet gevonden. Klik om toe te voegen.</li><li>Zwarte stip: deze lijn gaat verder terug. Klik en kies "Zet in het midden".</li>'
+  $('#legenda').innerHTML = leg + '<li>Leeg vak: voorouder nog niet gevonden. Klik om toe te voegen.</li><li>Zwarte stip: deze lijn gaat verder terug. Klik en kies "Zet in het midden".</li><li><i class="vstip"></i>Oranje stip: over deze persoon is een verhaal. Klik op de persoon en kies het verhaal.</li>'
     + (metOnbewezen ? '<li>Lichte kleur met stippellijn: zonder akte of onzeker.</li>' : '');
 }
 function kiesVak(e) {
@@ -447,8 +448,8 @@ function teken() {
 const VH = window.VERHALEN || [];
 const verhalenVan = id => VH.filter(v => v.personen.includes(id) || v.tijdlijn.some(t => (t.personen || []).includes(id)));
 // [[k14|tekst]] wordt een knop naar die persoon, [[#1923|tekst]] een sprong naar de tijdlijn.
-const vtekst = t => esc(t).replace(/\[\[(#?)([^|\]]+)\|([^\]]+)\]\]/g, (_, h, d, w) => h ? `<a href="#" data-tl="${d}">${w}</a>` : P.get(d) && !P.get(d).afgeschermd ? `<button class="link" data-persoon="${d}">${w}</button>` : w);
-const vfoto = f => `<figure class="vfoto"><img src="${esc(f.src)}" alt="${esc(f.alt)}"><figcaption>${esc(f.bij)} <span class="stil">${esc(f.bron)}. <a href="${esc(f.url)}" target="_blank" rel="noopener">Origineel</a></span></figcaption></figure>`;
+const vtekst = t => esc(t).replace(/\[\[([#@]?)([^|\]]+)\|([^\]]+)\]\]/g, (_, h, d, w) => h === '#' ? `<a href="#" data-tl="${d}">${w}</a>` : h === '@' ? `<a href="#verhaal-${d}">${w}</a>` : P.get(d) && !P.get(d).afgeschermd ? `<button class="link" data-persoon="${d}">${w}</button>` : w);
+const vfoto = f => { if (f.id) { const o = (STAMBOOM.fotos || []).find(x => x.id === f.id); if (!o) return ''; f = { src: o.url, alt: o.titel, bron: o.bron, url: o.bronurl || '', ...f }; } return `<figure class="vfoto"><img src="${esc(f.src)}" alt="${esc(f.alt)}"><figcaption>${esc(f.bij)} <span class="stil">${esc(f.bron)}. ${f.url ? `<a href="${esc(f.url)}" target="_blank" rel="noopener">Origineel</a>` : ''}</span></figcaption></figure>`; };
 function tekenVerhalen(id, tl) {
   const v = VH.find(x => x.id === id), el = $('#tab-verhalen');
   if (!v) {

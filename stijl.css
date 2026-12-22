@@ -141,3 +141,5 @@ form.veld .breed{grid-column:1/-1}
 .tijdlijn li{display:grid;grid-template-columns:11rem 1fr;gap:.2rem 1rem;padding:.45rem .8rem;scroll-margin:5rem}
 .tijdlijn li.nu{background:#ffe2bd}
 @media (max-width:600px){.tijdlijn li{grid-template-columns:1fr}}
+#waaier .verhaalstip{fill:var(--oranje);stroke:var(--inkt);stroke-width:1.5;pointer-events:none}
+.uitleg i.vstip{border-radius:50%;background:var(--oranje);border:1.5px solid var(--inkt)}
