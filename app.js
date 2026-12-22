@@ -382,7 +382,7 @@ const uitgave = () => { try { return localStorage.uitgave || ''; } catch { retur
 const vandaag = () => new Date().toLocaleDateString('sv');
 function stand() {
   const n = [...eigen.values()].filter(p => !p.weg).length, fn = eigenFotos().length;
-  $('#stand').textContent = n || fn || taken.length ? `Op dit apparaat: ${n} eigen of aangepaste personen, ${fn} foto's en ${taken.length} zoekvragen.` : 'Op dit apparaat staat nog niets extra\'s. Je ziet alleen de openbare gegevens.';
+  $('#stand').textContent = n || fn || taken.length ? `Op dit apparaat: ${n} eigen of aangepaste personen, ${fn} foto's en ${taken.length} zoekvragen.${uitgave() ? ` Uitgave van de zip: ${uitgave()}.` : ''}` : 'Op dit apparaat staat nog niets extra\'s. Je ziet alleen de openbare gegevens.';
 }
 $('#bewaar').onclick = async e => {
   e.target.disabled = true;
@@ -414,7 +414,7 @@ $('#open').onchange = $('#openBegin').onchange = async e => {
     try { localStorage.uitgave = j.uitgave || ''; if (j.stam) localStorage.stam = j.stam; if (j.begin) localStorage.begin = j.begin; if ((j.verhalen || []).length) localStorage.verhalen = JSON.stringify(j.verhalen); else localStorage.removeItem('verhalen'); if (j.albums) localStorage.albums = JSON.stringify(j.albums); } catch {}
     if (j.begin) begin = midden = j.begin;
     if (j.stam) stamouder = j.stam;
-    await laad(); teken(); meld(`Geopend: ${ps.length} personen, ${fs.length} foto's en ${(j.taken || []).length} zoekvragen.${mis ? ` ${mis} foto's ontbraken in de zip.` : ''}`);
+    await laad(); teken(); meld(`Geopend (uitgave ${j.uitgave || 'onbekend'}): ${ps.length} personen, ${fs.length} foto's en ${(j.taken || []).length} zoekvragen.${mis ? ` ${mis} foto's ontbraken in de zip.` : ''}`);
     if (location.hash === '#begin') { location.hash = 'families'; scrollTo(0, 0); }
   } catch (x) { alert(x.message); }
 };
@@ -831,5 +831,5 @@ const eerstBegin = begin;
 const alvast = setTimeout(() => { fotos = [...(STAMBOOM.fotos || [])]; voegSamen(); teken(); tab(location.hash.slice(1)); begin = midden = eerstBegin; }, 700);
 laad().then(() => {
   clearTimeout(alvast); teken(); tab(location.hash.slice(1));
-  if (eigen.size && uitgave() < (STAMBOOM.uitgave || '')) meld('De privégegevens op dit apparaat zijn van een oudere zip. Open de nieuwste zip onder Archief om alles te zien.');
+  if (eigen.size && uitgave() !== (STAMBOOM.uitgave || '')) meld(`Op dit apparaat staat een oudere zip (uitgave ${uitgave() || 'onbekend'}). Open de nieuwste zip (uitgave ${STAMBOOM.uitgave}) onder Archief om alles te zien.`);
 });
