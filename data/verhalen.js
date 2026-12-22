@@ -98,7 +98,7 @@ window.VERHALEN = [{
     ], foto: { id: 'openbaar-ruhrort-haven-1931', bij: 'De Rijnhaven van Duisburg-Ruhrort in 1931. Hier woonde en werkte Alma, en hier trouwde ze.' } },
     { kop: 'Een Duitse in Rotterdam', tekst: [
       'Het gezin vestigde zich in Rotterdam. In de Tweede Wereldoorlog was Alma daar een Duitse vrouw in een Nederlandse stad. Haar man en haar oudste zoon moesten weg voor de Arbeitseinsatz, en er was honger.',
-      'Goed Nederlands heeft Alma nooit geleerd. Thuis sprak ze Duits met de kinderen, die zo tweetalig opgroeiden. Haar achterkleinkinderen weten nog hoe ze praatte: in gebrekkig Nederlands, met een zwaar Duits accent.',
+      'Goed Nederlands heeft Alma nooit geleerd. Thuis sprak ze Duits met de kinderen, die zo tweetalig opgroeiden. Een van haar achterkleinkinderen heeft als jong kind nog met haar gepraat, in haar gebrekkige Nederlands.',
       'Op haar gehuurde etagewoning, met één koudwaterkraan, was ze trots. Na alles wat ze had meegemaakt, was het van haar. Alma is ongeveer 89 jaar geworden.'
     ] },
     { kop: 'Wat zeker is en wat niet', lijst: [
