@@ -2,6 +2,7 @@
 // personen: wie erbij hoort (dan kan de welkomstpagina het persoonlijk maken), verhaal: het verhaal om verder te lezen.
 window.WISTJEDAT = [
   { tekst: 'Alma Müller groeide waarschijnlijk op op het landgoed van Von Hindenburg. Haar eerste schoenen kreeg ze pas toen ze 13 was.', personen: ['k15'], verhaal: 'alma' },
+  { tekst: 'Oma Alma kende langs de Rijn elke burcht en ruïne bij naam. Bij de Loreley zong ze altijd het lied over de vrouw met het gouden haar die de schippers op de rotsen liet lopen.', personen: ['k15'], verhaal: 'alma' },
   { tekst: 'Alma Müller woonde ruim zestig jaar in Nederland, maar sprak altijd gebrekkig Nederlands. Haar kinderen, onder wie Martha, groeiden tweetalig op: Duits thuis, Nederlands op straat.', personen: ['k15', 'k7'], verhaal: 'alma' },
   { tekst: 'Als meisje trok Alma met haar moeder en broers in de winter over een bevroren rivier naar het westen.', personen: ['k15'], verhaal: 'alma' },
   { tekst: 'Nicolaas van Zeeland kocht in 1786 een huis met een tapperij aan de Warmoesstraat in Den Haag, voor 1000 gulden.', personen: ['k192'], verhaal: 'oude-van-zeelands' },

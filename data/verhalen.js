@@ -96,6 +96,10 @@ window.VERHALEN = [{
       'In het Ruhrgebied werkte Alma als dienstbode in een Wirtshaus, een herberg met café. Ze woonde in Duisburg-Ruhrort, de grote binnenhaven aan de Rijn. Daar leerde ze de Nederlandse schipper [[k14|Petrus Josephus Ivens]] kennen.',
       'Ze trouwden [[#a1922|op 18 oktober]] in Ruhrort, en een dag later in Duisburg voor de katholieke kerk. Het laatste cijfer van het jaar is in het Familienbuch niet meer te lezen. Het moet tussen 1920 en 1924 zijn geweest. Daarna ging Alma mee aan boord. Hoe dat leven was, staat in het verhaal [[@rijnaken|Leven op de Rijn]].'
     ], foto: { id: 'openbaar-ruhrort-haven-1931', bij: 'De Rijnhaven van Duisburg-Ruhrort in 1931. Hier woonde en werkte Alma, en hier trouwde ze.' } },
+    { kop: 'Burgen langs de Rijn', tekst: [
+      'Op de Rijn was Alma in haar element. Langs de oevers kende ze elke burcht en elke ruïne bij naam, en ze wees ze aan wie het maar horen wilde. Voor haar kinderen en kleinkinderen was een tocht stroomopwaarts zo ook een geschiedenisles.',
+      'Bij de Loreley, de steile rots bij Sankt Goarshausen waar de rivier smal en verraderlijk is, zong ze het lied van de mooie vrouw die bovenop de rots zat. Ze kamde er haar gouden haar en zong zo betoverend dat de schippers alleen nog naar boven keken. Zo liepen hun schepen op de rotsen. Het is het bekende lied “Die Lorelei”, op een gedicht van Heinrich Heine. Voor een schippersfamilie was het meer dan een sprookje: op die plek ging het echt vaak mis.'
+    ] },
     { kop: 'Een Duitse in Rotterdam', tekst: [
       'Het gezin vestigde zich in Rotterdam. In de Tweede Wereldoorlog was Alma daar een Duitse vrouw in een Nederlandse stad. Haar man en haar oudste zoon moesten weg voor de Arbeitseinsatz, en er was honger.',
       'Goed Nederlands heeft Alma nooit geleerd. Thuis sprak ze Duits met de kinderen, die zo tweetalig opgroeiden. Een van haar achterkleinkinderen heeft als jong kind nog met haar gepraat, in haar gebrekkige Nederlands.',
