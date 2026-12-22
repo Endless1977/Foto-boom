@@ -125,3 +125,19 @@ form.veld .breed{grid-column:1/-1}
   form.veld{grid-template-columns:1fr} dialog dl{grid-template-columns:1fr;gap:0} dialog dd{margin-bottom:.5rem}
 }
 @media print{.kop nav,.balk>:not(h2),.melding{display:none!important} body{background:#fff}}
+
+/* verhalen */
+.vlijst{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1rem;margin-top:1rem}
+.vkaart{display:block;background:var(--zwaan);border:1.5px solid var(--inkt);color:inherit;text-decoration:none}
+.vkaart img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}
+.vkaart span{display:block;padding:.7rem .9rem}
+.vkaart:hover{box-shadow:inset 0 -4px 0 var(--oranje)}
+.verhaal{max-width:72ch}
+.verhaal h2{font-size:2.6rem;margin:.3rem 0}
+.vfoto{margin:1.2rem 0}
+.vfoto img{display:block;width:100%;height:auto;border:1.5px solid var(--inkt)}
+.vfoto figcaption{font-size:.95rem;margin-top:.35rem}
+.tijdlijn{list-style:none;padding:0;margin:.5rem 0;border-left:3px solid var(--golf)}
+.tijdlijn li{display:grid;grid-template-columns:11rem 1fr;gap:.2rem 1rem;padding:.45rem .8rem;scroll-margin:5rem}
+.tijdlijn li.nu{background:#ffe2bd}
+@media (max-width:600px){.tijdlijn li{grid-template-columns:1fr}}

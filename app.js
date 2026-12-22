@@ -199,6 +199,7 @@ const fotoUrl = (f, maat) => { if (f.url) return f.url; const b = f[maat]; const
 function paneel(html) { dlg.innerHTML = `<button class="sluit" data-sluit>Sluiten</button>${html}`; if (!dlg.open) dlg.showModal(); dlg.scrollTop = 0; }
 dlg.addEventListener('close', () => { tijdelijk.forEach(URL.revokeObjectURL); tijdelijk = []; });
 dlg.addEventListener('click', e => {
+  const a = e.target.closest('a[data-sluit]'); if (a && a.getAttribute('href') === location.hash) tab(location.hash.slice(1)); // zelfde adres geeft geen hashchange
   if (e.target === dlg || e.target.closest('[data-sluit]')) return dlg.close();
   const b = e.target.closest('[data-doe]'); if (!b) return;
   const { doe, id } = b.dataset;
@@ -233,6 +234,7 @@ function toonPersoon(id) {
       ${va ? '' : `<button data-doe="ouder" data-w="vader" data-id="${esc(id)}">Vader toevoegen</button>`}${mo ? '' : `<button data-doe="ouder" data-w="moeder" data-id="${esc(id)}">Moeder toevoegen</button>`}<button data-doe="kindvan" data-id="${esc(id)}">Kind toevoegen</button></div>
     ${kinderen(p).length ? `<h3>Kinderen</h3><ul>${lijst(kinderen(p))}</ul>` : ''}
     ${broers.length ? `<h3>Broers en zussen</h3><ul>${lijst(broers)}</ul>` : ''}
+    ${verhalenVan(id).length ? `<h3>Verhalen</h3><ul>${verhalenVan(id).map(v => { const t = v.tijdlijn.find(x => (x.personen || []).includes(id)); return `<li><a href="#verhaal-${esc(v.id)}" data-sluit>${esc(v.titel)}</a>${t ? ` <span class="stil">of</span> <a href="#verhaal-${esc(v.id)}:${esc(t.id)}" data-sluit>op de tijdlijn: ${esc(t.datum)}</a>` : ''}</li>`; }).join('')}</ul>` : ''}
     ${zelf.length ? `<h3>Foto's</h3><div class="mini">${zelf.map(f => `<button data-doe="foto" data-id="${esc(f.id)}"><img src="${fotoUrl(f, 'klein')}" alt="${esc(f.titel || f.bestand)}"></button>`).join('')}</div>` : ''}
     ${(p.bronnen || []).length ? `<h3>Bronnen</h3><ul>${p.bronnen.map(b => `<li><b>${SOORT[b.soort] || 'Bron'}:</b> ${veiligeUrl(b.url) ? `<a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.tekst)}</a>` : esc(b.tekst)}</li>`).join('')}</ul>` : '<p class="stil">Nog geen bron vermeld.</p>'}`);
 }
@@ -441,7 +443,41 @@ function teken() {
   $('#namen').innerHTML = [...P.values()].filter(p => !p.afgeschermd).map(p => `<option value="${esc(naam(p) + (jaren(p) ? ` (${jaren(p)})` : ''))}">`).join('');
   tekenWaaier(); tekenLijnen(); tekenFamilies(); tekenLijst(); tekenFotos(); tekenZoek(); stand();
 }
+/* ---------- verhalen ---------- */
+const VH = window.VERHALEN || [];
+const verhalenVan = id => VH.filter(v => v.personen.includes(id) || v.tijdlijn.some(t => (t.personen || []).includes(id)));
+// [[k14|tekst]] wordt een knop naar die persoon, [[#1923|tekst]] een sprong naar de tijdlijn.
+const vtekst = t => esc(t).replace(/\[\[(#?)([^|\]]+)\|([^\]]+)\]\]/g, (_, h, d, w) => h ? `<a href="#" data-tl="${d}">${w}</a>` : P.get(d) && !P.get(d).afgeschermd ? `<button class="link" data-persoon="${d}">${w}</button>` : w);
+const vfoto = f => `<figure class="vfoto"><img src="${esc(f.src)}" alt="${esc(f.alt)}"><figcaption>${esc(f.bij)} <span class="stil">${esc(f.bron)}. <a href="${esc(f.url)}" target="_blank" rel="noopener">Origineel</a></span></figcaption></figure>`;
+function tekenVerhalen(id, tl) {
+  const v = VH.find(x => x.id === id), el = $('#tab-verhalen');
+  if (!v) {
+    el.innerHTML = `<h2>Verhalen</h2><p>Verhalen over het leven van de voorouders: hun werk, hun reizen en hun tijd.</p><div class="vlijst">${VH.map(x => `<a class="vkaart" href="#verhaal-${esc(x.id)}"><img src="${esc(x.beeld)}" alt=""><span><b>${esc(x.titel)}</b><br>${esc(x.ondertitel)}</span></a>`).join('')}</div>`;
+    return;
+  }
+  el.innerHTML = `<article class="verhaal"><p><a href="#verhalen">Alle verhalen</a></p><h2>${esc(v.titel)}</h2><p class="stil">${esc(v.ondertitel)}. <a href="#" data-tl="">Naar de tijdlijn</a></p>
+    <p>Over: ${v.personen.map(i => P.get(i)).filter(p => p && !p.afgeschermd).map(p => `<button class="link" data-persoon="${esc(p.id)}">${esc(naam(p))}</button>`).join(', ')}</p>
+    ${v.delen.map(d => `${d.kop ? `<h3>${esc(d.kop)}</h3>` : ''}${(d.tekst || []).map(t => `<p>${vtekst(t)}</p>`).join('')}${d.lijst ? `<ul>${d.lijst.map(l => `<li>${l}</li>`).join('')}</ul>` : ''}${d.foto ? vfoto(d.foto) : ''}`).join('')}
+    <h3 id="tijdlijn">Tijdlijn</h3><ol class="tijdlijn">${v.tijdlijn.map(t => `<li id="tl-${esc(t.id)}"><b>${esc(t.datum)}</b><span>${esc(t.tekst)}${(t.personen || []).map(i => P.get(i)).filter(p => p && !p.afgeschermd).map(p => `<button class="link" data-persoon="${esc(p.id)}">${esc(naam(p))}</button>`).join(', ').replace(/^(?=.)/, '<br>')}</span></li>`).join('')}</ol>
+    <h3>Bronnen</h3><ul>${v.bronnen.map(([t, u]) => `<li>${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>` : esc(t)}</li>`).join('')}</ul></article>`;
+  springTl(tl);
+}
+function springTl(tl) {
+  if (tl === undefined) return scrollTo(0, 0);
+  const doel = document.getElementById(tl ? 'tl-' + tl : 'tijdlijn') || $('#tijdlijn');
+  document.querySelectorAll('.tijdlijn .nu').forEach(x => x.classList.remove('nu'));
+  if (tl) doel.classList.add('nu');
+  doel.scrollIntoView({ block: 'center' });
+}
+$('#tab-verhalen').addEventListener('click', e => {
+  const p = e.target.closest('[data-persoon]'), t = e.target.closest('[data-tl]');
+  if (p) toonPersoon(p.dataset.persoon);
+  if (t) { e.preventDefault(); springTl(t.dataset.tl); }
+});
+
 function tab(n) {
+  const m = n.match(/^verhaal-([\w-]+)(?::([\w-]+))?$/);
+  if (n === 'verhalen' || m) { tekenVerhalen(m?.[1], m?.[2]); n = 'verhalen'; }
   if (!document.getElementById('tab-' + n)) n = 'waaier';
   document.querySelectorAll('main>section').forEach(s => s.hidden = s.id !== 'tab-' + n);
   document.querySelectorAll('nav button').forEach(b => b.dataset.tab === n ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current'));
