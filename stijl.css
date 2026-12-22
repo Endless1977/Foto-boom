@@ -127,11 +127,6 @@ form.veld .breed{grid-column:1/-1}
 @media print{.kop nav,.balk>:not(h2),.melding{display:none!important} body{background:#fff}}
 
 /* verhalen */
-.vlijst{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1rem;margin-top:1rem}
-.vkaart{display:block;background:var(--zwaan);border:1.5px solid var(--inkt);color:inherit;text-decoration:none}
-.vkaart img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}
-.vkaart span{display:block;padding:.7rem .9rem}
-.vkaart:hover{box-shadow:inset 0 -4px 0 var(--oranje)}
 .verhaal{max-width:72ch}
 .verhaal h2{font-size:2.6rem;margin:.3rem 0}
 .vfoto{margin:1.2rem 0}
@@ -144,3 +139,7 @@ form.veld .breed{grid-column:1/-1}
 #waaier .verhaalstip{fill:var(--oranje);stroke:var(--inkt);stroke-width:1.5;pointer-events:none}
 .uitleg i.vstip{border-radius:50%;background:var(--oranje);border:1.5px solid var(--inkt)}
 .prive{color:#7a2a00;font-style:normal;font-weight:700}
+.verhalen{list-style:none;padding:0;margin:1rem 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,19rem),1fr));gap:1rem}
+.verhalen a{height:100%;box-sizing:border-box;text-decoration:none;color:inherit;background:var(--zwaan);border-top:5px solid var(--oranje);padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.2rem}
+.verhalen a:hover{background:#faf8ff}
+.verhalen b{font:700 1.4rem/1.1 Grenze,serif}.verhalen span{color:var(--stil)}.verhalen p{margin:.3rem 0 0;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}

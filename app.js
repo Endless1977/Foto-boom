@@ -466,7 +466,12 @@ function tekenVerhalen(id, tl) {
   verhaalUrls.forEach(URL.revokeObjectURL); verhaalUrls = [];
   const v = VH.find(x => x.id === id), el = $('#tab-verhalen');
   if (!v) {
-    el.innerHTML = `<h2>Verhalen</h2><p>Verhalen over het leven van de voorouders: hun werk, hun reizen en hun tijd.</p><div class="vlijst">${VH.map(x => `<a class="vkaart" href="#verhaal-${esc(x.id)}"><img src="${esc(beeldVan(x.beeld)?.src || '')}" alt=""><span><b>${esc(x.titel)}</b><br>${esc(x.ondertitel)}${x.prive ? '<br><em class="prive">Alleen in jouw archief</em>' : ''}</span></a>`).join('')}</div>`;
+    // Kaartjes zoals in het archief van de familie Pot: titel, jaren en het begin van het verhaal.
+    const jr = x => { const j = x.tijdlijn.map(t => (t.datum.match(/\d{4}/g) || [])).flat().sort(); return j.length ? (j[0] === j.at(-1) ? j[0] : `${j[0]}-${j.at(-1)}`) : ''; };
+    const intro = x => (x.delen.find(d => d.tekst) || { tekst: [''] }).tekst[0].replace(/\[\[[#@]?[^|\]]+\|([^\]]+)\]\]/g, '$1').replace(/<[^>]+>/g, '');
+    const kaart = x => `<li><a href="#verhaal-${esc(x.id)}"><b>${esc(x.titel)}</b><span>${esc(jr(x))}</span><p>${esc(intro(x))}</p></a></li>`;
+    const eigenV = VH.filter(x => x.prive), rest = VH.filter(x => !x.prive);
+    el.innerHTML = `<h2>Verhalen</h2>${eigenV.length ? `<h3>Alleen voor de familie</h3><p class="stil">Deze verhalen staan alleen op dit apparaat, niet op internet.</p><ul class="verhalen">${eigenV.map(kaart).join('')}</ul><h3>Voor iedereen</h3>` : ''}<ul class="verhalen">${rest.map(kaart).join('')}</ul>`;
     return;
   }
   el.innerHTML = `<article class="verhaal"><p><a href="#verhalen">Alle verhalen</a></p><h2>${esc(v.titel)}</h2><p class="stil">${esc(v.ondertitel)}. <a href="#" data-tl="">Naar de tijdlijn</a></p>${v.prive ? '<p class="prive">Dit verhaal komt uit jouw zip en staat niet op de openbare site.</p>' : ''}
