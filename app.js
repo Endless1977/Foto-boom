@@ -321,11 +321,12 @@ function kantnaam(k) {
   if (begin === STAMBOOM.start) return k === 'v' ? 'Zuijdervliet' : 'Van Zeeland';
   const a = P.get(P.get(begin)?.[k === 'v' ? 'vader' : 'moeder'])?.achternaam || 'Familie'; return a[0].toUpperCase() + a.slice(1);
 }
-const albumdelen = () => [['v', `${kantnaam('v')}, de kant van vader`], ['m', `${kantnaam('m')}, de kant van moeder`], ['vm', 'Beide kanten'], ['', begin === STAMBOOM.start ? 'Nog niet ingedeeld' : 'Andere families op deze site']];
+const isPrent = f => f.soort === 'prentje' || /prentje|gedachtenis|communie|doodsbrief|rouwkaart/i.test(f.titel || '');
+const albumdelen = () => [['p', 'Bidprentjes en herinneringsprentjes'], ['v', `${kantnaam('v')}, de kant van vader`], ['m', `${kantnaam('m')}, de kant van moeder`], ['vm', 'Beide kanten'], ['', begin === STAMBOOM.start ? 'Nog niet ingedeeld' : 'Andere families op deze site']];
 function tekenFotos() {
   const k = $('#fotoFilter').value, inFoto = new Set(fotos.flatMap(f => f.personen || []));
-  $('#fotoFilter').innerHTML = `<option value="">Alle foto's</option><option value="=v"${k === '=v' ? ' selected' : ''}>Alleen ${esc(kantnaam('v'))}</option><option value="=m"${k === '=m' ? ' selected' : ''}>Alleen ${esc(kantnaam('m'))}</option><option value="-"${k === '-' ? ' selected' : ''}>Nog zonder namen</option>` + albums().map(x => `<option value="a:${esc(x.id)}"${k === 'a:' + x.id ? ' selected' : ''}>Album: ${esc(x.naam)}</option>`).join('') + [...inFoto].map(i => P.get(i)).filter(Boolean).sort((a, b) => naam(a).localeCompare(naam(b), 'nl')).map(p => `<option value="${esc(p.id)}"${k === p.id ? ' selected' : ''}>${esc(naam(p))}</option>`).join('');
-  const kant = kanten(), deel = f => { const d = new Set((f.personen || []).flatMap(i => [...(kant.get(i) || [])])); return (d.has('v') ? 'v' : '') + (d.has('m') ? 'm' : ''); };
+  $('#fotoFilter').innerHTML = `<option value="">Alle foto's</option><option value="=v"${k === '=v' ? ' selected' : ''}>Alleen ${esc(kantnaam('v'))}</option><option value="=m"${k === '=m' ? ' selected' : ''}>Alleen ${esc(kantnaam('m'))}</option><option value="-"${k === '-' ? ' selected' : ''}>Nog zonder namen</option><option value="=p"${k === '=p' ? ' selected' : ''}>Alleen bidprentjes</option>` + albums().map(x => `<option value="a:${esc(x.id)}"${k === 'a:' + x.id ? ' selected' : ''}>Album: ${esc(x.naam)}</option>`).join('') + [...inFoto].map(i => P.get(i)).filter(Boolean).sort((a, b) => naam(a).localeCompare(naam(b), 'nl')).map(p => `<option value="${esc(p.id)}"${k === p.id ? ' selected' : ''}>${esc(naam(p))}</option>`).join('');
+  const kant = kanten(), deel = f => { if (isPrent(f)) return 'p'; const d = new Set((f.personen || []).flatMap(i => [...(kant.get(i) || [])])); return (d.has('v') ? 'v' : '') + (d.has('m') ? 'm' : ''); };
   const l = fotos.filter(f => !k || (k.startsWith('a:') ? f.album === k.slice(2) : k[0] === '=' ? deel(f).includes(k[1]) : k === '-' ? !(f.personen || []).length : (f.personen || []).includes(k))).sort((a, b) => (jaar(a.jaar) || '9999').localeCompare(jaar(b.jaar) || '9999'));
   albumUrls.forEach(URL.revokeObjectURL); albumUrls = [];
   const figuur = f => { const u = f.url || URL.createObjectURL(f.klein); if (!f.url) albumUrls.push(u);
@@ -350,11 +351,11 @@ function toonFoto(id) {
   paneel(`<h2>${esc(f.titel || 'Foto')}</h2><img class="groot" src="${fotoUrl(f, 'blob')}" alt="${esc(f.titel || f.bestand)}"><form class="veld">
     ${v('titel', 'Bijschrift', 'class="breed"')}${v('jaar', 'Jaar of datum')}${v('plaats', 'Plaats')}
     <div class="breed"><span class="stil">Wie staan erop?</span><div class="kiezer">${mensen.map(p => `<label><input type="checkbox" name="personen" value="${esc(p.id)}"${wie.has(p.id) ? ' checked' : ''}>${esc(naam(p))}${jaren(p) ? ` (${jaren(p)})` : ''}</label>`).join('')}</div></div>
-    ${v('bron', 'Van wie komt de foto?')}${v('achterop', 'Tekst achterop')}<label>Fotoalbum<select name="album"><option value="">Geen</option>${albums().map(x => `<option value="${esc(x.id)}"${f.album === x.id ? ' selected' : ''}>${esc(x.naam)}</option>`).join('')}</select></label>${v('blz', 'Bladzijde')}
+    ${v('bron', 'Van wie komt de foto?')}${v('achterop', 'Tekst achterop')}<label>Fotoalbum<select name="album"><option value="">Geen</option>${albums().map(x => `<option value="${esc(x.id)}"${f.album === x.id ? ' selected' : ''}>${esc(x.naam)}</option>`).join('')}</select></label>${v('blz', 'Bladzijde')}<label class="breed"><input type="checkbox" name="prentje"${isPrent(f) ? ' checked' : ''}> Dit is een bidprentje of herinneringsprentje</label>
     <div class="rij breed"><button class="hoofd">Opslaan</button><button type="button" data-doe="download" data-id="${esc(id)}">Origineel downloaden</button><button type="button" class="weg" data-doe="wisfoto" data-id="${esc(id)}">Foto verwijderen</button></div></form>`);
   dlg.querySelector('form').onsubmit = async e => {
     e.preventDefault(); const d = new FormData(e.target), n = { ...f, personen: d.getAll('personen') };
-    ['titel', 'jaar', 'plaats', 'bron', 'achterop'].forEach(k => n[k] = d.get(k).trim()); n.album = d.get('album') || undefined; n.albumnaam = albums().find(x => x.id === n.album)?.naam; n.blz = +d.get('blz') || undefined;
+    ['titel', 'jaar', 'plaats', 'bron', 'achterop'].forEach(k => n[k] = d.get(k).trim()); n.album = d.get('album') || undefined; n.albumnaam = albums().find(x => x.id === n.album)?.naam; n.blz = +d.get('blz') || undefined; n.soort = d.get('prentje') ? 'prentje' : (n.soort === 'prentje' ? '' : n.soort);
     if (await bewaar('fotos', n)) { fotos[fotos.indexOf(f)] = n; dlg.close(); tekenFotos(); }
   };
 }
