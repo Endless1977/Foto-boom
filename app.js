@@ -501,7 +501,7 @@ const EXTRA = [
   ['paal', 'Paal', 'Het schippersdorp van de familie Ivens', ['k56', 'k28', 'k14'], 'ivens-graauw'],
   ['walsum', 'Walsum', 'Hier werd de rijnaak Bamberg gebouwd', ['k14'], 'rijnaken'],
   ['ugchelen', 'Ugchelen', 'Hier liggen Barend en Martha begraven', ['k6', 'k7']],
-  ['wolphaertstraat', 'Wolphaertstraat, Rotterdam', 'In de garage onder deze straat lagen in de oorlog Duitse soldaten. Martha mocht er de etensbakjes uitschrapen', ['k7'], 'martha-oorlog']
+  ['wolphaertstraat', 'Wolphaertstraat, Rotterdam', 'In de garage onder deze straat lagen in de oorlog Duitse soldaten. Martha mocht er de etensbakjes uitschrapen', ['k7'], 'martha-oorlog', 1940]
 ];
 function plaatsSleutel(t) {
   let s = String(t || '').toLowerCase().replace(/^waarschijnlijk\s+/, '').trim();
@@ -523,8 +523,8 @@ function plekken() {
     zet(p.ovlplaats, p, `overleden${jaar(p.ovl) ? ' ' + jaar(p.ovl) : ''}`);
     for (const h of p.huwelijken || []) zet(h.plaats, p, `getrouwd${jaar(h.datum) ? ' ' + jaar(h.datum) : ''}${P.get(h.partner) && !P.get(h.partner).afgeschermd ? ' met ' + naam(P.get(h.partner)) : ''}`);
   }
-  for (const [k, o] of uit) { o.ll = PL[k]; o.jaar = Math.min(...o.regels.map(r => +(r.wat.match(/\d{4}/) || [9999])[0])); if (o.jaar === 9999) o.jaar = 1900; }
-  for (const [k, n, wat, ids, v] of EXTRA) { const ps = ids.map(i => P.get(i)).filter(p => p && !p.afgeschermd); if (!ps.length) continue; if (!uit.has(k)) uit.set(k, { naam: n, regels: [] }); const o = uit.get(k); o.uitleg = wat; o.verhaal = v; ps.forEach(p => o.regels.push({ p, wat: '' })); }
+  for (const [k, n, wat, ids, v, jr] of EXTRA) { const ps = ids.map(i => P.get(i)).filter(p => p && !p.afgeschermd); if (!ps.length) continue; if (!uit.has(k)) uit.set(k, { naam: n, regels: [] }); const o = uit.get(k); o.uitleg = wat; o.verhaal = v; o.vastJaar = jr; ps.forEach(p => o.regels.push({ p, wat: '' })); }
+  for (const [k, o] of uit) { o.ll = PL[k]; o.jaar = Math.min(...o.regels.map(r => +(r.wat.match(/\d{4}/) || [9999])[0])); if (o.jaar === 9999) o.jaar = 1900; if (o.vastJaar) o.jaar = o.vastJaar; }
   return { uit, los };
 }
 let kaartObj = null, kaartLaag = null, leafletBezig = null;

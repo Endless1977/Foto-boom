@@ -363,12 +363,16 @@ window.VERHALEN = [{
       'Niet iedereen in de buurt zag het zo. Martha werd weleens uitgescholden voor "vieze Polak", en kreeg te horen dat ze heulde met de Duitsers. Die scheldnaam kwam van haar moeder: Alma kwam uit West-Pruisen, uit een dorp dat na de Eerste Wereldoorlog Pools was geworden.',
       'Maar Martha heulde niet. Ze was een kind dat honger had en eten zocht. In een oorlog kijken mensen naar wie met wie praat, en een meisje met een Duitse moeder bij de soldaten viel op. Dat ze toch ging, zegt vooral hoe groot de honger was.'
     ] },
+    { kop: 'Bukshag', tekst: [
+      'Martha vertelde ook over "bukshag". Ze rookte al jong, en tabak was er in de oorlog bijna niet. Dus liep ze achter de soldaten aan. Die lieten hun peukjes vallen, soms nog maar net aangestoken. Je hoefde alleen maar te bukken.',
+      'Volgens Martha was dat vriendelijk bedoeld. De soldaten mochten de Nederlanders niets geven. Een sigaret die op straat viel, was geen gift. Zo konden ze toch iets doen, zonder dat iemand het kon zien.'
+    ] },
     { kop: 'Een Duitse moeder in een bezette stad', tekst: [
       'Voor het gezin Ivens was de oorlog dubbel. Moeder Alma was zelf Duitse. Vader Petrus en de oudste zoon moesten naar Duitsland voor de Arbeitseinsatz. Thuis bleef Alma achter met de andere kinderen, en er was honger.',
       'Meer over Alma staat in [[@alma|Alma, van Woithal naar Rotterdam]].'
     ] },
     { kop: 'Wat zeker is en wat niet', lijst: [
-      '<b>Uit de familie:</b> de garage onder de Wolphaertstraat, de soldaten, Heinz, de gamelletjes en de scheldnamen.',
+      '<b>Uit de familie:</b> de garage onder de Wolphaertstraat, de soldaten, Heinz, de gamelletjes, de bukshag en de scheldnamen.',
       '<b>Nog uit te zoeken:</b> of het gezin Ivens zelf in of bij de Wolphaertstraat woonde, en in welke jaren de soldaten daar zaten.',
       '<b>Algemeen beeld:</b> wat er staat over de honger in Rotterdam, gaat over die tijd in het algemeen.'
     ] }
