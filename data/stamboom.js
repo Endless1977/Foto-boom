@@ -116,7 +116,7 @@ window.STAMBOOM = {
      "plaats": "Den Haag"
     }
    ],
-   "notitie": "In de familie werd 56 jaar als leeftijd genoemd; de overlijdensakte zegt 57. Aktes spellen Hendricus en Hendrikus door elkaar.",
+   "notitie": "In de familie werd 56 jaar als leeftijd genoemd; de overlijdensakte zegt 57. Aktes spellen Hendricus en Hendrikus door elkaar.\n\nMet zijn vrouw Goo en hun kinderen woonde hij in de Van Vlotenstraat 60 in Den Haag (doorgegeven door de familie).",
    "bronnen": [
     {
      "soort": "akte",
@@ -158,7 +158,7 @@ window.STAMBOOM = {
    "gebplaats": "Den Haag",
    "vader": "k26",
    "moeder": "k27",
-   "notitie": "De familie noemde 1898 als geboortejaar; de gezinskaart geeft 6 mei 1897. In de trouwakte van haar ouders uit 1900 staat zij als kind vermeld.\n\nVolgens de familie was zij wees. De akten van Den Haag passen daarbij: haar vader overleed in 1901, toen zij 4 was, haar broertje Johannes Karel in januari 1902 en haar moeder in december 1906. Goo was toen 9 jaar. Bij wie zij daarna opgroeide, is nog niet bekend.",
+   "notitie": "De familie noemde 1898 als geboortejaar; de gezinskaart geeft 6 mei 1897. In de trouwakte van haar ouders uit 1900 staat zij als kind vermeld.\n\nVolgens de familie was zij wees. De akten van Den Haag passen daarbij: haar vader overleed in 1901, toen zij 4 was, haar broertje Johannes Karel in januari 1902 en haar moeder in december 1906. Goo was toen 9 jaar. Bij wie zij daarna opgroeide, is nog niet bekend.\n\nMet haar man en kinderen woonde zij in de Van Vlotenstraat 60 in Den Haag (doorgegeven door de familie).",
    "bronnen": [
     {
      "soort": "akte",

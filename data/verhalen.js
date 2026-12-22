@@ -187,11 +187,12 @@ window.VERHALEN = [{
     ] },
     { kop: 'Een eigen gezin', tekst: [
       'Goo trouwde met [[k12|Wilhelmus Hendricus van Zeeland]], net als zij geboren in Den Haag in 1897. Hij was brievenbesteller en later rijksambtenaar. Zijn vader was steendrukker en zijn grootvader metselaar: een gewone Haagse familie.',
-      'Goo en Wilhelmus kregen twaalf kinderen. Het zesde was [[k6|Barend]], geboren [[#g1927|in 1927]] in Scheveningen. Wilhelmus overleed [[#g1954|in 1954]] in Den Haag. Hoe oud Goo werd, staat nog niet in het archief.'
+      'Goo en Wilhelmus kregen twaalf kinderen. Het zesde was [[k6|Barend]], geboren [[#g1927|in 1927]] in Scheveningen. Wilhelmus overleed [[#g1954|in 1954]] in Den Haag. Hoe oud Goo werd, staat nog niet in het archief.',
+      'Het gezin woonde in de Van Vlotenstraat 60, in het Laakkwartier in Den Haag. Dat is een buurt met huizen uit de jaren dertig. Met zoveel kinderen moet het daar vol zijn geweest.'
     ] },
     { kop: 'Wat zeker is en wat niet', lijst: [
       '<b>Zeker, uit akten:</b> haar geboorte, de trouwakte van haar ouders, en het overlijden van haar vader, broertje en moeder.',
-      '<b>Uit de familie:</b> dat zij wees was en Goo werd genoemd.',
+      '<b>Uit de familie:</b> dat zij wees was en Goo werd genoemd, en het adres Van Vlotenstraat 60.',
       '<b>Nog uit te zoeken:</b> bij wie zij na 1906 woonde, en waar en wanneer zij overleed.'
     ] }
   ],
