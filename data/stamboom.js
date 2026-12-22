@@ -42,7 +42,7 @@ window.STAMBOOM = {
      "plaats": "Den Haag"
     }
    ],
-   "notitie": "Begraven in Ugchelen, samen met zijn vrouw. De plaats van overlijden is nog niet bekend. In het trouwboekje van zijn ouders staat hij als zesde van twaalf kinderen. De geboortedatum staat ook op hun gezinskaart.",
+   "notitie": "Begraven in Ugchelen, samen met zijn vrouw. De plaats van overlijden is nog niet bekend. In het trouwboekje van zijn ouders staat hij als zesde van twaalf kinderen. De geboortedatum staat ook op hun gezinskaart.\n\nVerteld door zijn kleinzoon: in de oorlog bracht en haalde hij postzakken over de IJssel, met een auto die was omgebouwd tot houtgasauto. Bij de IJssel controleerden de Duitsers streng. Toch smokkelde hij meerdere mensen over de rivier, verstopt in of naast de postzakken. Hij was toen nog maar een tiener: in maart 1945 werd hij 18. Voor wie hij reed en over welke brug, is nog niet bekend.\n\nVolgens de familie is hij later geridderd in de Orde van Oranje-Nassau, voor lange en trouwe dienst bij dezelfde werkgever. Of het om een ridderorde ging of om een eremedaille die aan die orde verbonden is, moet nog worden nagekeken.",
    "bronnen": [
     {
      "soort": "akte",

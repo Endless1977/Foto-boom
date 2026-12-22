@@ -292,4 +292,51 @@ window.VERHALEN = [{
     ['Akten van Graauw en Langendam, via Zeeuws Archief en Open Archieven', 'https://www.openarchieven.nl/'],
     ['Verhalen van de familie', '']
   ]
+}, {
+  id: 'barend-ijssel',
+  titel: 'Postzakken over de IJssel',
+  ondertitel: 'Barend van Zeeland in de laatste oorlogsjaren',
+  personen: ['k6'],
+  beeld: 'img/houtgas-auto-den-haag.jpg',
+  delen: [
+    { tekst: [
+      '[[k6|Barend van Zeeland]] werd [[#b1927|in 1927]] in Scheveningen geboren, als zesde van twaalf kinderen. Toen de oorlog uitbrak, was hij twaalf. Toen hij voorbij was, achttien.',
+      'In de familie wordt verteld dat hij in de oorlog postzakken haalde en bracht over de IJssel. Hij deed dat met een auto die was omgebouwd om op hout te rijden. En hij nam niet alleen post mee.'
+    ] },
+    { kop: 'Rijden op hout', tekst: [
+      'Benzine was er in de oorlog bijna niet meer: de Duitsers namen de brandstof voor zichzelf. Wie toch wilde rijden, liet zijn auto ombouwen tot houtgasauto. In een ketel, op de auto of op een aanhanger, werd hout langzaam verbrand. Het gas dat daarbij vrijkwam, dreef de motor aan.',
+      'Makkelijk was het niet. Voor je kon wegrijden, moest de ketel eerst een tijd opwarmen. De auto had veel minder kracht dan op benzine, en onderweg moest je hout bijvullen en de filters schoonmaken. Wie op houtgas reed, had zwarte handen.'
+    ], foto: { src: 'img/houtgas-auto-den-haag.jpg', alt: 'Een donkere personenauto met een aanhanger, geparkeerd voor een garage met een Shell-pomp', bij: 'Een personenauto met een houtgasgenerator in de aanhanger, in Den Haag tijdens de bezetting. Foto van Menno Huizinga, die in het geheim de oorlog in Den Haag fotografeerde.', bron: 'Foto Menno Huizinga, NIOD, rechtenvrij', url: 'https://commons.wikimedia.org/wiki/File:BC856_HUI-1269.jpg' } },
+    { kop: 'De IJssel', tekst: [
+      'Na de mislukte slag om Arnhem in september 1944 werd de IJssel een frontlinie. De Duitsers groeven er een verdedigingslinie, en op de bruggen werd streng gecontroleerd. In de hongerwinter trokken duizenden mensen naar het oosten om eten te halen, en ook zij werden bij de IJssel tegengehouden. Begin 1945 gingen de bruggen bijna helemaal dicht: alleen Duitsers en mensen met een speciale vergunning mochten er nog over.',
+      'Een auto met post had zo\'n vergunning. Daardoor kon Barend over de rivier, waar bijna niemand anders meer langs kwam. Volgens de familie heeft hij zo meerdere mensen over de IJssel gesmokkeld, verstopt in of tussen de postzakken. Als hij was betrapt, had dat hem en zijn passagiers het leven kunnen kosten.',
+      'Wie die mensen waren, en waarom ze over de IJssel moesten, weten we niet. Het kunnen onderduikers zijn geweest, mannen die aan de Arbeitseinsatz wilden ontkomen, of mensen die naar familie wilden. Bij welke brug hij reed, Zutphen, Deventer, Zwolle of Kampen, is ook nog onbekend.'
+    ] },
+    { kop: 'Een lintje', tekst: [
+      'Na de oorlog bleef Barend lang bij dezelfde werkgever. Volgens de familie is hij daarvoor geridderd in de Orde van Oranje-Nassau. Of het echt een ridderorde was, of een eremedaille die aan die orde verbonden is en vaak voor lange, trouwe dienst werd gegeven, moet nog worden nagekeken.',
+      'Barend trouwde [[#b1953|in 1953]] met [[k7|Martha Ivens]]. Hij overleed [[#b1999|in 1999]] en ligt met haar begraven in Ugchelen.'
+    ] },
+    { kop: 'Wat zeker is en wat niet', lijst: [
+      '<b>Zeker, uit akten:</b> zijn geboorte, zijn huwelijk met Martha en zijn overlijden.',
+      '<b>Uit de familie:</b> de postzakken, de houtgasauto, de mensen die hij over de IJssel smokkelde en het lintje.',
+      '<b>Nog uit te zoeken:</b> voor wie hij reed, over welke brug, wie hij hielp, en welke onderscheiding hij kreeg en wanneer.',
+      '<b>Algemeen beeld:</b> wat er staat over houtgasauto\'s en de controles bij de IJssel, gaat over die tijd in het algemeen, niet over Barend zelf.'
+    ] }
+  ],
+  tijdlijn: [
+    { id: 'b1927', datum: '8 maart 1927', tekst: 'Barend van Zeeland wordt geboren in Scheveningen.', personen: ['k6'] },
+    { id: 'b1940', datum: 'mei 1940', tekst: 'De Duitse inval. Barend is twaalf jaar.', personen: ['k6'] },
+    { id: 'b1944', datum: 'september 1944', tekst: 'Na de slag om Arnhem wordt de IJssel een frontlinie, met strenge controles op de bruggen.' },
+    { id: 'b1945', datum: 'begin 1945', tekst: 'De IJsselbruggen gaan bijna helemaal dicht. Barend rijdt met post over de rivier en smokkelt mensen mee.', personen: ['k6'] },
+    { id: 'b1945b', datum: 'april 1945', tekst: 'De Duitsers blazen bij hun terugtocht IJsselbruggen op. Kort daarna is de oorlog voorbij. Barend is dan net 18.' },
+    { id: 'b1953', datum: '17 juni 1953', tekst: 'Barend trouwt in Den Haag met Martha Ivens.', personen: ['k6', 'k7'] },
+    { id: 'b1999', datum: '7 februari 1999', tekst: 'Barend overlijdt. Hij wordt begraven in Ugchelen.', personen: ['k6'] }
+  ],
+  bronnen: [
+    ['Verhalen van de familie', ''],
+    ['Menno Huizinga: houtgasauto in Den Haag, NIOD, via Wikimedia Commons', 'https://commons.wikimedia.org/wiki/File:BC856_HUI-1269.jpg'],
+    ['NOS Bevrijdingsjaar: de IJsselbruggen gaan dicht', 'https://nos.nl/bevrijdingsjaar/bericht/2325700'],
+    ['NIOD: stukken over de controle op de IJsselbrug, 1945', 'https://portal.ehri-project.eu/units/nl-002896-mf1604970-mf1605286-mf1605521-mf1605834-mf1605841'],
+    ['Louwman Museum: rijden op houtgas in de bezetting', 'https://louwmanmuseum.nl/?p=458']
+  ]
 }];

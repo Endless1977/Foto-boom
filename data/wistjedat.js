@@ -16,6 +16,7 @@ window.WISTJEDAT = [
   { tekst: 'Judocus Ivens, schipper in Graauw, trouwde drie keer. Pas met zijn derde vrouw kreeg hij Petrus Josephus.', personen: ['k28'], verhaal: 'ivens-graauw' },
   { tekst: 'Petrus Ivens had waarschijnlijk een zus die begijn werd: een vrome vrouw die alleen bleef, zonder eeuwige geloften.', personen: ['b281'], verhaal: 'ivens-graauw' },
   { tekst: 'Barend van Zeeland was het zesde van twaalf kinderen.', personen: ['k6'] },
+  { tekst: 'Als tiener reed Barend van Zeeland in de oorlog met een houtgasauto postzakken over de IJssel. Tussen de post smokkelde hij mensen mee langs de Duitse controles.', personen: ['k6'], verhaal: 'barend-ijssel' },
   { tekst: 'De oudste Zuijdervliet die we kennen, Jacob, werd rond 1630 geboren in Hazerswoude.', personen: ['k2048'], verhaal: 'schippers-zuijdervliet' },
   { tekst: 'Wilhelmus van Zeeland was brievenbesteller in Den Haag en werd later rijksambtenaar.', personen: ['k12'] },
   { tekst: 'Gerrit Dircks van Zeeland was rond 1700 hovenier in Voorburg.', personen: ['k768'], verhaal: 'oude-van-zeelands' },
