@@ -332,6 +332,11 @@ function tekenFotos() {
   const figuur = f => { const u = f.url || URL.createObjectURL(f.klein); if (!f.url) albumUrls.push(u);
     const wie = (f.personen || []).map(i => P.get(i)).filter(Boolean).map(naam).join(', ');
     return `<figure><button data-id="${esc(f.id)}"><img loading="lazy" src="${u}" alt="${esc(f.titel || wie || f.bestand)}"><figcaption><b>${esc(f.titel || wie || 'Nog geen bijschrift')}</b><br>${esc([f.jaar, f.plaats].filter(Boolean).join(', '))}</figcaption></button></figure>`; };
+  if (k.startsWith('a:') && l.length) { // een album: per bladzijde, eerst de hele bladzijde en dan de losse foto's
+    const bl = [...new Set(l.map(f => f.blz || 0))].sort((x, y) => x - y);
+    $('#album').innerHTML = bl.map(b => { const r = l.filter(f => (f.blz || 0) === b).sort((x, y) => (x.nr || 0) - (y.nr || 0)); return `<h3>${b ? `Bladzijde ${b}` : 'Zonder bladzijde'}<span>${r.length} ${r.length === 1 ? 'foto' : "foto's"}</span></h3>${r.map(figuur).join('')}`; }).join('');
+    return;
+  }
   $('#album').innerHTML = l.length ? albumdelen().map(([d, kop]) => { const r = l.filter(f => deel(f) === d); return r.length ? `<h3>${kop}<span>${r.length} ${r.length === 1 ? 'foto' : "foto's"}</span></h3>${r.map(figuur).join('')}` : ''; }).join('')
     : `<p class="leegte">${fotos.length ? 'Geen foto\'s bij deze keuze.' : 'Sleep foto\'s hierheen of kies Foto\'s toevoegen. Daarna zet je erbij wie erop staat.'}</p>`;
 }
