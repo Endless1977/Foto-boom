@@ -143,3 +143,7 @@ form.veld .breed{grid-column:1/-1}
 .verhalen a{height:100%;box-sizing:border-box;text-decoration:none;color:inherit;background:var(--zwaan);border-top:5px solid var(--oranje);padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.2rem}
 .verhalen a:hover{background:#faf8ff}
 .verhalen b{font:700 1.4rem/1.1 Grenze,serif}.verhalen span{color:var(--stil)}.verhalen p{margin:.3rem 0 0;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+#kaartvak{height:min(70vh,640px);border:1.5px solid var(--inkt);background:#dfe6ea;margin:.6rem 0}
+#kaartvak .leaflet-popup-content{font:400 16px/1.4 "Alegreya Sans",sans-serif;margin:.7rem .9rem}
+.kplek{font:700 1.3rem Grenze,serif}.kmensen{padding-left:1.1rem;margin:.4rem 0;max-height:14rem;overflow:auto}
+.plaatslijst{columns:14rem;padding-left:1.2rem}

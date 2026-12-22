@@ -494,9 +494,87 @@ $('#tab-verhalen').addEventListener('click', e => {
   if (t) { e.preventDefault(); springTl(t.dataset.tl); }
 });
 
+
+/* ---------- landkaart ---------- */
+const PL = window.PLAATSEN || {};
+// Plekken die niet als geboorte-, trouw- of sterfplaats in de gegevens staan, maar wel in de verhalen.
+const EXTRA = [
+  ['neudeck', 'Neudeck', 'Hier woonde Alma waarschijnlijk als kind; haar vader was knecht op het landgoed', ['k15', 'k30', 'k31'], 'alma'],
+  ['vohwinkel', 'Vohwinkel', 'Hier woonde Gustaf, de broer van Alma', ['k15'], 'alma'],
+  ['paal', 'Paal', 'Het schippersdorp van de familie Ivens', ['k56', 'k28', 'k14'], 'ivens-graauw'],
+  ['walsum', 'Walsum', 'Hier werd de rijnaak Bamberg gebouwd', ['k14'], 'rijnaken'],
+  ['ugchelen', 'Ugchelen', 'Hier liggen Barend en Martha begraven', ['k6', 'k7']]
+];
+function plaatsSleutel(t) {
+  let s = String(t || '').toLowerCase().replace(/^waarschijnlijk\s+/, '').trim();
+  if (PL[s]) return s;
+  s = s.replace(/\s*\(.*?\)\s*/g, ' ').trim().split(',')[0].trim();
+  const vast = { 'graauw en langendam': 'graauw', 'rijswijk of voorburg': 'rijswijk', 'nieuwkoop en noorden': 'nieuwkoop', 'walsum am rhein': 'walsum', 'land van ravenstein': 'ravenstein', 'rijswijk (zuid-holland)': 'rijswijk' };
+  s = vast[s] || s;
+  return PL[s] ? s : null;
+}
+function plekken() {
+  const uit = new Map(), los = new Map(), zet = (plaats, p, wat) => {
+    if (!plaats || !p || p.afgeschermd) return;
+    const k = plaatsSleutel(plaats), m = k ? uit : los, sl = k || plaats;
+    if (!m.has(sl)) m.set(sl, { naam: plaats.replace(/\s*\(.*?\)/g, '').split(',')[0], regels: [] });
+    m.get(sl).regels.push({ p, wat });
+  };
+  for (const p of P.values()) {
+    zet(p.gebplaats, p, `geboren${jaar(p.geb) ? ' ' + jaar(p.geb) : ''}`);
+    zet(p.ovlplaats, p, `overleden${jaar(p.ovl) ? ' ' + jaar(p.ovl) : ''}`);
+    for (const h of p.huwelijken || []) zet(h.plaats, p, `getrouwd${jaar(h.datum) ? ' ' + jaar(h.datum) : ''}${P.get(h.partner) && !P.get(h.partner).afgeschermd ? ' met ' + naam(P.get(h.partner)) : ''}`);
+  }
+  for (const [k, n, wat, ids, v] of EXTRA) { const ps = ids.map(i => P.get(i)).filter(p => p && !p.afgeschermd); if (!ps.length) continue; if (!uit.has(k)) uit.set(k, { naam: n, regels: [] }); const o = uit.get(k); o.uitleg = wat; o.verhaal = v; ps.forEach(p => o.regels.push({ p, wat: '' })); }
+  return { uit, los };
+}
+let kaartObj = null, kaartLaag = null, leafletBezig = null;
+function laadLeaflet() {
+  if (window.L) return Promise.resolve();
+  return leafletBezig ??= new Promise((ok, fout) => {
+    const c = document.createElement('link'); c.rel = 'stylesheet'; c.href = 'lib/leaflet/leaflet.css'; document.head.append(c);
+    const s = document.createElement('script'); s.src = 'lib/leaflet/leaflet.js'; s.onload = ok; s.onerror = fout; document.head.append(s);
+  });
+}
+const KANTKLEUR = { v: '#f08a1c', m: '#6a58b5', vm: '#2f8f7a', '': '#8a82a6' };
+function popupHtml(o) {
+  const per = new Map(); o.regels.forEach(r => { if (!per.has(r.p.id)) per.set(r.p.id, { p: r.p, wat: [] }); if (r.wat) per.get(r.p.id).wat.push(r.wat); });
+  return `<b class="kplek">${esc(o.naam)}</b>${o.uitleg ? `<p>${esc(o.uitleg)}.</p>` : ''}<ul class="kmensen">${[...per.values()].map(({ p, wat }) => `<li><button class="link" data-persoon="${esc(p.id)}">${esc(naam(p))}</button>${wat.length ? ` <span class="stil">${esc(wat.join(', '))}</span>` : ''}</li>`).join('')}</ul>${o.verhaal && VH.some(v => v.id === o.verhaal) ? `<p><a href="#verhaal-${esc(o.verhaal)}">Lees het verhaal</a></p>` : ''}`;
+}
+async function tekenKaart() {
+  const el = $('#tab-kaart'), { uit, los } = plekken(), kant = kanten(), filter = el.querySelector('#kaartFilter')?.value || '';
+  const kantVan = o => { const d = new Set(o.regels.flatMap(r => [...(kant.get(r.p.id) || [])])); return (d.has('v') ? 'v' : '') + (d.has('m') ? 'm' : ''); };
+  const lijst = [...uit.values()].filter(o => !filter || kantVan(o).includes(filter)).sort((a, b) => b.regels.length - a.regels.length);
+  el.innerHTML = `<div class="balk"><h2>Kaart</h2><select id="kaartFilter" aria-label="Toon plaatsen van"><option value="">Alle plaatsen</option><option value="v"${filter === 'v' ? ' selected' : ''}>Kant van ${esc(kantnaam('v'))}</option><option value="m"${filter === 'm' ? ' selected' : ''}>Kant van ${esc(kantnaam('m'))}</option></select></div>
+    <p class="stil">Waar de familie werd geboren, trouwde en overleed. Een grotere stip betekent meer gebeurtenissen. Klik op een stip voor de namen.</p>
+    <div id="kaartvak"><p class="stil">De kaart wordt geladen...</p></div>
+    <ul class="uitleg"><li><i style="background:${KANTKLEUR.v}"></i>Kant van ${esc(kantnaam('v'))}</li><li><i style="background:${KANTKLEUR.m}"></i>Kant van ${esc(kantnaam('m'))}</li><li><i style="background:${KANTKLEUR.vm}"></i>Beide kanten</li><li><i style="background:${KANTKLEUR['']}"></i>Aangetrouwd of nog niet ingedeeld</li></ul>
+    <h3>Alle plaatsen</h3><ul class="plaatslijst">${lijst.map(o => `<li><button class="link" data-plek="${esc(o.naam)}">${esc(o.naam)}</button> <span class="stil">${o.regels.length}</span></li>`).join('')}</ul>
+    ${los.size ? `<p class="stil">Nog niet op de kaart: ${[...los.values()].map(o => esc(o.naam)).join(', ')}.</p>` : ''}`;
+  el.querySelector('#kaartFilter').onchange = tekenKaart;
+  try { await laadLeaflet(); } catch { $('#kaartvak').innerHTML = '<p class="stil">De kaart kon niet worden geladen. Is er internet? De plaatsen staan hieronder.</p>'; return; }
+  kaartObj?.remove();
+  kaartObj = L.map('kaartvak', { scrollWheelZoom: false }); L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' }).addTo(kaartObj);
+  kaartObj.on('popupopen', e => e.popup.getElement().addEventListener('click', x => { const b = x.target.closest('[data-persoon]'); if (b) toonPersoon(b.dataset.persoon); }));
+  const stippen = [];
+  for (const [k, o] of uit) {
+    if (!lijst.includes(o)) continue;
+    const m = L.circleMarker(PL[k], { radius: Math.min(22, 6 + Math.sqrt(o.regels.length) * 3), color: '#241c3b', weight: 1.5, fillColor: KANTKLEUR[kantVan(o)], fillOpacity: .85 }).bindPopup(popupHtml(o), { maxWidth: 320 }).bindTooltip(o.naam);
+    m.addTo(kaartObj); m.plek = o.naam; stippen.push(m);
+  }
+  kaartLaag = stippen;
+  if (stippen.length) kaartObj.fitBounds(L.featureGroup(stippen).getBounds().pad(.1)); else kaartObj.setView([52.1, 5.2], 7);
+}
+$('#tab-kaart').addEventListener('click', e => {
+  const p = e.target.closest('[data-persoon]'), pl = e.target.closest('[data-plek]');
+  if (p) toonPersoon(p.dataset.persoon);
+  if (pl && kaartLaag) { const m = kaartLaag.find(x => x.plek === pl.dataset.plek); if (m) { $('#kaartvak').scrollIntoView({ block: 'center' }); kaartObj.setView(m.getLatLng(), 10); m.openPopup(); } }
+});
+
 function tab(n) {
   const m = n.match(/^verhaal-([\w-]+)(?::([\w-]+))?$/);
   if (n === 'verhalen' || m) { tekenVerhalen(m?.[1], m?.[2]); n = 'verhalen'; }
+  if (n === 'kaart') setTimeout(tekenKaart);
   if (!document.getElementById('tab-' + n)) n = 'waaier';
   document.querySelectorAll('main>section').forEach(s => s.hidden = s.id !== 'tab-' + n);
   document.querySelectorAll('nav button').forEach(b => b.dataset.tab === n ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current'));
