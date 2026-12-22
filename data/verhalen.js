@@ -353,7 +353,7 @@ window.VERHALEN = [{
       'Dit is een klein verhaal uit die jaren, zoals het in de familie wordt verteld.'
     ] },
     { kop: 'Soldaten onder de Wolphaertstraat', tekst: [
-      'Martha woonde op Wolphaertstraat 43A in Rotterdam-Zuid. Dat was een woning op de eerste verdieping, met een erker aan de voorkant. Daarboven lag 43B, en op de zolder hoorden twee kamers bij 43A. Ernaast lagen 43C en 43D, precies gespiegeld, ook met een erker. De huizen waren rond 1930 gebouwd, dus nog vrij nieuw. In de straat zat een garage, een werkplaatsje, recht tegenover hun huis. In die garage waren in de oorlog Duitse soldaten ingekwartierd. Het waren jonge jongens, niet veel ouder dan de grote kinderen uit de buurt.',
+      'Martha woonde op Wolphaertstraat 43A in Rotterdam-Zuid. Dat was een woning op de eerste verdieping, met een erker aan de voorkant. Daarboven lag 43B, en op de zolder hoorden twee kamers bij 43A. Ernaast lagen 43C en 43D, precies gespiegeld, ook met een erker. De huizen waren rond 1930 gebouwd, dus nog vrij nieuw. De woning lag precies boven een grote garage. Aan de achterkant keek de woonkamer met een groot raam uit over het dak van die garage; links zat de keuken, in een kleine uitbouw. De zolderkamers zaten in de punt van het dak. Een stukje verderop in de straat zat een werkplaatsje met dubbele deuren. Daar waren in de oorlog Duitse soldaten ingekwartierd. Het waren jonge jongens, niet veel ouder dan de grote kinderen uit de buurt.',
       'Martha heeft weleens met die soldaten gepraat. Eén van hen heette Heinz. Dat ging gewoon in het Duits: Martha was tweetalig opgevoed. Haar moeder Alma sprak maar gebrekkig Nederlands, dus thuis werd Duits gesproken en buiten Nederlands.'
     ], foto: { src: 'img/rotterdam-zuid-1940.jpg', alt: 'Oude topografische kaart van Rotterdam-Zuid met de Tarwewijk', bij: 'Rotterdam-Zuid op de topografische kaart van 1940. Het oranje rondje is de Wolphaertstraat, in de Tarwewijk, vlak onder de Maashaven. Hier woonde Martha in de oorlog.', bron: 'Kaart Kadaster, via Topotijdreis', url: 'https://www.topotijdreis.nl/' } },
     { kop: 'Het eten uit de gamelletjes', tekst: [
@@ -374,8 +374,8 @@ window.VERHALEN = [{
       'Meer over Alma staat in [[@alma|Alma, van Woithal naar Rotterdam]].'
     ] },
     { kop: 'Wat zeker is en wat niet', lijst: [
-      '<b>Uit de familie:</b> dat Martha tweetalig was, het adres 43A en hoe het huis was ingedeeld, dat ze tegenover de garage onder de Wolphaertstraat woonde, de soldaten, Heinz, de gamelletjes, de bukshag en de scheldnamen.',
-      '<b>Nog uit te zoeken:</b> vanaf wanneer het gezin op 43A woonde, en in welke jaren de soldaten daar zaten. Opvallend: in een bouwaanvraag uit 2023 staat dat de begane grond van Wolphaertstraat 43-45 vroeger een garage was. Of dat dezelfde garage is, weten we niet. De gezinskaart van Petrus Ivens in het Stadsarchief Rotterdam kan meer vertellen.',
+      '<b>Uit de familie:</b> dat Martha tweetalig was, het adres 43A en hoe het huis was ingedeeld, de woonkamer en keuken aan de achterkant, dat het werkplaatsje met de soldaten achter dubbele deuren in de straat zat (eerst werd gezegd: recht tegenover), de soldaten, Heinz, de gamelletjes, de bukshag en de scheldnamen.',
+      '<b>Nog uit te zoeken:</b> vanaf wanneer het gezin op 43A woonde, en in welke jaren de soldaten daar zaten. Foto’s bij een bouwaanvraag uit 2023 laten zien dat de woning boven een oude garage lag. Welke deuren precies het werkplaatsje van de soldaten waren, weet de familie niet zeker. De gezinskaart van Petrus Ivens in het Stadsarchief Rotterdam kan meer vertellen.',
       '<b>Algemeen beeld:</b> wat er staat over de honger in Rotterdam, gaat over die tijd in het algemeen.'
     ] }
   ],

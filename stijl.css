@@ -179,3 +179,13 @@ a.knop.hoofd{color:var(--zwaan)}
 .bandtakken li{padding:.45rem .8rem;position:relative}
 .bandtakken li:last-child{font-weight:700}
 #tijdvak{height:min(60vh,520px);border:1.5px solid var(--inkt);margin:.6rem 0;background:#eee}
+
+/* fotoalbums en scannen */
+.albumlijst{display:grid;gap:1rem;margin-top:1rem}
+.albumkaart{display:flex;gap:1rem;align-items:flex-start;border:1.5px solid var(--inkt);padding:.8rem;background:var(--zwaan)}
+.albumkaart .qr svg{width:7.5rem;height:7.5rem;display:block}
+.albumkaart .rij{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.5rem}
+.scanveld{max-width:32rem}
+.scanknop{display:block;text-align:center;font-size:1.3rem;padding:1rem}
+.scanrij{display:grid;grid-template-columns:repeat(auto-fill,minmax(6rem,1fr));gap:.5rem;margin:.8rem 0}
+.scanrij button{all:unset;cursor:pointer;text-align:center}.scanrij img{width:100%;aspect-ratio:3/4;object-fit:cover;border:1px solid var(--inkt)}

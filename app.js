@@ -324,9 +324,9 @@ function kantnaam(k) {
 const albumdelen = () => [['v', `${kantnaam('v')}, de kant van vader`], ['m', `${kantnaam('m')}, de kant van moeder`], ['vm', 'Beide kanten'], ['', begin === STAMBOOM.start ? 'Nog niet ingedeeld' : 'Andere families op deze site']];
 function tekenFotos() {
   const k = $('#fotoFilter').value, inFoto = new Set(fotos.flatMap(f => f.personen || []));
-  $('#fotoFilter').innerHTML = `<option value="">Alle foto's</option><option value="=v"${k === '=v' ? ' selected' : ''}>Alleen ${esc(kantnaam('v'))}</option><option value="=m"${k === '=m' ? ' selected' : ''}>Alleen ${esc(kantnaam('m'))}</option><option value="-"${k === '-' ? ' selected' : ''}>Nog zonder namen</option>` + [...inFoto].map(i => P.get(i)).filter(Boolean).sort((a, b) => naam(a).localeCompare(naam(b), 'nl')).map(p => `<option value="${esc(p.id)}"${k === p.id ? ' selected' : ''}>${esc(naam(p))}</option>`).join('');
+  $('#fotoFilter').innerHTML = `<option value="">Alle foto's</option><option value="=v"${k === '=v' ? ' selected' : ''}>Alleen ${esc(kantnaam('v'))}</option><option value="=m"${k === '=m' ? ' selected' : ''}>Alleen ${esc(kantnaam('m'))}</option><option value="-"${k === '-' ? ' selected' : ''}>Nog zonder namen</option>` + albums().map(x => `<option value="a:${esc(x.id)}"${k === 'a:' + x.id ? ' selected' : ''}>Album: ${esc(x.naam)}</option>`).join('') + [...inFoto].map(i => P.get(i)).filter(Boolean).sort((a, b) => naam(a).localeCompare(naam(b), 'nl')).map(p => `<option value="${esc(p.id)}"${k === p.id ? ' selected' : ''}>${esc(naam(p))}</option>`).join('');
   const kant = kanten(), deel = f => { const d = new Set((f.personen || []).flatMap(i => [...(kant.get(i) || [])])); return (d.has('v') ? 'v' : '') + (d.has('m') ? 'm' : ''); };
-  const l = fotos.filter(f => !k || (k[0] === '=' ? deel(f).includes(k[1]) : k === '-' ? !(f.personen || []).length : (f.personen || []).includes(k))).sort((a, b) => (jaar(a.jaar) || '9999').localeCompare(jaar(b.jaar) || '9999'));
+  const l = fotos.filter(f => !k || (k.startsWith('a:') ? f.album === k.slice(2) : k[0] === '=' ? deel(f).includes(k[1]) : k === '-' ? !(f.personen || []).length : (f.personen || []).includes(k))).sort((a, b) => (jaar(a.jaar) || '9999').localeCompare(jaar(b.jaar) || '9999'));
   albumUrls.forEach(URL.revokeObjectURL); albumUrls = [];
   const figuur = f => { const u = f.url || URL.createObjectURL(f.klein); if (!f.url) albumUrls.push(u);
     const wie = (f.personen || []).map(i => P.get(i)).filter(Boolean).map(naam).join(', ');
@@ -336,6 +336,7 @@ function tekenFotos() {
 }
 $('#album').addEventListener('click', e => { const b = e.target.closest('[data-id]'); if (b) toonFoto(b.dataset.id); });
 $('#fotoFilter').onchange = tekenFotos;
+$('#albumsKnop').onclick = () => toonAlbums();
 $('#fotoKies').onchange = async e => { await voegFotos([...e.target.files]); e.target.value = ''; };
 addEventListener('dragover', e => { e.preventDefault(); if (!$('#tab-fotos').hidden) $('#album').classList.add('sleep'); });
 addEventListener('dragleave', e => { if (!e.relatedTarget) $('#album').classList.remove('sleep'); });
@@ -349,11 +350,11 @@ function toonFoto(id) {
   paneel(`<h2>${esc(f.titel || 'Foto')}</h2><img class="groot" src="${fotoUrl(f, 'blob')}" alt="${esc(f.titel || f.bestand)}"><form class="veld">
     ${v('titel', 'Bijschrift', 'class="breed"')}${v('jaar', 'Jaar of datum')}${v('plaats', 'Plaats')}
     <div class="breed"><span class="stil">Wie staan erop?</span><div class="kiezer">${mensen.map(p => `<label><input type="checkbox" name="personen" value="${esc(p.id)}"${wie.has(p.id) ? ' checked' : ''}>${esc(naam(p))}${jaren(p) ? ` (${jaren(p)})` : ''}</label>`).join('')}</div></div>
-    ${v('bron', 'Van wie komt de foto?')}${v('achterop', 'Tekst achterop')}
+    ${v('bron', 'Van wie komt de foto?')}${v('achterop', 'Tekst achterop')}<label>Fotoalbum<select name="album"><option value="">Geen</option>${albums().map(x => `<option value="${esc(x.id)}"${f.album === x.id ? ' selected' : ''}>${esc(x.naam)}</option>`).join('')}</select></label>${v('blz', 'Bladzijde')}
     <div class="rij breed"><button class="hoofd">Opslaan</button><button type="button" data-doe="download" data-id="${esc(id)}">Origineel downloaden</button><button type="button" class="weg" data-doe="wisfoto" data-id="${esc(id)}">Foto verwijderen</button></div></form>`);
   dlg.querySelector('form').onsubmit = async e => {
     e.preventDefault(); const d = new FormData(e.target), n = { ...f, personen: d.getAll('personen') };
-    ['titel', 'jaar', 'plaats', 'bron', 'achterop'].forEach(k => n[k] = d.get(k).trim());
+    ['titel', 'jaar', 'plaats', 'bron', 'achterop'].forEach(k => n[k] = d.get(k).trim()); n.album = d.get('album') || undefined; n.albumnaam = albums().find(x => x.id === n.album)?.naam; n.blz = +d.get('blz') || undefined;
     if (await bewaar('fotos', n)) { fotos[fotos.indexOf(f)] = n; dlg.close(); tekenFotos(); }
   };
 }
@@ -386,7 +387,7 @@ $('#bewaar').onclick = async e => {
   e.target.disabled = true;
   try {
     const mijn = eigenFotos(), lijst = mijn.map(({ blob, klein, ...f }) => ({ ...f, type: blob.type, pad: `fotos/${f.id}-${f.bestand.replace(/[^\w.\-]+/g, '_')}` }));
-    const j = { type: 'familiearchief', versie: 1, uitgave: uitgave(), stam: stamouder, begin, gemaakt: vandaag(), personen: [...eigen.values()], taken, fotos: lijst, verhalen: eigenVerhalen() };
+    const j = { type: 'familiearchief', versie: 1, uitgave: uitgave(), stam: stamouder, begin, gemaakt: vandaag(), personen: [...eigen.values()], taken, fotos: lijst, verhalen: eigenVerhalen(), albums: albums() };
     bewaarBestand(await Zip.maak([{ naam: 'archief.json', blob: new Blob([JSON.stringify(j, null, 1)]) }, ...lijst.map((f, i) => ({ naam: f.pad, blob: mijn[i].blob }))]), `familiearchief-${vandaag()}.zip`);
   } catch (x) { alert(x.message); }
   e.target.disabled = false;
@@ -398,12 +399,18 @@ $('#open').onchange = $('#openBegin').onchange = async e => {
     if (!tekst) throw new Error('In deze zip zit geen archief.json. Kies een zip die hier is opgeslagen.');
     let j; try { j = JSON.parse(await tekst.text()); } catch { throw new Error('Dit bestand is niet te lezen als archief.'); }
     if (j.type !== 'familiearchief') throw new Error('Dit is geen bestand van dit familiearchief.');
+    if (j.soort === 'albumscan') { // een album dat met de telefoon is gescand: alleen de foto's erbij
+      if (j.album && !albums().some(x => x.id === j.album.id)) zetAlbums([...albums(), j.album]);
+      const nieuw = []; for (const { pad, type, ...x } of j.fotos || []) { if (fotos.some(q => q.id === x.id)) continue; const b = zip?.get(pad); if (!b) continue; const blob = new Blob([await b.arrayBuffer()], { type }); nieuw.push({ ...x, blob, klein: await verklein(blob) }); }
+      if (await bewaar('fotos', nieuw)) { fotos.push(...nieuw); tekenFotos(); stand(); meld(`${nieuw.length} foto's toegevoegd aan het album ${j.album?.naam || ''}.${(j.fotos || []).length - nieuw.length ? ` ${(j.fotos || []).length - nieuw.length} stonden er al.` : ''}`); }
+      return;
+    }
     const ps = (j.personen || []).filter(p => typeof p.id === 'string'), dubbel = ps.filter(p => eigen.has(p.id)).length;
     if (dubbel && !confirm(`${dubbel} personen staan al op dit apparaat. Vervangen door de versie uit het bestand?`)) return;
     const fs = []; let mis = 0;
     for (const { pad, type, ...x } of j.fotos || []) { const b = zip?.get(pad); if (!b) { mis++; continue; } const blob = new Blob([await b.arrayBuffer()], { type }); fs.push({ ...x, blob, klein: await verklein(blob) }); }
     if (!(await bewaar('personen', ps) && await bewaar('taken', j.taken || []) && await bewaar('fotos', fs))) return;
-    try { localStorage.uitgave = j.uitgave || ''; if (j.stam) localStorage.stam = j.stam; if (j.begin) localStorage.begin = j.begin; if ((j.verhalen || []).length) localStorage.verhalen = JSON.stringify(j.verhalen); else localStorage.removeItem('verhalen'); } catch {}
+    try { localStorage.uitgave = j.uitgave || ''; if (j.stam) localStorage.stam = j.stam; if (j.begin) localStorage.begin = j.begin; if ((j.verhalen || []).length) localStorage.verhalen = JSON.stringify(j.verhalen); else localStorage.removeItem('verhalen'); if (j.albums) localStorage.albums = JSON.stringify(j.albums); } catch {}
     if (j.begin) begin = midden = j.begin;
     if (j.stam) stamouder = j.stam;
     await laad(); teken(); meld(`Geopend: ${ps.length} personen, ${fs.length} foto's en ${(j.taken || []).length} zoekvragen.${mis ? ` ${mis} foto's ontbraken in de zip.` : ''}`);
@@ -412,7 +419,7 @@ $('#open').onchange = $('#openBegin').onchange = async e => {
 };
 $('#wis').onclick = async () => {
   if (!confirm('Alle eigen gegevens en foto\'s van dit apparaat wissen? Dit kan niet ongedaan worden gemaakt. Heb je een zip opgeslagen?')) return;
-  await Promise.all(['personen', 'fotos', 'taken'].map(v => DB.leeg(v))); try { ['uitgave', 'stam', 'begin', 'verhalen'].forEach(k => localStorage.removeItem(k)); } catch {} begin = midden = STAMBOOM.start; stamouder = 'k8'; await laad(); teken(); meld('Alles van dit apparaat is gewist.');
+  await Promise.all(['personen', 'fotos', 'taken'].map(v => DB.leeg(v))); try { ['uitgave', 'stam', 'begin', 'verhalen', 'albums'].forEach(k => localStorage.removeItem(k)); } catch {} begin = midden = STAMBOOM.start; stamouder = 'k8'; await laad(); teken(); meld('Alles van dit apparaat is gewist.');
 };
 $('#gedcom').onclick = () => {
   const M = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'];
@@ -502,7 +509,7 @@ const EXTRA = [
   ['walsum', 'Walsum', 'Hier werd de rijnaak Bamberg gebouwd', ['k14'], 'rijnaken'],
   ['ugchelen', 'Ugchelen', 'Hier liggen Barend en Martha begraven', ['k6', 'k7']],
   ['van vlotenstraat', 'Van Vlotenstraat, Den Haag', 'Hier woonden Wilhelmus van Zeeland en Goo Vogel, op nummer 60', ['k12', 'k13'], 'goo-vogel', 1935],
-  ['wolphaertstraat', 'Wolphaertstraat, Rotterdam', 'Hier woonde Martha in de oorlog, op nummer 43A, recht tegenover een garage waar Duitse soldaten lagen. Ze mocht hun etensbakjes uitschrapen', ['k7'], 'martha-oorlog', 1940]
+  ['wolphaertstraat', 'Wolphaertstraat, Rotterdam', 'Hier woonde Martha in de oorlog, op nummer 43A, boven een garage, in de straat waar in een werkplaatsje Duitse soldaten lagen. Ze mocht hun etensbakjes uitschrapen', ['k7'], 'martha-oorlog', 1940]
 ];
 function plaatsSleutel(t) {
   let s = String(t || '').toLowerCase().replace(/^waarschijnlijk\s+/, '').trim();
@@ -737,10 +744,69 @@ async function tijdreis(plaats, ll, jaarWens) {
 }
 dlg.addEventListener('close', () => { tijdKaart?.remove(); tijdKaart = null; });
 
+
+/* ---------- fotoalbums met QR-code: met de telefoon bladzijden scannen ---------- */
+const SITE = 'https://endless1977.github.io/Foto-boom/';
+const albums = () => { try { return JSON.parse(localStorage.albums || '[]'); } catch { return []; } };
+const zetAlbums = l => { try { localStorage.albums = JSON.stringify(l); } catch {} };
+const scanUrl = a => `${SITE}#scan:${a.id}:${encodeURIComponent(a.naam)}`;
+function laadQr() { return window.qrcode ? Promise.resolve() : new Promise((ok, fout) => { const s = document.createElement('script'); s.src = 'lib/qrcode/qrcode.js'; s.onload = ok; s.onerror = fout; document.head.append(s); }); }
+const qrSvg = (tekst, cel = 5) => { const q = qrcode(0, 'M'); q.addData(tekst); q.make(); return q.createSvgTag({ cellSize: cel, margin: 2, scalable: true }); };
+async function toonAlbums() {
+  await laadQr();
+  const l = albums(), n = a => fotos.filter(f => f.album === a.id).length;
+  paneel(`<h2>Fotoalbums</h2><p>Maak voor elk echt fotoalbum een QR-code en plak die voorin het album. Scan de code met je telefoon: dan opent een scanpagina voor dat album. Elke foto die je daar maakt, komt in dat album in je archief.</p>
+    <form class="veld" id="albumNieuw"><label class="breed">Naam van het album<input name="naam" required placeholder="Bijvoorbeeld: Album oma Martha, rood"></label><label>Van wie<input name="van" placeholder="Bijvoorbeeld: mama"></label><label>Jaren<input name="jaren" placeholder="Bijvoorbeeld: 1950-1965"></label><div class="rij breed"><button class="hoofd">Album toevoegen</button></div></form>
+    ${l.length ? `<div class="rij"><button type="button" id="qrPrint">Alle QR-codes afdrukken</button></div><div class="albumlijst">${l.map(a => `<div class="albumkaart"><div class="qr">${qrSvg(scanUrl(a))}</div><div><b>${esc(a.naam)}</b><br><span class="stil">${esc([a.van, a.jaren].filter(Boolean).join(', '))}</span><br>${n(a)} ${n(a) === 1 ? 'foto' : "foto's"}<div class="rij"><a class="knop" href="#scan:${esc(a.id)}:${encodeURIComponent(a.naam)}" data-sluit>Scannen op dit apparaat</a><button type="button" data-albumfoto="${esc(a.id)}" data-sluit>Bekijk foto's</button><button type="button" class="weg" data-albumweg="${esc(a.id)}">Verwijder</button></div></div></div>`).join('')}</div>` : '<p class="stil">Nog geen albums.</p>'}`);
+  $('#albumNieuw').onsubmit = e => { e.preventDefault(); const d = new FormData(e.target); zetAlbums([...albums(), { id: nieuwId('a'), naam: d.get('naam').trim(), van: d.get('van').trim(), jaren: d.get('jaren').trim() }]); toonAlbums(); };
+  $('#qrPrint')?.addEventListener('click', drukQr);
+  dlg.querySelectorAll('[data-albumweg]').forEach(b => b.onclick = () => { if (confirm("Dit album uit de lijst halen? De foto's blijven in je archief.")) { zetAlbums(albums().filter(a => a.id !== b.dataset.albumweg)); toonAlbums(); } });
+  dlg.querySelectorAll('[data-albumfoto]').forEach(b => b.onclick = () => { location.hash = 'fotos'; setTimeout(() => { $('#fotoFilter').value = 'a:' + b.dataset.albumfoto; tekenFotos(); }, 50); });
+}
+function drukQr() {
+  const w = open('', '_blank'); if (!w) return alert('Je browser blokkeert het printvenster. Sta pop-ups toe voor deze site.');
+  w.document.write(`<!doctype html><html lang="nl"><meta charset="utf-8"><title>QR-codes fotoalbums</title><style>body{font:14px/1.3 sans-serif;margin:10mm}main{display:grid;grid-template-columns:repeat(3,1fr);gap:8mm}div{border:1px dashed #999;padding:4mm;text-align:center;break-inside:avoid}svg{width:40mm;height:40mm}b{display:block;margin-top:2mm;font-size:15px}</style><main>${albums().map(a => `<div>${qrSvg(scanUrl(a))}<b>${esc(a.naam)}</b>${esc([a.van, a.jaren].filter(Boolean).join(', '))}<br><small>Scan om foto's toe te voegen</small></div>`).join('')}</main><script>onload=()=>print()<\/script></html>`);
+  w.document.close();
+}
+let scanUrls = [];
+function tekenScan(id, naamIn) {
+  scanUrls.forEach(URL.revokeObjectURL); scanUrls = [];
+  let a = albums().find(x => x.id === id);
+  if (!a && id) { a = { id, naam: naamIn || 'Album' }; zetAlbums([...albums(), a]); } // album van een QR-code van een ander apparaat
+  const el = $('#tab-scan'); if (!a) { el.innerHTML = '<h2>Scannen</h2><p>Scan de QR-code voorin een fotoalbum, of maak een album aan onder Foto\'s.</p>'; return; }
+  const mijn = fotos.filter(f => f.album === a.id).sort((x, y) => (x.blz || 0) - (y.blz || 0));
+  el.innerHTML = `<h2>${esc(a.naam)}</h2><p>Leg een bladzijde of foto plat neer, in goed licht en zonder flits. Maak dan de foto. Hij komt meteen in dit album.</p>
+    <form class="veld scanveld"><label>Bladzijde<input name="blz" type="number" min="1" value="${(mijn.at(-1)?.blz || 0) + 1}"></label><label class="breed">Wat staat erop? (mag later)<input name="titel" placeholder="Bijvoorbeeld: oma Martha met de kinderen op het strand"></label>
+    <label class="knop hoofd scanknop">Foto maken<input id="scanCam" type="file" accept="image/*" capture="environment" multiple></label></form>
+    <p id="scanStand" class="stil">${mijn.length} ${mijn.length === 1 ? 'foto' : "foto's"} in dit album op dit apparaat.</p>
+    <div class="scanrij">${mijn.slice(-12).reverse().map(f => { const u = URL.createObjectURL(f.klein); scanUrls.push(u); return `<button data-id="${esc(f.id)}"><img src="${u}" alt=""><span>blz. ${f.blz || '?'}</span></button>`; }).join('')}</div>
+    <h3>Klaar met scannen?</h3><p>De foto's staan nu op deze telefoon. Stuur ze naar je computer en open het bestand daar onder Archief. Ze worden dan bij je archief gevoegd.</p><div class="rij"><button type="button" id="scanStuur" class="hoofd"${mijn.length ? '' : ' disabled'}>Stuur dit album naar mijn computer</button></div>`;
+  el.querySelector('#scanCam').onchange = async e => {
+    const d = new FormData(el.querySelector('form')); let blz = +d.get('blz') || 1; const titel = d.get('titel').trim(), lijst = [...e.target.files]; e.target.value = '';
+    $('#scanStand').textContent = 'Bezig met opslaan…';
+    for (const f of lijst) {
+      try { const blob = new Blob([await f.arrayBuffer()], { type: f.type || 'image/jpeg' });
+        const n = { id: nieuwId('f'), bestand: `${a.naam} blz ${blz}.jpg`.replace(/[^\w .\-]+/g, ''), blob, klein: await verklein(blob), titel: titel || `${a.naam}, bladzijde ${blz}`, jaar: a.jaren || '', plaats: '', personen: [], bron: `Fotoalbum: ${a.naam}${a.van ? `, van ${a.van}` : ''}`, achterop: '', album: a.id, albumnaam: a.naam, blz };
+        if (await bewaar('fotos', n)) fotos.push(n); blz++; } catch { meld('Deze foto kon niet worden opgeslagen.'); }
+    }
+    tekenScan(a.id); stand();
+  };
+  el.querySelector('#scanStuur').onclick = async () => {
+    const lijst = mijn.map(({ blob, klein, ...f }) => ({ ...f, type: blob.type, pad: `fotos/${f.id}.jpg` }));
+    const j = { type: 'familiearchief', versie: 1, soort: 'albumscan', album: a, gemaakt: vandaag(), personen: [], taken: [], fotos: lijst };
+    const zip = await Zip.maak([{ naam: 'archief.json', blob: new Blob([JSON.stringify(j, null, 1)]) }, ...lijst.map((f, i) => ({ naam: f.pad, blob: mijn[i].blob }))]);
+    const naamZip = `album-${a.naam.replace(/[^\w\-]+/g, '_')}-${vandaag()}.zip`, file = new File([zip], naamZip, { type: 'application/zip' });
+    if (navigator.canShare?.({ files: [file] })) { try { await navigator.share({ files: [file], title: a.naam }); return; } catch (x) { if (x.name === 'AbortError') return; } }
+    bewaarBestand(zip, naamZip);
+  };
+  el.querySelector('.scanrij').onclick = e => { const b = e.target.closest('[data-id]'); if (b) toonFoto(b.dataset.id); };
+}
+
 function tab(n) {
   const m = n.match(/^verhaal-([\w-]+)(?::([\w-]+))?$/);
   if (n === 'verhalen' || m) { tekenVerhalen(m?.[1], m?.[2]); n = 'verhalen'; }
   if (n === 'kaart') setTimeout(tekenKaart);
+  const sc = n.match(/^scan:([\w-]+)(?::(.*))?$/); if (sc) { tekenScan(sc[1], decodeURIComponent(sc[2] || '')); n = 'scan'; }
   const band = n.match(/^band(?::([\w-]*):([\w-]*))?$/); if (band) { tekenBand(band[1] || undefined, band[2] || ''); n = 'band'; }
   if (!document.getElementById('tab-' + n)) n = 'welkom';
   if (n === 'welkom') tekenWelkom();

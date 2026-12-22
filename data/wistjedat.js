@@ -19,7 +19,7 @@ window.WISTJEDAT = [
   { tekst: 'Barend van Zeeland was het zesde van twaalf kinderen.', personen: ['k6'] },
   { tekst: 'Als tiener reed Barend van Zeeland in de oorlog met een houtgasauto postzakken over de IJssel. Tussen de post smokkelde hij mensen mee langs de Duitse controles.', personen: ['k6'], verhaal: 'barend-ijssel' },
   { tekst: 'De oudste Zuijdervliet die we kennen, Jacob, werd rond 1630 geboren in Hazerswoude.', personen: ['k2048'], verhaal: 'schippers-zuijdervliet' },
-  { tekst: 'In de oorlog mocht Martha Ivens de etensbakjes van Duitse soldaten uitschrapen. Ze zaten in een garage recht tegenover haar huis in de Wolphaertstraat in Rotterdam; één heette Heinz.', personen: ['k7'], verhaal: 'martha-oorlog' },
+  { tekst: 'In de oorlog mocht Martha Ivens de etensbakjes van Duitse soldaten uitschrapen. Ze zaten in een werkplaatsje in haar straat, de Wolphaertstraat in Rotterdam; één heette Heinz.', personen: ['k7'], verhaal: 'martha-oorlog' },
   { tekst: 'Wilhelmus van Zeeland was brievenbesteller in Den Haag en werd later rijksambtenaar.', personen: ['k12'] },
   { tekst: 'Gerrit Dircks van Zeeland was rond 1700 hovenier in Voorburg.', personen: ['k768'], verhaal: 'oude-van-zeelands' },
   { tekst: 'De familie Lips kwam uit Princenhage bij Breda. Johanna Lips trouwde met de schipper Kees Zuijdervliet uit Monster.', personen: ['k9'] },
