@@ -149,3 +149,33 @@ form.veld .breed{grid-column:1/-1}
 .kplek{font:700 1.3rem Grenze,serif}.kmensen{padding-left:1.1rem;margin:.4rem 0;max-height:14rem;overflow:auto}
 .plaatslijst{columns:14rem;padding-left:1.2rem}
 .leaflet-tooltip.ktip{white-space:normal;width:17rem;font:400 16px/1.35 "Alegreya Sans",sans-serif;color:var(--inkt);border:1.5px solid var(--inkt);border-radius:0;padding:.5rem .7rem}.ktip p{margin:.25rem 0}
+
+/* welkom, familieband, wist je dat, tijdreis */
+.welkomkop h2{font-size:2.8rem}
+.welkomkop .rij{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0}
+a.knop{display:inline-block;text-decoration:none;color:inherit}
+a.knop.hoofd{color:var(--zwaan)}
+.wjd{background:var(--schild);color:var(--zwaan);border-left:6px solid var(--oranje);padding:1rem 1.3rem;margin:1.2rem 0;max-width:62ch}
+.wjd b{font:700 1.5rem Grenze,serif;color:var(--oranje)}
+.wjd p{font-size:1.15rem}
+.wjd .rij{display:flex;flex-wrap:wrap;gap:.4rem 1rem;align-items:center}
+.wjd .link,.wjd a{color:#d5cfee}
+.wjd .stil{color:#bdb5dc}
+.wjdnog{margin-left:auto;background:none;border:1.5px solid #d5cfee;color:var(--zwaan);padding:.3rem .8rem;border-radius:3px;cursor:pointer;font:inherit}
+.gezichten{display:flex;flex-wrap:wrap;gap:.8rem}
+.gezichten button{all:unset;cursor:pointer;width:9.5rem;text-align:center;display:flex;flex-direction:column;align-items:center;gap:.15rem}
+.gezichten button:focus-visible{outline:3px solid var(--oranje)}
+.gezichten img,.gezichten .letter{width:6.5rem;height:6.5rem;border-radius:50%;object-fit:cover;border:3px solid var(--golf);background:#d9d4ea}
+.gezichten .letter{display:flex;align-items:center;justify-content:center;font:700 2.6rem Grenze,serif;color:var(--golf)}
+.gezichten b{line-height:1.15}.gezichten span{color:var(--stil);font-size:.9rem}
+.bandkeus{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:1rem 0}
+.bandkeus select{max-width:22rem}
+.bandzin{font-size:1.35rem;max-width:60ch}
+.bandboom{display:inline-flex;flex-direction:column;align-items:center;margin:1rem 0;min-width:min(100%,34rem)}
+.bandtop{background:var(--schild);color:var(--zwaan);padding:.6rem 1rem;text-align:center;border-bottom:4px solid var(--oranje)}
+.bandtop .link{color:var(--zwaan);font-weight:700}.bandtop .stil{color:#bdb5dc}
+.bandtakken{display:flex;gap:2rem;justify-content:center;width:100%}
+.bandtakken ol{list-style:none;padding:0;margin:0;border-left:3px solid var(--golf)}
+.bandtakken li{padding:.45rem .8rem;position:relative}
+.bandtakken li:last-child{font-weight:700}
+#tijdvak{height:min(60vh,520px);border:1.5px solid var(--inkt);margin:.6rem 0;background:#eee}

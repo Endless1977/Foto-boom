@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>Familiearchief Zuijdervliet en Van Zeeland</title>
 <link rel="icon" href="img/wapen.png">
-<link rel="stylesheet" href="stijl.css?v=20261222u">
+<link rel="stylesheet" href="stijl.css?v=20261222v">
 </head>
 <body>
 <header class="kop">
@@ -16,9 +16,11 @@
     <p>Zuijdervliet en Van Zeeland</p>
   </div>
   <nav aria-label="Onderdelen">
-    <button data-tab="waaier" aria-current="page">Stamboom</button>
+    <button data-tab="welkom" aria-current="page">Welkom</button>
+    <button data-tab="waaier">Stamboom</button>
     <button data-tab="families">Families</button>
     <button data-tab="lijst">Kwartierstaat</button>
+    <button data-tab="band">Familieband</button>
     <button data-tab="fotos">Foto's</button>
     <button data-tab="verhalen">Verhalen</button>
     <button data-tab="kaart">Kaart</button>
@@ -38,7 +40,11 @@
     <datalist id="namen"></datalist>
   </div>
 
-  <section id="tab-waaier">
+  <section id="tab-welkom" hidden></section>
+
+  <section id="tab-band" hidden></section>
+
+  <section id="tab-waaier" hidden>
     <div class="waaiervak"><svg id="waaier" role="group" aria-label="Waaier met voorouders"></svg></div>
     <ul class="uitleg" id="legenda"></ul>
     <div id="lijnen"></div>
@@ -92,10 +98,11 @@
 </main>
 
 <dialog id="paneel" aria-label="Details"></dialog>
-<script src="data/stamboom.js?v=20261222u"></script>
-<script src="data/plaatsen.js?v=20261222u"></script>
-<script src="data/verhalen.js?v=20261222u"></script>
-<script src="zip.js?v=20261222u"></script>
-<script src="app.js?v=20261222u"></script>
+<script src="data/stamboom.js?v=20261222v"></script>
+<script src="data/plaatsen.js?v=20261222v"></script>
+<script src="data/wistjedat.js?v=20261222v"></script>
+<script src="data/verhalen.js?v=20261222v"></script>
+<script src="zip.js?v=20261222v"></script>
+<script src="app.js?v=20261222v"></script>
 </body>
 </html>

@@ -210,6 +210,7 @@ dlg.addEventListener('click', e => {
   if (doe === 'foto') toonFoto(id);
   if (doe === 'midden') { midden = id; dlg.close(); teken(); scrollTo(0, 0); }
   if (doe === 'bewerk') bewerkPersoon(id);
+  if (doe === 'tijd') { const p = P.get(id); tijdreis(p.gebplaats.replace(/\s*\(.*?\)/g, ''), PL[plaatsSleutel(p.gebplaats)], Math.max(1850, +jaar(p.geb))); }
   if (doe === 'ouder') bewerkPersoon(null, { kind: id, w: b.dataset.w });
   if (doe === 'kindvan') bewerkPersoon(null, { ouder: id });
   if (doe === 'wispersoon') wisPersoon(id);
@@ -233,7 +234,7 @@ function toonPersoon(id) {
     ${rij('Vader', va && plink(va))}${rij('Moeder', mo && plink(mo))}
     ${[...partners(p)].map(([q, h]) => rij('Partner', plink(P.get(q)) + (h.datum || h.plaats ? `<br><span class="stil">Getrouwd ${esc([h.datum, h.plaats].filter(Boolean).join(', '))}</span>` : ''))).join('')}</dl>
     ${p.notitie ? `<p>${esc(p.notitie).replace(/\n/g, '<br>')}</p>` : ''}
-    <div class="rij">${id !== midden ? `<button class="hoofd" data-doe="midden" data-id="${esc(id)}">Zet in het midden</button>` : ''}<button data-doe="bewerk" data-id="${esc(id)}">Bewerken</button>
+    <div class="rij">${id !== midden ? `<button class="hoofd" data-doe="midden" data-id="${esc(id)}">Zet in het midden</button>` : ''}${P.get(begin) && !P.get(begin).afgeschermd && id !== begin ? `<a class="knop" href="#band:${esc(begin)}:${esc(id)}" data-sluit>Hoe is dit familie van mij?</a>` : ''}${(() => { const k = plaatsSleutel(p.gebplaats); return k && inNL(PL[k]) && jaar(p.geb) ? `<button data-doe="tijd" data-id="${esc(id)}">Tijdreis naar ${esc(p.gebplaats.replace(/\s*\(.*?\)/g, ''))}, ${esc(jaar(p.geb))}</button>` : ''; })()}<button data-doe="bewerk" data-id="${esc(id)}">Bewerken</button>
       ${va ? '' : `<button data-doe="ouder" data-w="vader" data-id="${esc(id)}">Vader toevoegen</button>`}${mo ? '' : `<button data-doe="ouder" data-w="moeder" data-id="${esc(id)}">Moeder toevoegen</button>`}<button data-doe="kindvan" data-id="${esc(id)}">Kind toevoegen</button></div>
     ${kinderen(p).length ? `<h3>Kinderen</h3><ul>${lijst(kinderen(p))}</ul>` : ''}
     ${broers.length ? `<h3>Broers en zussen</h3><ul>${lijst(broers)}</ul>` : ''}
@@ -521,6 +522,7 @@ function plekken() {
     zet(p.ovlplaats, p, `overleden${jaar(p.ovl) ? ' ' + jaar(p.ovl) : ''}`);
     for (const h of p.huwelijken || []) zet(h.plaats, p, `getrouwd${jaar(h.datum) ? ' ' + jaar(h.datum) : ''}${P.get(h.partner) && !P.get(h.partner).afgeschermd ? ' met ' + naam(P.get(h.partner)) : ''}`);
   }
+  for (const [k, o] of uit) { o.ll = PL[k]; o.jaar = Math.min(...o.regels.map(r => +(r.wat.match(/\d{4}/) || [9999])[0])); if (o.jaar === 9999) o.jaar = 1900; }
   for (const [k, n, wat, ids, v] of EXTRA) { const ps = ids.map(i => P.get(i)).filter(p => p && !p.afgeschermd); if (!ps.length) continue; if (!uit.has(k)) uit.set(k, { naam: n, regels: [] }); const o = uit.get(k); o.uitleg = wat; o.verhaal = v; ps.forEach(p => o.regels.push({ p, wat: '' })); }
   return { uit, los };
 }
@@ -535,7 +537,7 @@ function laadLeaflet() {
 const KANTKLEUR = { v: '#f08a1c', m: '#6a58b5', vm: '#2f8f7a', '': '#8a82a6' };
 function popupHtml(o) {
   const per = new Map(); o.regels.forEach(r => { if (!per.has(r.p.id)) per.set(r.p.id, { p: r.p, wat: [] }); if (r.wat) per.get(r.p.id).wat.push(r.wat); });
-  return `<b class="kplek">${esc(o.naam)}</b>${o.uitleg ? `<p>${esc(o.uitleg)}.</p>` : ''}<ul class="kmensen">${[...per.values()].map(({ p, wat }) => `<li><button class="link" data-persoon="${esc(p.id)}">${esc(naam(p))}</button>${wat.length ? ` <span class="stil">${esc(wat.join(', '))}</span>` : ''}</li>`).join('')}</ul>${o.verhaal && VH.some(v => v.id === o.verhaal) ? `<p><a href="#verhaal-${esc(o.verhaal)}">Lees het verhaal</a></p>` : ''}`;
+  return `<b class="kplek">${esc(o.naam)}</b>${o.uitleg ? `<p>${esc(o.uitleg)}.</p>` : ''}<ul class="kmensen">${[...per.values()].map(({ p, wat }) => `<li><button class="link" data-persoon="${esc(p.id)}">${esc(naam(p))}</button>${wat.length ? ` <span class="stil">${esc(wat.join(', '))}</span>` : ''}</li>`).join('')}</ul>${o.verhaal && VH.some(v => v.id === o.verhaal) ? `<p><a href="#verhaal-${esc(o.verhaal)}">Lees het verhaal</a></p>` : ''}${o.ll && inNL(o.ll) ? `<p><button class="link" data-tijd="${esc(o.naam)}">Tijdreis: zo zag het er toen uit</button></p>` : ''}`;
 }
 function tipHtml(o) {
   const ps = [...new Map(o.regels.map(r => [r.p.id, r.p])).values()], j = o.regels.map(r => +jaar(r.wat)).filter(Boolean), van = Math.min(...j), tot = Math.max(...j);
@@ -556,7 +558,7 @@ async function tekenKaart() {
   try { await laadLeaflet(); } catch { $('#kaartvak').innerHTML = '<p class="stil">De kaart kon niet worden geladen. Is er internet? De plaatsen staan hieronder.</p>'; return; }
   kaartObj?.remove(); $('#kaartvak').innerHTML = '';
   kaartObj = L.map('kaartvak', { scrollWheelZoom: false }); L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' }).addTo(kaartObj);
-  kaartObj.on('popupopen', e => e.popup.getElement().addEventListener('click', x => { const b = x.target.closest('[data-persoon]'); if (b) toonPersoon(b.dataset.persoon); }));
+  kaartObj.on('popupopen', e => e.popup.getElement().addEventListener('click', x => { const b = x.target.closest('[data-persoon]'); if (b) toonPersoon(b.dataset.persoon); const t = x.target.closest('[data-tijd]'); if (t) { const o = [...uit.values()].find(q => q.naam === t.dataset.tijd); tijdreis(o.naam, o.ll, Math.max(1850, o.jaar || 1900)); } }));
   const stippen = [];
   for (const [k, o] of [...uit].sort((a, b) => b[1].regels.length - a[1].regels.length)) { // grote stippen onderop
     if (!lijst.includes(o)) continue;
@@ -572,11 +574,174 @@ $('#tab-kaart').addEventListener('click', e => {
   if (pl && kaartLaag) { const m = kaartLaag.find(x => x.plek === pl.dataset.plek); if (m) { $('#kaartvak').scrollIntoView({ block: 'center' }); kaartObj.setView(m.getLatLng(), 10); m.openPopup(); } }
 });
 
+
+/* ---------- hoe ben ik familie van ---------- */
+const WIJ = { m: 0, v: 1 };
+const g3 = (p, m, v, o) => p?.geslacht === 'm' ? m : p?.geslacht === 'v' ? v : o;
+function voorouderNaam(n, p) {
+  const s = [['vader', 'moeder', 'ouder'], ['grootvader', 'grootmoeder', 'grootouder'], ['overgrootvader', 'overgrootmoeder', 'overgrootouder'], ['betovergrootvader', 'betovergrootmoeder', 'betovergrootouder'], ['oudovergrootvader', 'oudovergrootmoeder', 'oudovergrootouder'], ['oudbetovergrootvader', 'oudbetovergrootmoeder', 'oudbetovergrootouder']][n - 1];
+  return s ? g3(p, ...s) : `voorouder, ${n} generaties terug`;
+}
+function nakomelingNaam(n, p) {
+  const s = [['zoon', 'dochter', 'kind'], ['kleinzoon', 'kleindochter', 'kleinkind'], ['achterkleinzoon', 'achterkleindochter', 'achterkleinkind'], ['achter-achterkleinzoon', 'achter-achterkleindochter', 'achter-achterkleinkind']][n - 1];
+  return s ? g3(p, ...s) : `nakomeling, ${n} generaties later`;
+}
+// Alle voorouders met hun afstand (1 = ouder) en de weg erheen.
+function voorouders(id) {
+  const uit = new Map([[id, { n: 0, via: null }]]), rij = [id];
+  while (rij.length) { const i = rij.shift(), p = P.get(i); if (!p) continue;
+    for (const o of [p.vader, p.moeder]) if (o && P.has(o) && !uit.has(o)) { uit.set(o, { n: uit.get(i).n + 1, via: i }); rij.push(o); } }
+  return uit;
+}
+// Voorouders die niet achter een onzekere schakel zitten.
+function zekereVoorouders(id) {
+  const uit = new Set(), rij = [id];
+  while (rij.length) { const p = P.get(rij.shift()); if (!p) continue; for (const o of [p.vader, p.moeder]) { const q = P.get(o); if (q && !uit.has(o) && !onzeker(q) && !q.schakel) { uit.add(o); rij.push(o); } } }
+  return uit;
+}
+function nakomelingen(id) {
+  const uit = new Map(), rij = [[id, 0]];
+  while (rij.length) { const [i, n] = rij.shift(); for (const k of P.values()) if ((k.vader === i || k.moeder === i) && !uit.has(k.id)) { uit.set(k.id, n + 1); rij.push([k.id, n + 1]); } }
+  return uit;
+}
+const pad = (va, tot) => { const r = []; for (let i = tot; i; i = va.get(i).via) r.push(i); return r; }; // van voorouder omlaag naar de persoon
+function bloedband(a, b) {
+  const A = voorouders(a), B = voorouders(b); let best = null;
+  for (const [i, x] of A) if (B.has(i)) { const s = x.n + B.get(i).n; if (!best || s < best.s) best = { i, s, na: x.n, nb: B.get(i).n }; }
+  if (!best) return null;
+  // Gedeeld echtpaar: dan zijn het volle broers, zussen of neven.
+  const ouderVan = pad(A, best.i)[1], samen = ouderVan && P.get(ouderVan) && [P.get(ouderVan).vader, P.get(ouderVan).moeder].find(o => o && o !== best.i && B.has(o) && B.get(o).n === best.nb);
+  return { ...best, samen, padA: pad(A, best.i), padB: pad(B, best.i) };
+}
+function bandNaam(r, a) {
+  const pa = P.get(a), { na, nb } = r;
+  if (!na && !nb) return 'dezelfde persoon';
+  if (!na) return voorouderNaam(nb, pa);
+  if (!nb) return nakomelingNaam(na, pa);
+  if (na === 1 && nb === 1) return (r.samen ? '' : 'half') + g3(pa, 'broer', 'zus', 'broer of zus');
+  const ach = n => n > 0 ? Array(n).fill('achter').join('-') : '';
+  const neef = (voor, extra) => voor + g3(pa, 'neef', 'nicht', 'neef of nicht') + extra;
+  if (na === 1) return (['', '', '', 'oud', 'overoud', 'betoveroud'][nb] ?? 'over'.repeat(nb - 3) + 'oud') + g3(pa, 'oom', 'tante', 'oom of tante');
+  if (nb === 1) return neef(ach(na - 2), ` (${na === 2 ? 'kind' : na === 3 ? 'kleinkind' : 'nakomeling'} van een broer of zus)`);
+  if (na === nb) return neef(na === 2 ? 'volle ' : ach(na - 2), '');
+  return neef('verre ', '');
+}
+function familieband(a, b) {
+  const r = bloedband(a, b); if (r) return { r };
+  for (const [q] of partners(P.get(a))) { const s = bloedband(q, b); if (s) return { r: s, aan: q, kant: 'a' }; }
+  for (const [q] of partners(P.get(b))) { const s = bloedband(a, q); if (s) return { r: s, aan: q, kant: 'b' }; }
+  return null;
+}
+const kies = (naamVeld, gekozen) => `<select id="${naamVeld}" aria-label="${naamVeld === 'fbA' ? 'Eerste persoon' : 'Tweede persoon'}"><option value="">Kies iemand</option>${[...P.values()].filter(p => !p.afgeschermd && !p.schakel).sort((x, y) => naam(x).localeCompare(naam(y), 'nl')).map(p => `<option value="${esc(p.id)}"${p.id === gekozen ? ' selected' : ''}>${esc(naam(p))}${jaren(p) ? ` (${jaren(p)})` : ''}</option>`).join('')}</select>`;
+const kort1 = p => esc(p.roepnaam || (p.voornamen || '').split(' ')[0] || naam(p));
+function tekenBand(a, b) {
+  const el = $('#tab-band'), ik = P.get(begin) && !P.get(begin).afgeschermd ? begin : '';
+  a = a ?? ik; el.innerHTML = `<h2>Hoe ben ik familie van…?</h2><p>Kies twee mensen. De site zoekt de voorouder die ze delen en zegt in gewone woorden hoe ze familie zijn.</p>
+    <div class="bandkeus">${kies('fbA', a)}<span>en</span>${kies('fbB', b)}<button id="fbWissel" type="button">Omdraaien</button></div><div id="bandUit"></div>`;
+  const reken = () => {
+    const x = $('#fbA').value, y = $('#fbB').value, uit = $('#bandUit');
+    if (!x || !y) return uit.innerHTML = '<p class="stil">Kies hierboven twee mensen.</p>';
+    if (x === y) return uit.innerHTML = '<p>Dat is twee keer dezelfde persoon.</p>';
+    const px = P.get(x), py = P.get(y), h = partners(px).get(y);
+    if (partners(px).has(y)) { uit.innerHTML = `<p class="bandzin"><b>${esc(naam(px))}</b> en <b>${esc(naam(py))}</b> waren met elkaar getrouwd${h?.datum ? `, in ${esc(jaar(h.datum))}` : ''}.</p>`; return; }
+    const f = familieband(x, y);
+    if (!f) { const ka = nakomelingen(x), kb = nakomelingen(y); let best = null;
+      for (const [i, n] of ka) if (kb.has(i) && (!best || n + kb.get(i) < best.s)) best = { i, s: n + kb.get(i), na: n, nb: kb.get(i) };
+      if (best) { const k = P.get(best.i), toon = !k.afgeschermd;
+        return uit.innerHTML = `<p class="bandzin"><b>${esc(naam(px))}</b> en <b>${esc(naam(py))}</b> zijn geen bloedverwanten, maar hun families zijn samengekomen. ${toon ? `${esc(naam(k))} is de ${esc(nakomelingNaam(best.na, k))} van ${kort1(px)} en de ${esc(nakomelingNaam(best.nb, k))} van ${kort1(py)}.` : 'Ze hebben een gezamenlijke nakomeling.'}</p>`; } }
+    if (!f) return uit.innerHTML = `<p class="bandzin">Er is in dit archief (nog) geen familieband gevonden tussen <b>${esc(naam(px))}</b> en <b>${esc(naam(py))}</b>.</p><p class="stil">Misschien ontbreekt er nog een ouder of een huwelijk in de stamboom.</p>`;
+    const { r } = f, ax = f.kant === 'a' ? f.aan : x, by = f.kant === 'b' ? f.aan : y, top = P.get(r.i);
+    let zin = `<b>${esc(naam(P.get(ax)))}</b> is de <b>${esc(bandNaam(r, ax))}</b> van <b>${esc(naam(P.get(by)))}</b>.`;
+    if (f.kant === 'a') zin = `<b>${esc(naam(px))}</b> is aangetrouwd: de partner van ${esc(naam(P.get(f.aan)))}. En ${zin}`;
+    if (f.kant === 'b') zin = `${zin} <b>${esc(naam(py))}</b> is daar de partner van.`;
+    const stap = (lijst, n) => lijst.map((i, k) => `<li><button class="link" data-persoon="${esc(i)}">${esc(naam(P.get(i)))}</button> <span class="stil">${jaren(P.get(i))}</span>${k ? '' : ''}</li>`).join('');
+    const uitleg = r.na && r.nb ? `<p>Ze delen ${r.samen ? 'het echtpaar' : ''} <button class="link" data-persoon="${esc(top.id)}">${esc(naam(top))}</button>${r.samen ? ` en <button class="link" data-persoon="${esc(r.samen)}">${esc(naam(P.get(r.samen)))}</button>` : ''}. ${r.samen ? 'Zij zijn' : g3(top, 'Hij is', 'Zij is', 'Dat is')} de ${esc(voorouderNaam(r.na, top))} van ${kort1(P.get(ax))} en de ${esc(voorouderNaam(r.nb, top))} van ${kort1(P.get(by))}.</p>` : '';
+    uit.innerHTML = `<p class="bandzin">${zin}</p>${uitleg}
+      <div class="bandboom"><div class="bandtop"><button class="link" data-persoon="${esc(top.id)}">${esc(naam(top))}</button>${r.samen ? `<br><span class="stil">en ${esc(naam(P.get(r.samen)))}</span>` : ''}<br><span class="stil">${jaren(top)}</span></div>
+      <div class="bandtakken">${r.na ? `<ol>${stap(r.padA.slice(1))}</ol>` : ''}${r.nb ? `<ol>${stap(r.padB.slice(1))}</ol>` : ''}</div></div>`;
+  };
+  ['fbA', 'fbB'].forEach(i => $('#' + i).onchange = reken);
+  $('#fbWissel').onclick = () => { const t = $('#fbA').value; $('#fbA').value = $('#fbB').value; $('#fbB').value = t; reken(); };
+  reken();
+}
+$('#tab-band').addEventListener('click', e => { const p = e.target.closest('[data-persoon]'); if (p) toonPersoon(p.dataset.persoon); });
+
+/* ---------- wist je dat ---------- */
+const WJD = () => (window.WISTJEDAT || []).filter(w => (w.personen || []).every(i => P.has(i)));
+function wistJeDat(voorkeur) {
+  const l = WJD(); if (!l.length) return '';
+  const eigen = voorkeur ? l.filter(w => w.personen.some(i => voorkeur.has(i))) : [], bron = eigen.length ? eigen : l;
+  const w = bron[Math.floor(Math.random() * bron.length)];
+  const wie = w.personen.map(i => P.get(i)).filter(p => p && !p.afgeschermd);
+  const rel = voorkeur && wie[0] && voorkeur.has(wie[0].id) && P.get(begin) && !P.get(begin).afgeschermd ? ` <span class="stil">${esc(naam(wie[0]))} is je ${esc(voorouderNaam(voorkeur.get(wie[0].id), wie[0]))}.</span>` : '';
+  return `<aside class="wjd"><b>Wist je dat…</b><p>${esc(w.tekst)}${rel}</p><div class="rij">${wie.map(p => `<button class="link" data-persoon="${esc(p.id)}">${esc(naam(p))}</button>`).join(' ')}${w.verhaal && VH.some(v => v.id === w.verhaal) ? ` <a href="#verhaal-${esc(w.verhaal)}">Lees het verhaal</a>` : ''}<button class="wjdnog" type="button">Nog een</button></div></aside>`;
+}
+
+/* ---------- welkom ---------- */
+let welkomUrls = [];
+function portret(p) {
+  const papier = /akte|boekje|familienbuch|graf|kaartje|prentje|bladzijde|titelblad|verhaal|krant/i; // geen documenten als portret
+  const f = fotos.find(x => (x.personen || []).includes(p.id) && !x.url && x.klein && (x.personen || []).length <= 4 && !papier.test(x.titel || ''));
+  if (!f) return `<span class="letter">${esc((p.voornamen || p.achternaam || '?')[0])}</span>`;
+  const u = f.url || URL.createObjectURL(f.klein); if (!f.url) welkomUrls.push(u); return `<img src="${esc(u)}" alt="">`;
+}
+function tekenWelkom() {
+  welkomUrls.forEach(URL.revokeObjectURL); welkomUrls = [];
+  const el = $('#tab-welkom'), ik = P.get(begin), eigen = ik && !ik.afgeschermd;
+  const vo = eigen ? new Map([...voorouders(begin)].filter(([i, x]) => x.n > 0 && !P.get(i).schakel && !P.get(i).afgeschermd).map(([i, x]) => [i, x.n])) : null;
+  const oudste = vo && [...vo.keys()].map(i => P.get(i)).filter(p => jaar(p.geb) && zekereVoorouders(begin).has(p.id)).sort((a, b) => jaar(a.geb) - jaar(b.geb))[0], twijfel = vo ? vo.size - zekereVoorouders(begin).size : 0;
+  const rij = (n, kop) => { const l = [...vo].filter(([, x]) => x === n).map(([i]) => P.get(i)); return l.length ? `<h3>${kop}</h3><div class="gezichten">${l.map(p => `<button data-persoon="${esc(p.id)}">${portret(p)}<b>${esc(naam(p))}</b><span>${jaren(p)}</span></button>`).join('')}</div>` : ''; };
+  const mijnV = eigen ? VH.filter(v => v.personen.some(i => vo.has(i))) : VH;
+  el.innerHTML = `<div class="welkomkop">${eigen ? `<h2>Welkom, ${kort1(ik)}!</h2><p>Dit is jouw familie. In dit archief staan <b>${vo.size}</b> voorouders van jou${twijfel ? `, van wie ${twijfel} nog onzeker` : ''}${oudste ? `. De oudste die zeker is, is ${esc(naam(oudste))}, uit ${esc(jaar(oudste.geb))}` : ''}.</p>`
+      : `<h2>Welkom bij het familiearchief</h2><p>Hier staan de families Zuijdervliet en Van Zeeland, met de Ivens, Müller, Vogel en vele anderen: schippers, herbergiers, boeren en een meisje van een Pruisisch landgoed. Kijk rond, lees de verhalen en ontdek waar iedereen vandaan kwam.</p><p class="stil">Heb je een eigen bestand gekregen? <a href="#beheer">Open het onder Archief</a>, dan zie je hier je eigen familie.</p>`}
+    <div class="rij"><a class="knop hoofd" href="#waaier">Bekijk de stamboom</a><a class="knop" href="#band">Hoe ben ik familie van…?</a><a class="knop" href="#verhalen">Verhalen</a><a class="knop" href="#kaart">Kaart</a></div></div>
+    <div id="wjdvak">${wistJeDat(vo)}</div>
+    ${eigen ? rij(1, 'Je ouders') + rij(2, 'Je grootouders') + rij(3, 'Je overgrootouders') + rij(4, 'Je betovergrootouders') : ''}
+    ${mijnV.length ? `<h3>${eigen ? 'Verhalen over jouw voorouders' : 'Verhalen'}</h3><div class="vlijst">${mijnV.slice(0, 6).map(x => `<a class="vkaart" href="#verhaal-${esc(x.id)}"><img src="${esc(beeldVan(x.beeld)?.src || '')}" alt=""><span><b>${esc(x.titel)}</b><br>${esc(x.ondertitel)}</span></a>`).join('')}</div>` : ''}`;
+}
+$('#tab-welkom').addEventListener('click', e => {
+  const p = e.target.closest('[data-persoon]'); if (p) toonPersoon(p.dataset.persoon);
+  if (e.target.closest('.wjdnog')) { const ik = P.get(begin); $('#wjdvak').innerHTML = wistJeDat(ik && !ik.afgeschermd ? new Map([...voorouders(begin)].filter(([, x]) => x.n > 0).map(([i, x]) => [i, x.n])) : null); }
+});
+
+/* ---------- tijdreis: oude topografische kaarten van het Kadaster ---------- */
+const TIJDJAREN = [1815, 1850, 1868, 1870, 1880, 1890, 1900, 1910, 1920, 1925, 1930, 1935, 1940, 1945, 1950, 1960, 1970, 1980, 1990, 2000, 2010];
+const inNL = ([la, lo]) => la > 50.7 && la < 53.6 && lo > 3.3 && lo < 7.25;
+const naastJaar = j => TIJDJAREN.reduce((b, x) => Math.abs(x - j) < Math.abs(b - j) ? x : b, TIJDJAREN[0]);
+let tijdKaart = null, tijdLaag = null, tijdBezig = null;
+function laadProj() {
+  return tijdBezig ??= laadLeaflet().then(() => new Promise((ok, fout) => {
+    const s = document.createElement('script'); s.src = 'lib/proj4/proj4.js'; s.onerror = fout;
+    s.onload = () => { const t = document.createElement('script'); t.src = 'lib/proj4/proj4leaflet.js'; t.onload = ok; t.onerror = fout; document.head.append(t); };
+    document.head.append(s);
+  }));
+}
+async function tijdreis(plaats, ll, jaarWens) {
+  paneel(`<h2>Tijdreis: ${esc(plaats)}</h2><p>Zo zag de omgeving eruit op de topografische kaart van het Kadaster. Kies een ander jaar om te zien wat er veranderde.</p>
+    <div class="rij"><label>Jaar <select id="tijdJaar">${TIJDJAREN.map(j => `<option${j === naastJaar(jaarWens) ? ' selected' : ''}>${j}</option>`).join('')}</select></label><button type="button" id="tijdTerug">Eerder</button><button type="button" id="tijdVerder">Later</button></div>
+    <div id="tijdvak"><p class="stil">De kaart wordt geladen…</p></div>
+    <p class="stil">Kaarten: Kadaster en Esri Nederland, via <a href="https://www.topotijdreis.nl/" target="_blank" rel="noopener">Topotijdreis</a>. Een kaart laat zien wat er tot dat jaar in kaart was gebracht.</p>`);
+  try { await laadProj(); } catch { $('#tijdvak').innerHTML = '<p class="stil">De oude kaart kon niet worden geladen. Is er internet?</p>'; return; }
+  const res = [3251.206502413005, 1625.6032512065026, 812.8016256032513, 406.40081280162565, 203.20040640081282, 101.60020320040641, 50.800101600203206, 25.400050800101603, 12.700025400050801, 6.350012700025401, 3.1750063500127004, 1.5875031750063502];
+  const rd = new L.Proj.CRS('EPSG:28992', '+proj=sterea +lat_0=52.15616055555555 +lon_0=5.38763888888889 +k=0.9999079 +x_0=155000 +y_0=463000 +ellps=bessel +towgs84=565.417,50.3319,465.552,-0.398957,0.343988,-1.8774,4.0725 +units=m +no_defs', { resolutions: res, origin: [-30515500, 31112400] });
+  $('#tijdvak').innerHTML = '';
+  tijdKaart = L.map('tijdvak', { crs: rd, minZoom: 3, maxZoom: 11, scrollWheelZoom: false }).setView(ll, 9);
+  L.circleMarker(ll, { radius: 9, color: '#f08a1c', weight: 4, fill: false }).addTo(tijdKaart);
+  const zet = j => { tijdLaag?.remove(); tijdLaag = L.tileLayer(`https://tiles.arcgis.com/tiles/nSZVuSZjHpEZZbRo/arcgis/rest/services/Historische_tijdreis_${j}/MapServer/tile/{z}/{y}/{x}`, { maxZoom: 11, attribution: 'Kadaster, Esri Nederland' }).addTo(tijdKaart); };
+  zet($('#tijdJaar').value);
+  $('#tijdJaar').onchange = e => zet(e.target.value);
+  const stap = d => { const s = $('#tijdJaar'); s.selectedIndex = Math.max(0, Math.min(s.options.length - 1, s.selectedIndex + d)); zet(s.value); };
+  $('#tijdTerug').onclick = () => stap(-1); $('#tijdVerder').onclick = () => stap(1);
+}
+dlg.addEventListener('close', () => { tijdKaart?.remove(); tijdKaart = null; });
+
 function tab(n) {
   const m = n.match(/^verhaal-([\w-]+)(?::([\w-]+))?$/);
   if (n === 'verhalen' || m) { tekenVerhalen(m?.[1], m?.[2]); n = 'verhalen'; }
   if (n === 'kaart') setTimeout(tekenKaart);
-  if (!document.getElementById('tab-' + n)) n = 'waaier';
+  const band = n.match(/^band(?::([\w-]*):([\w-]*))?$/); if (band) { tekenBand(band[1] || undefined, band[2] || ''); n = 'band'; }
+  if (!document.getElementById('tab-' + n)) n = 'welkom';
+  if (n === 'welkom') tekenWelkom();
   document.querySelectorAll('main>section').forEach(s => s.hidden = s.id !== 'tab-' + n);
   document.querySelectorAll('nav button').forEach(b => b.dataset.tab === n ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current'));
   if (n === 'waaier') { const v = $('.waaiervak'); v.scrollLeft = (v.scrollWidth - v.clientWidth) / 2; }
