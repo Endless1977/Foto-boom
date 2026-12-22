@@ -351,9 +351,9 @@ window.VERHALEN = [{
       'Dit is een klein verhaal uit die jaren, zoals het in de familie wordt verteld.'
     ] },
     { kop: 'Soldaten onder de Wolphaertstraat', tekst: [
-      'Onder de Wolphaertstraat in Rotterdam-Zuid zat een garage, een werkplaatsje. Daar waren in de oorlog Duitse soldaten ingekwartierd. Het waren jonge jongens, niet veel ouder dan de grote kinderen uit de buurt.',
+      'Onder de Wolphaertstraat in Rotterdam-Zuid zat een garage, een werkplaatsje. Martha woonde er recht tegenover. In die garage waren in de oorlog Duitse soldaten ingekwartierd. Het waren jonge jongens, niet veel ouder dan de grote kinderen uit de buurt.',
       'Martha heeft weleens met die soldaten gepraat. Eén van hen heette Heinz. Of ze met hen Duits sprak, weten we niet. Ze had het wel van huis uit kunnen leren: haar moeder kwam uit Pruisen.'
-    ], foto: { src: 'img/rotterdam-zuid-1940.jpg', alt: 'Oude topografische kaart van Rotterdam-Zuid met de Tarwewijk', bij: 'Rotterdam-Zuid op de topografische kaart van 1940. Het oranje rondje is de Wolphaertstraat, in de Tarwewijk, vlak onder de Maashaven.', bron: 'Kaart Kadaster, via Topotijdreis', url: 'https://www.topotijdreis.nl/' } },
+    ], foto: { src: 'img/rotterdam-zuid-1940.jpg', alt: 'Oude topografische kaart van Rotterdam-Zuid met de Tarwewijk', bij: 'Rotterdam-Zuid op de topografische kaart van 1940. Het oranje rondje is de Wolphaertstraat, in de Tarwewijk, vlak onder de Maashaven. Hier woonde Martha in de oorlog.', bron: 'Kaart Kadaster, via Topotijdreis', url: 'https://www.topotijdreis.nl/' } },
     { kop: 'Het eten uit de gamelletjes', tekst: [
       'De soldaten kregen hun eten van een autootje dat rondreed vanuit een centrale keuken. De maaltijden zaten in gamelletjes: metalen etensbakjes met een deksel.',
       'Martha heeft meerdere keren gevraagd of er nog eten over was. Dan mocht ze de gamelletjes uitschrapen. In een stad waar het eten steeds schaarser werd, en in de hongerwinter van 1944 op 1945 bijna op was, was elk restje de moeite waard.',
@@ -372,8 +372,8 @@ window.VERHALEN = [{
       'Meer over Alma staat in [[@alma|Alma, van Woithal naar Rotterdam]].'
     ] },
     { kop: 'Wat zeker is en wat niet', lijst: [
-      '<b>Uit de familie:</b> de garage onder de Wolphaertstraat, de soldaten, Heinz, de gamelletjes, de bukshag en de scheldnamen.',
-      '<b>Nog uit te zoeken:</b> of het gezin Ivens zelf in of bij de Wolphaertstraat woonde, en in welke jaren de soldaten daar zaten.',
+      '<b>Uit de familie:</b> dat Martha tegenover de garage onder de Wolphaertstraat woonde, de soldaten, Heinz, de gamelletjes, de bukshag en de scheldnamen.',
+      '<b>Nog uit te zoeken:</b> het huisnummer van het gezin Ivens, en in welke jaren de soldaten daar zaten. De gezinskaart van Petrus Ivens in het Stadsarchief Rotterdam kan het adres geven.',
       '<b>Algemeen beeld:</b> wat er staat over de honger in Rotterdam, gaat over die tijd in het algemeen.'
     ] }
   ],
