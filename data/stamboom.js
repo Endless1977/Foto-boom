@@ -1,7 +1,7 @@
 // Openbare gegevens: alleen mensen die zijn overleden of ruim 100 jaar geleden zijn geboren.
 // De rest staat hier als "afgeschermd". Hun namen komen uit het privébestand, dat nooit in deze repo hoort.
 window.STAMBOOM = {
- "uitgave": "2026-12-23 14:11",
+ "uitgave": "2026-12-23 16:39",
  "start": "k1",
  "personen": [
   {
@@ -408,7 +408,7 @@ window.STAMBOOM = {
    "gebplaats": "Woithal (nu Wojtal, Polen)",
    "vader": "k30",
    "moeder": "k31",
-   "notitie": "Maria en Diny, dochters van Alma, zijn nog op zijn begrafenis geweest. Volgens Marga werd hij 98 jaar. Met zijn geboortejaar 1892 betekent dat: overleden rond 1990 of 1991. Dat was waarschijnlijk nog vóór Barends pensioen (hij ging met 65 met pensioen, in 1992), toen Barend al wel minder werkte. Zijn overlijdensakte zou in Wuppertal (Vohwinkel) moeten liggen; die jaren vallen niet meer onder de wachttijd van 30 jaar.\n\nMogelijk is dit de broer Gustaf die volgens de familie in Vohwinkel bij Wuppertal woonde. Dat is nog niet bewezen.",
+   "notitie": "Maria en Diny, dochters van Alma, zijn nog op zijn begrafenis geweest. Volgens Marga werd hij 98 jaar. Met zijn geboortejaar 1892 betekent dat: overleden rond 1990 of 1991. Dat was waarschijnlijk nog vóór Barends pensioen (hij ging met 65 met pensioen, in 1992), toen Barend al wel minder werkte. Zijn overlijdensakte zou in Wuppertal (Vohwinkel) moeten liggen; die jaren vallen niet meer onder de wachttijd van 30 jaar.\n\nVolgens Joris (december 2026) woonde hij aan de Gruitener Straße in Wuppertal-Vohwinkel. Dat is de weg die van het station van Vohwinkel naar het dorp Gruiten loopt. Mooi detail: Maria, het eerste kind van Petrus en Alma, werd in 1924 in de kerk van Gruiten gedoopt, en het gezin woonde toen in Haan vlakbij. Dat Max Gustav dezelfde is als de broer Gustaf uit de familieverhalen, is daarmee heel waarschijnlijk, maar nog niet met een akte bewezen.",
    "bronnen": [
     {
      "soort": "akte",
