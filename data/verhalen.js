@@ -89,8 +89,8 @@ window.VERHALEN = [{
       'Alma noemde de heer van het landgoed altijd de Reichskanzler. Dat was Paul von Hindenburg niet: hij was veldmaarschalk, en van 1925 tot 1934 Reichspräsident.'
     ], foto: { id: 'openbaar-neudeck', bij: 'Het landgoed Neudeck rond 1860. Als Alma hier woonde, stond dit oude landhuis er nog, met het portaal in het midden.' } },
     { kop: 'Over het ijs naar het westen', tekst: [
-      '[[#a1914|Rond 1913 of 1914]] trok Alma met haar moeder en haar broers Gustaf en Adrian weg, in de winter, over een bevroren rivier. Dat was de Weichsel of de Oder. Misschien was het de winter van 1914 op 1915. Toen vluchtten honderdduizenden mensen uit Oost-Pruisen voor het Russische leger. Wie vanaf Neudeck naar het westen ging, moest de Weichsel over. Of het gezin om de oorlog vertrok of om het werk, weten we niet.',
-      'Ze gingen naar het Ruhrgebied, in de buurt van Wuppertal, omdat daar werk was. Gustaf woonde in Vohwinkel. Adrian werkte bij het spoor en kwam volgens de familie jong om bij een treinongeluk. Van hem is nog geen akte gevonden.'
+      '[[#a1914|Rond 1913 of 1914]] trok Alma met haar moeder en haar broer Gustaf weg, in de winter, over een bevroren rivier. Dat was de Weichsel of de Oder. Misschien was het de winter van 1914 op 1915. Toen vluchtten honderdduizenden mensen uit Oost-Pruisen voor het Russische leger. Wie vanaf Neudeck naar het westen ging, moest de Weichsel over. Of het gezin om de oorlog vertrok of om het werk, weten we niet.',
+      'Ze gingen naar het Ruhrgebied, in de buurt van Wuppertal, omdat daar werk was. Gustaf woonde in Vohwinkel. Een zus van Alma was waarschijnlijk getrouwd met Adrian, die bij het spoor werkte. Hij kwam volgens de familie jong om bij een treinongeluk. Van hem is nog geen akte gevonden.'
     ], foto: { id: 'openbaar-vohwinkel-zweefbaan-1912', bij: 'De zweefbaan naar Vohwinkel bij Wuppertal in 1912, rond de tijd dat de familie Müller in deze streek kwam wonen.' } },
     { kop: 'Het Wirtshaus in de haven', tekst: [
       'In het Ruhrgebied werkte Alma als dienstbode in een Wirtshaus, een herberg met café. Ze woonde in Duisburg-Ruhrort, de grote binnenhaven aan de Rijn. Daar leerde ze de Nederlandse schipper [[k14|Petrus Josephus Ivens]] kennen.',
@@ -108,7 +108,7 @@ window.VERHALEN = [{
     { kop: 'Wat zeker is en wat niet', lijst: [
       '<b>Zeker, uit akten:</b> haar geboorte in Woithal in 1900 (Standesamt Grenzort, akte 4), haar ouders en broers en zussen, en het huwelijk in Ruhrort.',
       '<b>Uit de familie:</b> het leven op het landgoed, de tocht over het ijs, het Wirtshaus en de oorlogsjaren in Rotterdam.',
-      '<b>Nog onzeker:</b> of het landgoed Neudeck was, in welk jaar het gezin vertrok, en wat er met haar broer Adrian gebeurde. Misschien is zijn verhaal verward met dat van haar zwager Adrianus Ivens, die ook bij het spoor werkte.'
+      '<b>Nog onzeker:</b> of het landgoed Neudeck was, in welk jaar het gezin vertrok, en wie Adrian was, de spoorman die met een zus van Alma getrouwd was. Misschien is zijn verhaal verward met dat van haar zwager Adrianus Ivens, die ook bij het spoor werkte.'
     ] }
   ],
   tijdlijn: [
