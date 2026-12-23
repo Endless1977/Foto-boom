@@ -1,7 +1,7 @@
 // Openbare gegevens: alleen mensen die zijn overleden of ruim 100 jaar geleden zijn geboren.
 // De rest staat hier als "afgeschermd". Hun namen komen uit het privébestand, dat nooit in deze repo hoort.
 window.STAMBOOM = {
- "uitgave": "2026-12-23 17:15",
+ "uitgave": "2026-12-23 17:22",
  "start": "k1",
  "personen": [
   {
@@ -470,7 +470,7 @@ window.STAMBOOM = {
      "plaats": "Den Haag"
     }
    ],
-   "notitie": "Een online stamboom geeft als overlijden 7 juni 1939 in Den Haag. De akte is nog niet gevonden.",
+   "notitie": "Een online stamboom geeft als overlijden 7 juni 1939 in Den Haag. De akte is nog niet gevonden.\n\nVolgens de kwartierstaat van Wouter van Zeeland: overleden in Den Haag op 7 juni 1939. Het gezinsblad noemt de ondertrouw op 4 oktober 1893 en het huwelijk op 11 oktober 1893.",
    "bronnen": [
     {
      "soort": "akte",
@@ -491,8 +491,14 @@ window.STAMBOOM = {
      "soort": "stamboom",
      "tekst": "Kwartierstaat Gijsje Jansen (vpoortvliet.nl)",
      "url": "http://www.genealogie.vpoortvliet.nl/Kwartierstaten-all/KWS_Gijsje_Jansen/KWS_Gijsje_Jansen.htm"
+    },
+    {
+     "soort": "publicatie",
+     "tekst": "Kwartierlijst Van Zeeland 's-Gravenhage, samengesteld door W. van Zeeland, uitgave 8 november 1988, met hoofdkwartierstaat en gezinsbladen uit 1974 (scans via de familie, december 2026)"
     }
-   ]
+   ],
+   "ovl": "07-06-1939",
+   "ovlplaats": "Den Haag"
   },
   {
    "id": "k25",
@@ -503,7 +509,7 @@ window.STAMBOOM = {
    "gebplaats": "Hazerswoude",
    "vader": "k50",
    "moeder": "k51",
-   "notitie": "Had een eerdere partner, Cornelis Bos. Een online stamboom geeft als overlijden 10 februari 1936 in Den Haag. De akte is nog niet gevonden.",
+   "notitie": "Had een eerdere partner, Cornelis Bos. Een online stamboom geeft als overlijden 10 februari 1936 in Den Haag. De akte is nog niet gevonden.\n\nVolgens de kwartierstaat van Wouter van Zeeland: overleden in Den Haag op 10 februari 1936.",
    "bronnen": [
     {
      "soort": "akte",
@@ -519,8 +525,14 @@ window.STAMBOOM = {
      "soort": "stamboom",
      "tekst": "Kwartierstaat Gijsje Jansen (vpoortvliet.nl)",
      "url": "http://www.genealogie.vpoortvliet.nl/Kwartierstaten-all/KWS_Gijsje_Jansen/KWS_Gijsje_Jansen.htm"
+    },
+    {
+     "soort": "publicatie",
+     "tekst": "Kwartierlijst Van Zeeland 's-Gravenhage, samengesteld door W. van Zeeland, uitgave 8 november 1988, met hoofdkwartierstaat en gezinsbladen uit 1974 (scans via de familie, december 2026)"
     }
-   ]
+   ],
+   "ovl": "10-02-1936",
+   "ovlplaats": "Den Haag"
   },
   {
    "id": "k26",
@@ -863,11 +875,11 @@ window.STAMBOOM = {
    "voornamen": "Johanna Petronella",
    "achternaam": "Beck",
    "geslacht": "v",
-   "geb": "ca. 1825",
+   "geb": "25-03-1825",
    "beroep": "Werkster",
    "vader": "k98",
    "moeder": "k99",
-   "notitie": "In de akte van 1893 staat zij als Anna Petronella.",
+   "notitie": "In de akte van 1893 staat zij als Anna Petronella.\n\nVolgens de kwartierstaat van Wouter van Zeeland: geboren in Den Haag op 25 maart 1825, overleden daar op 21 mei 1896. Op de hoofdstaat staat 22 mei; de kwartierlijst van 1988 houdt het op 21 mei.",
    "bronnen": [
     {
      "soort": "akte",
@@ -878,15 +890,22 @@ window.STAMBOOM = {
      "soort": "akte",
      "tekst": "Huwelijk Den Haag 11-10-1893, akte 1048",
      "url": "https://www.openarchieven.nl/hga:C018338F-617A-43A7-A2D1-25908A3F2C1E"
+    },
+    {
+     "soort": "publicatie",
+     "tekst": "Kwartierlijst Van Zeeland 's-Gravenhage, samengesteld door W. van Zeeland, uitgave 8 november 1988, met hoofdkwartierstaat en gezinsbladen uit 1974 (scans via de familie, december 2026)"
     }
-   ]
+   ],
+   "gebplaats": "Den Haag",
+   "ovl": "21-05-1896",
+   "ovlplaats": "Den Haag"
   },
   {
    "id": "k50",
    "voornamen": "Isaac",
    "achternaam": "van der Loo",
    "geslacht": "m",
-   "geb": "ca. 1834",
+   "geb": "31-01-1834",
    "gebplaats": "Stompwijk",
    "beroep": "Timmerman, later opzichter",
    "vader": "k100",
@@ -908,18 +927,25 @@ window.STAMBOOM = {
      "soort": "akte",
      "tekst": "Huwelijk Den Haag 11-10-1893, akte 1048",
      "url": "https://www.openarchieven.nl/hga:C018338F-617A-43A7-A2D1-25908A3F2C1E"
+    },
+    {
+     "soort": "publicatie",
+     "tekst": "Kwartierlijst Van Zeeland 's-Gravenhage, samengesteld door W. van Zeeland, uitgave 8 november 1988, met hoofdkwartierstaat en gezinsbladen uit 1974 (scans via de familie, december 2026)"
     }
-   ]
+   ],
+   "ovl": "02-04-1901",
+   "ovlplaats": "Hazerswoude",
+   "notitie": "Volgens de kwartierstaat van Wouter van Zeeland: geboren in Stompwijk op 31 januari 1834, overleden in Hazerswoude op 2 april 1901."
   },
   {
    "id": "k51",
    "voornamen": "Leentje",
    "achternaam": "van Dorp",
    "geslacht": "v",
-   "geb": "ca. 1833",
+   "geb": "12-12-1832",
    "gebplaats": "Hazerswoude",
    "moeder": "k103",
-   "notitie": "De index van haar trouwakte noemt alleen haar moeder, geen vader.",
+   "notitie": "De index van haar trouwakte noemt alleen haar moeder, geen vader.\n\nVolgens de kwartierstaat van Wouter van Zeeland: geboren in Hazerswoude op 12 december 1832, overleden daar op 6 september 1866, nog geen 34 jaar oud.",
    "bronnen": [
     {
      "soort": "akte",
@@ -930,8 +956,15 @@ window.STAMBOOM = {
      "soort": "akte",
      "tekst": "Huwelijk Den Haag 11-10-1893, akte 1048",
      "url": "https://www.openarchieven.nl/hga:C018338F-617A-43A7-A2D1-25908A3F2C1E"
+    },
+    {
+     "soort": "publicatie",
+     "tekst": "Kwartierlijst Van Zeeland 's-Gravenhage, samengesteld door W. van Zeeland, uitgave 8 november 1988, met hoofdkwartierstaat en gezinsbladen uit 1974 (scans via de familie, december 2026)"
     }
-   ]
+   ],
+   "ovl": "06-09-1866",
+   "ovlplaats": "Hazerswoude",
+   "vader": "k102"
   },
   {
    "id": "k52",
@@ -1182,7 +1215,7 @@ window.STAMBOOM = {
      "plaats": "Den Haag"
     }
    ],
-   "notitie": "Zijn overlijdensakte noemt 58 jaar. Online stambomen geven 7 februari of 7 september 1790 als geboorte of doop; bij 58 jaar past alleen februari. Het doopboek moet dit bevestigen. Diezelfde stambomen noemen een huwelijk op 30 juni 1813.\n\nVolgens Wouter van Zeeland (1998): geboren in Den Haag op 7 september 1790, schoenmaker, getrouwd in Den Haag op 30 juni 1813 met Sophia Louisa Vinnebergen. Zij kregen tien kinderen, van wie er vijf jong stierven.",
+   "notitie": "Zijn overlijdensakte noemt 58 jaar. Online stambomen geven 7 februari of 7 september 1790 als geboorte of doop; bij 58 jaar past alleen februari. Het doopboek moet dit bevestigen. Diezelfde stambomen noemen een huwelijk op 30 juni 1813.\n\nVolgens Wouter van Zeeland (1998): geboren in Den Haag op 7 september 1790, schoenmaker, getrouwd in Den Haag op 30 juni 1813 met Sophia Louisa Vinnebergen. Zij kregen tien kinderen, van wie er vijf jong stierven.\n\nDe gezinsbladen van Wouter van Zeeland geven twee verschillende geboortedata voor Lambertus. Zijn kwartierlijst houdt 7 september 1790 aan, maar het gezinsblad van zijn ouders noemt 7 februari 1790 om half negen 's ochtends, gedoopt in de Franse Kerk (doopboek Gemeentearchief Den Haag nr. 358, blz. 576), met als peter Joannes Eversteyn en als meter Lena van Zeeland. Welke van de twee klopt, is nog niet uitgezocht.",
    "bronnen": [
     {
      "soort": "akte",
@@ -1207,6 +1240,10 @@ window.STAMBOOM = {
     {
      "soort": "publicatie",
      "tekst": "W. van Zeeland, \"Genealogie Van Zeeland, Den Bosch-Den Haag\", ingezonden bij Gens Haga, 8 juli 1998 (kopie via Aldo van Zeeland, december 2026; Gens Haga staat bij het CBG in Den Haag)"
+    },
+    {
+     "soort": "publicatie",
+     "tekst": "Kwartierlijst Van Zeeland 's-Gravenhage, samengesteld door W. van Zeeland, uitgave 8 november 1988, met hoofdkwartierstaat en gezinsbladen uit 1974 (scans via de familie, december 2026)"
     }
    ],
    "gebplaats": "Den Haag"
@@ -1250,7 +1287,7 @@ window.STAMBOOM = {
    "voornamen": "Dirk",
    "achternaam": "Beck",
    "geslacht": "m",
-   "geb": "ca. 1799",
+   "geb": "30-07-1799",
    "beroep": "Kleermaker, later bediende",
    "vader": "k196",
    "moeder": "k197",
@@ -1271,15 +1308,22 @@ window.STAMBOOM = {
      "soort": "akte",
      "tekst": "Huwelijk Den Haag 18-08-1852, akte 428",
      "url": "https://www.openarchieven.nl/hga:6F2CF1F2-D3BE-4012-B100-AEFBF7C41E5C"
+    },
+    {
+     "soort": "publicatie",
+     "tekst": "Kwartierlijst Van Zeeland 's-Gravenhage, samengesteld door W. van Zeeland, uitgave 8 november 1988, met hoofdkwartierstaat en gezinsbladen uit 1974 (scans via de familie, december 2026)"
     }
-   ]
+   ],
+   "ovl": "03-05-1863",
+   "ovlplaats": "Den Haag",
+   "notitie": "Volgens de kwartierstaat van Wouter van Zeeland: geboren op 30 juli 1799, overleden in Den Haag op 3 mei 1863."
   },
   {
    "id": "k99",
    "voornamen": "Johanna",
    "achternaam": "Reuning",
    "geslacht": "v",
-   "geb": "ca. 1799",
+   "geb": "18-08-1799",
    "beroep": "Naaister",
    "vader": "k198",
    "moeder": "k199",
@@ -1293,8 +1337,15 @@ window.STAMBOOM = {
      "soort": "akte",
      "tekst": "Huwelijk Den Haag 18-08-1852, akte 428",
      "url": "https://www.openarchieven.nl/hga:6F2CF1F2-D3BE-4012-B100-AEFBF7C41E5C"
+    },
+    {
+     "soort": "publicatie",
+     "tekst": "Kwartierlijst Van Zeeland 's-Gravenhage, samengesteld door W. van Zeeland, uitgave 8 november 1988, met hoofdkwartierstaat en gezinsbladen uit 1974 (scans via de familie, december 2026)"
     }
-   ]
+   ],
+   "ovl": "26-05-1875",
+   "ovlplaats": "Den Haag",
+   "notitie": "Volgens de kwartierstaat van Wouter van Zeeland: geboren op 18 augustus 1799, overleden in Den Haag op 26 mei 1875."
   },
   {
    "id": "k100",
@@ -1303,7 +1354,9 @@ window.STAMBOOM = {
    "geslacht": "m",
    "huwelijken": [
     {
-     "partner": "k101"
+     "partner": "k101",
+     "datum": "12-08-1832",
+     "plaats": "Loosduinen"
     }
    ],
    "bronnen": [
@@ -1311,8 +1364,17 @@ window.STAMBOOM = {
      "soort": "akte",
      "tekst": "Huwelijk Hazerswoude 23-06-1854, akte 17",
      "url": "https://www.openarchieven.nl/arg:58ca4876-89b2-68a7-9c52-76d23f3d11c6"
+    },
+    {
+     "soort": "publicatie",
+     "tekst": "Kwartierlijst Van Zeeland 's-Gravenhage, samengesteld door W. van Zeeland, uitgave 8 november 1988, met hoofdkwartierstaat en gezinsbladen uit 1974 (scans via de familie, december 2026)"
     }
-   ]
+   ],
+   "geb": "18-01-1808",
+   "gebplaats": "Stompwijk",
+   "ovl": "08-04-1862",
+   "ovlplaats": "Hazerswoude",
+   "notitie": "Volgens de kwartierstaat van Wouter van Zeeland: geboren in Stompwijk op 18 januari 1808, overleden in Hazerswoude op 8 april 1862, getrouwd in Loosduinen op 12 augustus 1832."
   },
   {
    "id": "k101",
@@ -1324,8 +1386,17 @@ window.STAMBOOM = {
      "soort": "akte",
      "tekst": "Huwelijk Hazerswoude 23-06-1854, akte 17",
      "url": "https://www.openarchieven.nl/arg:58ca4876-89b2-68a7-9c52-76d23f3d11c6"
+    },
+    {
+     "soort": "publicatie",
+     "tekst": "Kwartierlijst Van Zeeland 's-Gravenhage, samengesteld door W. van Zeeland, uitgave 8 november 1988, met hoofdkwartierstaat en gezinsbladen uit 1974 (scans via de familie, december 2026)"
     }
-   ]
+   ],
+   "geb": "08-04-1811",
+   "gebplaats": "Loosduinen",
+   "ovl": "23-08-1874",
+   "ovlplaats": "Hazerswoude",
+   "notitie": "Volgens de kwartierstaat van Wouter van Zeeland: geboren in Loosduinen op 8 april 1811, overleden in Hazerswoude op 23 augustus 1874."
   },
   {
    "id": "k103",
@@ -1337,8 +1408,17 @@ window.STAMBOOM = {
      "soort": "akte",
      "tekst": "Huwelijk Hazerswoude 23-06-1854, akte 17",
      "url": "https://www.openarchieven.nl/arg:58ca4876-89b2-68a7-9c52-76d23f3d11c6"
+    },
+    {
+     "soort": "publicatie",
+     "tekst": "Kwartierlijst Van Zeeland 's-Gravenhage, samengesteld door W. van Zeeland, uitgave 8 november 1988, met hoofdkwartierstaat en gezinsbladen uit 1974 (scans via de familie, december 2026)"
     }
-   ]
+   ],
+   "geb": "01-02-1789",
+   "gebplaats": "Zegwaard",
+   "ovl": "13-12-1867",
+   "ovlplaats": "Hazerswoude",
+   "notitie": "Volgens de kwartierstaat van Wouter van Zeeland: geboren in Zegwaard op 1 februari 1789, overleden in Hazerswoude op 13 december 1867."
   },
   {
    "id": "k104",
@@ -1625,7 +1705,7 @@ window.STAMBOOM = {
      "plaats": "Den Haag"
     }
    ],
-   "notitie": "Zijn naam staat in de overlijdensakte van zijn zoon Lambertus. De andere gegevens komen uit twee online stambomen, die dezelfde doopdatum geven. Volgens een van de twee was het een rooms-katholieke doop. In het doopboek van Voorburg moet dat nog worden nagekeken.\n\nIn 1786 kocht hij een huis met tapperij aan de Warmoesstraat in Den Haag voor 1000 gulden. Op 8 maart 1809, een dag voor zijn dood, werd het voor 450 gulden verkocht. De stambomen noemen daarbij het transportregister van Den Haag: nr. 1146, fo. 201, en 1801-1811, nr. 46, fo. 105.\n\nDat hij een zoon was van Lambert en Grietje, blijkt volgens die stambomen uit een notariële akte van 1 mei 1771. Daarin staat Klaas van Zeeland als een van de zes kinderen en erfgenamen (notarieel archief Den Haag, inv. nr. 2993).\n\nVolgens Wouter van Zeeland (1998): schoenmaker en herbergier, burger van Den Haag op 14 december 1785. Op 26 april 1786 kocht hij voor 1000 gulden een huis met tapperij aan de Warmoesstraat, in het slop van de drie boeren, met vaatwerk, kannen en maten. Op 8 maart 1809, een dag voor zijn dood, verkocht hij het voor maar 450 gulden. Hij overleed aan \"verval van krachten\" en werd begraven in Eikenduinen. Hij trad vaak op als getuige en executeur. Van Adriana Vockestaert kreeg hij een gouden ketting met een juwelen bootje als legaat. Waar die is gebleven, weet niemand.",
+   "notitie": "Zijn naam staat in de overlijdensakte van zijn zoon Lambertus. De andere gegevens komen uit twee online stambomen, die dezelfde doopdatum geven. Volgens een van de twee was het een rooms-katholieke doop. In het doopboek van Voorburg moet dat nog worden nagekeken.\n\nIn 1786 kocht hij een huis met tapperij aan de Warmoesstraat in Den Haag voor 1000 gulden. Op 8 maart 1809, een dag voor zijn dood, werd het voor 450 gulden verkocht. De stambomen noemen daarbij het transportregister van Den Haag: nr. 1146, fo. 201, en 1801-1811, nr. 46, fo. 105.\n\nDat hij een zoon was van Lambert en Grietje, blijkt volgens die stambomen uit een notariële akte van 1 mei 1771. Daarin staat Klaas van Zeeland als een van de zes kinderen en erfgenamen (notarieel archief Den Haag, inv. nr. 2993).\n\nVolgens Wouter van Zeeland (1998): schoenmaker en herbergier, burger van Den Haag op 14 december 1785. Op 26 april 1786 kocht hij voor 1000 gulden een huis met tapperij aan de Warmoesstraat, in het slop van de drie boeren, met vaatwerk, kannen en maten. Op 8 maart 1809, een dag voor zijn dood, verkocht hij het voor maar 450 gulden. Hij overleed aan \"verval van krachten\" en werd begraven in Eikenduinen. Hij trad vaak op als getuige en executeur. Van Adriana Vockestaert kreeg hij een gouden ketting met een juwelen bootje als legaat. Waar die is gebleven, weet niemand.\n\nVolgens de kwartierlijst van Wouter van Zeeland was Claes herbergier in \"De Drie Boeren\". Het gezinsblad maakt het verschil tussen de twee trouwdata duidelijk: de ondertrouw was op 26 oktober 1783, het burgerlijk huwelijk op 9 november en het kerkelijk huwelijk op 8 november 1783, in de Koninklijke Spaanse Kapel, met als getuigen V.S.M. Odeyn en Catharina Loose. Hij is begraven op Eikenduinen; als doodsoorzaak staat \"verval van krachten\".",
    "bronnen": [
     {
      "soort": "akte",
@@ -1645,6 +1725,10 @@ window.STAMBOOM = {
     {
      "soort": "publicatie",
      "tekst": "W. van Zeeland, \"Genealogie Van Zeeland, Den Bosch-Den Haag\", ingezonden bij Gens Haga, 8 juli 1998 (kopie via Aldo van Zeeland, december 2026; Gens Haga staat bij het CBG in Den Haag)"
+    },
+    {
+     "soort": "publicatie",
+     "tekst": "Kwartierlijst Van Zeeland 's-Gravenhage, samengesteld door W. van Zeeland, uitgave 8 november 1988, met hoofdkwartierstaat en gezinsbladen uit 1974 (scans via de familie, december 2026)"
     }
    ]
   },
@@ -1655,7 +1739,7 @@ window.STAMBOOM = {
    "geslacht": "v",
    "vader": "k386",
    "moeder": "k387",
-   "notitie": "In de overlijdensakte van haar zoon staat zij als Pieternella Everstijn.\n\nVolgens Wouter van Zeeland (1998): gedoopt in 's-Gravenzande op 19 februari 1754, overleden in Den Haag op 3 november 1834. Dochter van Cornelis Eversteijn en Maria Pieterse Vermeulen.",
+   "notitie": "In de overlijdensakte van haar zoon staat zij als Pieternella Everstijn.\n\nVolgens Wouter van Zeeland (1998): gedoopt in 's-Gravenzande op 19 februari 1754, overleden in Den Haag op 3 november 1834. Dochter van Cornelis Eversteijn en Maria Pieterse Vermeulen.\n\nVolgens de kwartierstaat van Wouter van Zeeland is zij overleden op 3 november 1834 om half drie 's middags, in het huis Wijk H 293, nu Doubletstraat 18-20 in Den Haag. Over haar geboorteplaats is hij niet eenduidig: het gezinsblad noemt 's-Gravenzande, de kwartierlijst van 1988 Monster.",
    "bronnen": [
     {
      "soort": "akte",
@@ -1675,6 +1759,10 @@ window.STAMBOOM = {
     {
      "soort": "publicatie",
      "tekst": "W. van Zeeland, \"Genealogie Van Zeeland, Den Bosch-Den Haag\", ingezonden bij Gens Haga, 8 juli 1998 (kopie via Aldo van Zeeland, december 2026; Gens Haga staat bij het CBG in Den Haag)"
+    },
+    {
+     "soort": "publicatie",
+     "tekst": "Kwartierlijst Van Zeeland 's-Gravenhage, samengesteld door W. van Zeeland, uitgave 8 november 1988, met hoofdkwartierstaat en gezinsbladen uit 1974 (scans via de familie, december 2026)"
     }
    ],
    "geb": "ged. 19-02-1754",
@@ -1842,7 +1930,7 @@ window.STAMBOOM = {
      "plaats": "Den Haag"
     }
    ],
-   "notitie": "Volgens twee online stambomen is hij in notariële akten te volgen. Op 12 juni 1739 gaven hij en zijn zus Elisabeth volmacht om land in Lexmond te verkopen, geërfd van Joost de Weijer. Hun ouders Gerrit van Zeeland en Emmigje de Weijer staan ook in die akte (notarieel archief Den Haag, inv. nr. 3040, akte 27).\n\nIn 1749 huurde hij 22 morgen weiland onder Rijswijk en verhuisde hij van Voorburg naar Den Haag. Daar had hij een huis met een stal voor veertien beesten. Als doodsoorzaak staat er borstziekte.\n\nDe akten zelf moeten nog worden bekeken.\n\nVolgens Wouter van Zeeland (1998): veehouder, burger van Den Haag op 30 juni 1750, overleden op 24 november 1759 aan borstziekte en op 30 november begraven in Den Haag. In 1749 huurde hij weiland in de Noordpolder bij Rijswijk, aan de Hoefkade, en verhuisde hij van Voorburg naar Den Haag. Op 14 maart 1749 kocht hij een huis met een stal voor veertien koeien aan de zuidkant van de Harderinnestraat (Het Zand). Een koopman gaf hem 83 gulden terug voor een koe die aan een besmettelijke ziekte was gestorven. Hij en Grietje kregen tien kinderen.",
+   "notitie": "Volgens twee online stambomen is hij in notariële akten te volgen. Op 12 juni 1739 gaven hij en zijn zus Elisabeth volmacht om land in Lexmond te verkopen, geërfd van Joost de Weijer. Hun ouders Gerrit van Zeeland en Emmigje de Weijer staan ook in die akte (notarieel archief Den Haag, inv. nr. 3040, akte 27).\n\nIn 1749 huurde hij 22 morgen weiland onder Rijswijk en verhuisde hij van Voorburg naar Den Haag. Daar had hij een huis met een stal voor veertien beesten. Als doodsoorzaak staat er borstziekte.\n\nDe akten zelf moeten nog worden bekeken.\n\nVolgens Wouter van Zeeland (1998): veehouder, burger van Den Haag op 30 juni 1750, overleden op 24 november 1759 aan borstziekte en op 30 november begraven in Den Haag. In 1749 huurde hij weiland in de Noordpolder bij Rijswijk, aan de Hoefkade, en verhuisde hij van Voorburg naar Den Haag. Op 14 maart 1749 kocht hij een huis met een stal voor veertien koeien aan de zuidkant van de Harderinnestraat (Het Zand). Een koopman gaf hem 83 gulden terug voor een koe die aan een besmettelijke ziekte was gestorven. Hij en Grietje kregen tien kinderen.\n\nVolgens de kwartierlijst van Wouter van Zeeland bezat Lammert een boerderij aan Het Zandt. Hij is begraven in Den Haag op 30 november 1759, oud 59 jaar, dus geboren rond 1700; op het gezinsblad staat als doodsoorzaak borstziekte, waarvoor drie gulden impost is betaald. Hij trouwde op 17 mei 1728 op het stadhuis in Den Haag (ondertrouw 2 mei), met als getuigen Clasina Hamel en Catharina van Beukeringh; het kerkelijk huwelijk was in de kerk aan de Oude Molstraat. Op het gezinsblad staan tien kinderen, allemaal geboren in Voorburg: Geertruij (1729), Cornelis (1730), Willemijntje (1732), Willemijntje (1734), Martinus (1736), Gerrit (1738), Joanna (1740), Leena (1742), Claes (1744) en Claes (1747), de laatste de voorvader.",
    "bronnen": [
     {
      "soort": "stamboom",
@@ -1857,6 +1945,10 @@ window.STAMBOOM = {
     {
      "soort": "publicatie",
      "tekst": "W. van Zeeland, \"Genealogie Van Zeeland, Den Bosch-Den Haag\", ingezonden bij Gens Haga, 8 juli 1998 (kopie via Aldo van Zeeland, december 2026; Gens Haga staat bij het CBG in Den Haag)"
+    },
+    {
+     "soort": "publicatie",
+     "tekst": "Kwartierlijst Van Zeeland 's-Gravenhage, samengesteld door W. van Zeeland, uitgave 8 november 1988, met hoofdkwartierstaat en gezinsbladen uit 1974 (scans via de familie, december 2026)"
     }
    ]
   },
@@ -1878,10 +1970,14 @@ window.STAMBOOM = {
     {
      "soort": "publicatie",
      "tekst": "W. van Zeeland, \"Genealogie Van Zeeland, Den Bosch-Den Haag\", ingezonden bij Gens Haga, 8 juli 1998 (kopie via Aldo van Zeeland, december 2026; Gens Haga staat bij het CBG in Den Haag)"
+    },
+    {
+     "soort": "publicatie",
+     "tekst": "Kwartierlijst Van Zeeland 's-Gravenhage, samengesteld door W. van Zeeland, uitgave 8 november 1988, met hoofdkwartierstaat en gezinsbladen uit 1974 (scans via de familie, december 2026)"
     }
    ],
    "gebplaats": "Loosduinen",
-   "notitie": "Volgens Wouter van Zeeland (1998): gedoopt in Loosduinen op 16 juni 1705, overleden op 10 februari 1771 aan koortsen en op 16 februari begraven in Den Haag, 68 jaar oud. Dochter van Maerten van der Klugt en Geertrui Hubers van Tetteroo."
+   "notitie": "Volgens Wouter van Zeeland (1998): gedoopt in Loosduinen op 16 juni 1705, overleden op 10 februari 1771 aan koortsen en op 16 februari begraven in Den Haag, 68 jaar oud. Dochter van Maerten van der Klugt en Geertrui Hubers van Tetteroo.\n\nVolgens de kwartierstaat van Wouter van Zeeland is Grietje begraven in Den Haag op 16 februari 1771, oud 68 en een half jaar, overleden aan koortsen."
   },
   {
    "id": "k768",
@@ -1901,7 +1997,7 @@ window.STAMBOOM = {
      "plaats": "Rijswijk"
     }
    ],
-   "notitie": "Zou eerst op 21 mei 1685 in Nieuwkuijk (Brabant) zijn getrouwd met Jenneke Daniels Pullen. De trouw- en doopboeken van Nieuwkuijk en omgeving zijn de plek om verder te zoeken. Een tweede stamboom noemt ook Den Bosch als woonplaats.\n\nDat Emmeke zijn vrouw was en hun kinderen erfden van haar oom Joost de Weijer, staat volgens die stamboom in een akte van notaris Tukker in Vianen, 17 mei 1723 (inv. nr. 7838). De akte zelf moet nog worden bekeken.\n\nVolgens Wouter van Zeeland (1998): geboren ca. 1662, hovenier in Voorburg (1733), overleden in Den Haag op 11 januari 1742, 80 jaar oud. Hij trouwde op 26 oktober 1704 katholiek in Rijswijk (ondertrouw 24 oktober) met Emmeke Cornelis de Weijer, allebei wonend in Den Bosch. Opvallend: in die akte staat hij als jongeman, dus ongetrouwd. Dat maakt het minder waarschijnlijk dat hij dezelfde is als de Gerard Dirksz van Zeeland, ruiter in garnizoen in Den Bosch, die op 21 mei 1685 in Nieuwkuijk trouwde met Jenneke Daniels Pullen. Wouter noemde dat zelf een aanname zonder bewijs, en Aldo van Zeeland heeft het ook nooit kunnen bewijzen. Gerrit Dircks is de oudste voorvader die met archiefstukken vaststaat.",
+   "notitie": "Zou eerst op 21 mei 1685 in Nieuwkuijk (Brabant) zijn getrouwd met Jenneke Daniels Pullen. De trouw- en doopboeken van Nieuwkuijk en omgeving zijn de plek om verder te zoeken. Een tweede stamboom noemt ook Den Bosch als woonplaats.\n\nDat Emmeke zijn vrouw was en hun kinderen erfden van haar oom Joost de Weijer, staat volgens die stamboom in een akte van notaris Tukker in Vianen, 17 mei 1723 (inv. nr. 7838). De akte zelf moet nog worden bekeken.\n\nVolgens Wouter van Zeeland (1998): geboren ca. 1662, hovenier in Voorburg (1733), overleden in Den Haag op 11 januari 1742, 80 jaar oud. Hij trouwde op 26 oktober 1704 katholiek in Rijswijk (ondertrouw 24 oktober) met Emmeke Cornelis de Weijer, allebei wonend in Den Bosch. Opvallend: in die akte staat hij als jongeman, dus ongetrouwd. Dat maakt het minder waarschijnlijk dat hij dezelfde is als de Gerard Dirksz van Zeeland, ruiter in garnizoen in Den Bosch, die op 21 mei 1685 in Nieuwkuijk trouwde met Jenneke Daniels Pullen. Wouter noemde dat zelf een aanname zonder bewijs, en Aldo van Zeeland heeft het ook nooit kunnen bewijzen. Gerrit Dircks is de oudste voorvader die met archiefstukken vaststaat.\n\nIn zijn kwartierlijst van 1988 schreef Wouter van Zeeland het stelliger dan tien jaar later: Geerart Dirksx van Zeelant zou waarschijnlijk uit Boxtel-Gemonde komen, ruiter in Staatse dienst zijn geweest in het garnizoen van Den Bosch, en met attestatie uit Boxtel zijn vertrokken op of na 16 november 1703. Hij zou twee keer getrouwd zijn: eerst op 21 mei 1685 in Nieuwkuijk met Jenneke Danielsse Pullen, later met Emmerije Cornelisse. In 1998 noemde hij dat verband zelf een aanname zonder bewijs.",
    "bronnen": [
     {
      "soort": "stamboom",
@@ -1916,6 +2012,10 @@ window.STAMBOOM = {
     {
      "soort": "publicatie",
      "tekst": "W. van Zeeland, \"Genealogie Van Zeeland, Den Bosch-Den Haag\", ingezonden bij Gens Haga, 8 juli 1998 (kopie via Aldo van Zeeland, december 2026; Gens Haga staat bij het CBG in Den Haag)"
+    },
+    {
+     "soort": "publicatie",
+     "tekst": "Kwartierlijst Van Zeeland 's-Gravenhage, samengesteld door W. van Zeeland, uitgave 8 november 1988, met hoofdkwartierstaat en gezinsbladen uit 1974 (scans via de familie, december 2026)"
     }
    ]
   },
@@ -1982,7 +2082,7 @@ window.STAMBOOM = {
      "partner": "k1537"
     }
    ],
-   "notitie": "Hier stoppen beide online stambomen. Volgens de familie bestaat er een kwartierstaat die doorloopt tot een Diederik van Seeland, rond 1300 in Brabant. Alles hierboven is een mogelijke lijn die nog bewezen moet worden.\n\nWouter van Zeeland (1998) schreef dat Gerrit Dircks misschien een zoon is van Dirk van Zeeland en Jenneke Janse: die ouders komen uit het boek van B.W. van Schijndel, \"Une Généalogie brabançonne: Les van Zeeland 1230-1965\" (1967), blz. 79, noot 21, en horen eigenlijk bij de Gerard Dirksz die in 1685 in Nieuwkuijk trouwde. Of dat dezelfde man is, is niet bewezen. Een DNA-onderzoek uit 2016 van Aldo van Zeeland met Brabantse Van Zeelanden liet geen verwantschap zien tussen de Haagse en de Brabantse tak. De hele Brabantse lijn hierboven is dus onzeker.",
+   "notitie": "Hier stoppen beide online stambomen. Volgens de familie bestaat er een kwartierstaat die doorloopt tot een Diederik van Seeland, rond 1300 in Brabant. Alles hierboven is een mogelijke lijn die nog bewezen moet worden.\n\nWouter van Zeeland (1998) schreef dat Gerrit Dircks misschien een zoon is van Dirk van Zeeland en Jenneke Janse: die ouders komen uit het boek van B.W. van Schijndel, \"Une Généalogie brabançonne: Les van Zeeland 1230-1965\" (1967), blz. 79, noot 21, en horen eigenlijk bij de Gerard Dirksz die in 1685 in Nieuwkuijk trouwde. Of dat dezelfde man is, is niet bewezen. Een DNA-onderzoek uit 2016 van Aldo van Zeeland met Brabantse Van Zeelanden liet geen verwantschap zien tussen de Haagse en de Brabantse tak. De hele Brabantse lijn hierboven is dus onzeker.\n\nDe kwartierlijst van Wouter van Zeeland uit 1988 loopt door tot in de dertiende eeuw, maar via Boxtel-Gemonde en niet via Gemert. Zijn lijn gaat van Dirk van Zeeland en Jenneke Janse terug via Jan Lambrechts van Zeeland (Boxtel-Gemonde, overleden voor oktober 1674), Lambert Jan Lamberts, Jan Lamberts, Lambert Jan Dirckx (cijnsman van de hertog van Brabant), Jan (1533), Dirk (parochie Gemonde), Jan (landgoed \"Den Fijenhof\" aan de Smijsstraete, overleden in of voor 1522), Dirk (huis te Oirschot, overleden voor 1485, getrouwd met Adelheid van Best), Geert (boerderij \"De Scadewycsche Hoeve\", 1433), Jan (1388, Herlaergestel), Geert (Vught 1374, Schijndel \"Doevendonc\" 1387), Wouter (cijnsman te Gemonde 1387-1426), Jan Gerardsz (geboren rond 1265, bezat twee huizen en een molen in de Vughtsestraat in Den Bosch, 1315) tot Gerard van Zelant, geboren rond 1230 in Ravenstein en overleden rond 1300, die in de Meierij van Den Bosch bekendstond als Zelandere en tussen 1259 en 1263 borg was voor de abdij van Saint-Trond. Wouter ontleende die generaties aan B.W. van Schijndel, \"Les van Zeeland, une généalogie brabançonne 1230-1965\" (Brussel 1965). Dit is dus de kwartierstaat waarover in de familie werd verteld. Let op: het is een andere Brabantse lijn dan die van de online stambomen hierboven, die via Gemert loopt, en het DNA-onderzoek van Aldo van Zeeland uit 2016 liet juist geen verwantschap zien tussen de Haagse en de Brabantse Van Zeelanden. Beide lijnen blijven dus onzeker.",
    "bronnen": [
     {
      "soort": "stamboom",
@@ -1997,6 +2097,10 @@ window.STAMBOOM = {
     {
      "soort": "publicatie",
      "tekst": "W. van Zeeland, \"Genealogie Van Zeeland, Den Bosch-Den Haag\", ingezonden bij Gens Haga, 8 juli 1998 (kopie via Aldo van Zeeland, december 2026; Gens Haga staat bij het CBG in Den Haag)"
+    },
+    {
+     "soort": "publicatie",
+     "tekst": "Kwartierlijst Van Zeeland 's-Gravenhage, samengesteld door W. van Zeeland, uitgave 8 november 1988, met hoofdkwartierstaat en gezinsbladen uit 1974 (scans via de familie, december 2026)"
     }
    ]
   },
@@ -2033,8 +2137,14 @@ window.STAMBOOM = {
    "geslacht": "m",
    "schakel": "Ontbrekende schakel, ca. 1600-1640",
    "vader": "k6144",
-   "notitie": "Hier ontbreekt minstens een generatie. Er is geen bron die Dirck van Zeeland, de vader van Gerrit (1662), verbindt met de familie in Gemert.\n\nEr is ook een andere mogelijkheid: de familie Van (Op)Zeeland in Vlijmen, Drunen en Nieuwkuijk. Dat past beter bij het huwelijk dat Gerrit in 1685 in Nieuwkuijk zou hebben gesloten. Ook die lijn wordt in online stambomen teruggevoerd op Gerard van Zeeland, ca. 1230.\n\nUit te zoeken: de doop van Gerrit rond 1662 en het huwelijk van Dirck met Jenneke Jansen.",
-   "onzeker": true
+   "notitie": "Hier ontbreekt minstens een generatie. Er is geen bron die Dirck van Zeeland, de vader van Gerrit (1662), verbindt met de familie in Gemert.\n\nEr is ook een andere mogelijkheid: de familie Van (Op)Zeeland in Vlijmen, Drunen en Nieuwkuijk. Dat past beter bij het huwelijk dat Gerrit in 1685 in Nieuwkuijk zou hebben gesloten. Ook die lijn wordt in online stambomen teruggevoerd op Gerard van Zeeland, ca. 1230.\n\nUit te zoeken: de doop van Gerrit rond 1662 en het huwelijk van Dirck met Jenneke Jansen.\n\nWouter van Zeeland noemt op deze plaats Jan Lambrechts van Zeeland, wonend in Boxtel-Gemonde, overleden voor oktober 1674, getrouwd met Berentjne N. Bewijs voor de aansluiting op Gerrit Dircks is er niet.",
+   "onzeker": true,
+   "bronnen": [
+    {
+     "soort": "publicatie",
+     "tekst": "Kwartierlijst Van Zeeland 's-Gravenhage, samengesteld door W. van Zeeland, uitgave 8 november 1988, met hoofdkwartierstaat en gezinsbladen uit 1974 (scans via de familie, december 2026)"
+    }
+   ]
   },
   {
    "id": "k6144",
@@ -4013,6 +4123,30 @@ window.STAMBOOM = {
      "soort": "stamboom",
      "tekst": "Stamboom Wim en Annelies de Leede",
      "url": "https://www.genealogieonline.nl/en/stamboom-de-leede/I14613.php"
+    }
+   ]
+  },
+  {
+   "id": "k102",
+   "voornamen": "Johannes",
+   "achternaam": "van Dorp",
+   "geslacht": "m",
+   "geb": "11-06-1786",
+   "gebplaats": "Rijswijk",
+   "ovl": "24-06-1860",
+   "ovlplaats": "Hazerswoude",
+   "huwelijken": [
+    {
+     "partner": "k103",
+     "datum": "26-10-1810",
+     "plaats": "Zegwaard"
+    }
+   ],
+   "notitie": "De index van de trouwakte van zijn dochter Leentje noemde alleen haar moeder. Wouter van Zeeland noemt hem wel: Johannes van Dorp, getrouwd in Zegwaard op 26 oktober 1810.",
+   "bronnen": [
+    {
+     "soort": "publicatie",
+     "tekst": "Kwartierlijst Van Zeeland 's-Gravenhage, samengesteld door W. van Zeeland, uitgave 8 november 1988, met hoofdkwartierstaat en gezinsbladen uit 1974 (scans via de familie, december 2026)"
     }
    ]
   }
