@@ -348,6 +348,37 @@ window.VERHALEN = [{
     ['Louwman Museum: rijden op houtgas in de bezetting', 'https://louwmanmuseum.nl/?p=458']
   ]
 }, {
+  id: 'ton-verzet',
+  titel: 'Stenguns in de kinderwagen',
+  ondertitel: 'Antonius van Zeeland bij de Tweede Compagnie in Den Haag',
+  personen: [],
+  delen: [
+    { tekst: [
+      'Niet alle Van Zeelands in dit archief zijn directe voorouders. Deze tak loopt via dezelfde stamvader, Gerrit Dircks van Zeeland (1662-1742), maar splitst zich daarna af. Het verhaal komt van Aldo van Zeeland, die zijn eigen tak uitzoekt, en hij gaf toestemming om het hier op te schrijven.'
+    ] },
+    { kop: 'De Tweede Compagnie', tekst: [
+      'Antonius van Zeeland, een oudoom van Aldo, zat in de oorlog in het verzet in Den Haag. Hij was lid van de tweede compagnie van de Binnenlandse Strijdkrachten en deed daar overvallen en sabotageacties.',
+      'In zijn kelder lagen stenguns. Hij vervoerde ze door de stad in een kinderwagen met een dubbele bodem, met een baby bovenop. Aldo heeft nog mailcontact met die baby, inmiddels 83 jaar oud.',
+      'Over de Tweede Compagnie is een boek verschenen, "Op zoek naar de Tweede Compagnie" van Wim Mertens, waarin Antonius wordt genoemd. Zelf emigreerde hij na de oorlog. Zijn dochter stuurde Aldo een in memoriam; zo kwam het verhaal boven water.'
+    ] },
+    { kop: 'Wat niet werd doorverteld', tekst: [
+      'Het opvallendste eraan is dat niemand in Nederland het wist. Het verzetsverhaal is binnen de familie nooit doorgegeven. Aldo vond het pas toen hij het van de kant van de ge&euml;migreerde tak terugkreeg.',
+      'Dat is in ons eigen archief niet anders. Dat [[k12|Hendricus]] mensen over de IJssel smokkelde tussen de postzakken, is maar net blijven hangen. Wat er verder in de oorlog is gebeurd in beide families, is grotendeels met de verteller meegegaan.',
+      'Aldo\'s eigen grootouders hadden korte tijd een onderduikster in huis. Hij probeert al jaren te achterhalen wie zij was.'
+    ] },
+    { kop: 'Wat zeker is en wat niet', lijst: [
+      '<b>Van Aldo van Zeeland, december 2026:</b> het lidmaatschap van de tweede compagnie, de overvallen en sabotage, de stenguns, de kinderwagen en het contact met de nakomelingen.',
+      '<b>Te controleren:</b> het boek van Wim Mertens, waarin Antonius genoemd zou worden.',
+      '<b>Niet uitgezocht:</b> hoe deze tak precies aftakt van de onze na Gerrit Dircks.'
+    ] }
+  ],
+  bronnen: [
+    ['Aldo van Zeeland, per mail, 23 december 2026', ''],
+    ['Wim Mertens, "Op zoek naar de Tweede Compagnie", 2014 (2e druk 2018, ISBN 978-94-6342-0174)', ''],
+    ['Nationaal Archief: archieven van de Ordedienst en de Binnenlandse Strijdkrachten', 'https://nationaalarchief.nl/onderzoeken/archief/2.13.137']
+  ],
+  tijdlijn: []
+}, {
   id: 'martha-oorlog',
   titel: 'Etensbakjes uitschrapen',
   ondertitel: 'Martha Ivens als kind in oorlogstijd in Rotterdam',

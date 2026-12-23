@@ -1,7 +1,7 @@
 // Openbare gegevens: alleen mensen die zijn overleden of ruim 100 jaar geleden zijn geboren.
 // De rest staat hier als "afgeschermd". Hun namen komen uit het privébestand, dat nooit in deze repo hoort.
 window.STAMBOOM = {
- "uitgave": "2026-12-23 17:22",
+ "uitgave": "2026-12-23 17:25",
  "start": "k1",
  "personen": [
   {
@@ -2456,8 +2456,14 @@ window.STAMBOOM = {
      "soort": "akte",
      "tekst": "Gezinskaart Den Haag (ouders), vanaf 1913",
      "url": "https://www.openarchieven.nl/hga:A420F302-33F3-460C-BA19-ED50C6640477"
+    },
+    {
+     "soort": "publicatie",
+     "tekst": "Kwartierlijst Van Zeeland 's-Gravenhage, samengesteld door W. van Zeeland, uitgave 8 november 1988, met hoofdkwartierstaat en gezinsbladen uit 1974 (scans via de familie, december 2026)"
     }
-   ]
+   ],
+   "ovl": "18-06-1983",
+   "notitie": "Volgens het gezinsblad van Wouter van Zeeland: overleden op 18 juni 1983, getrouwd met Dirk Bronstijn."
   },
   {
    "id": "b12b",
@@ -2473,8 +2479,15 @@ window.STAMBOOM = {
      "soort": "akte",
      "tekst": "Gezinskaart Den Haag (ouders), vanaf 1913",
      "url": "https://www.openarchieven.nl/hga:A420F302-33F3-460C-BA19-ED50C6640477"
+    },
+    {
+     "soort": "publicatie",
+     "tekst": "Kwartierlijst Van Zeeland 's-Gravenhage, samengesteld door W. van Zeeland, uitgave 8 november 1988, met hoofdkwartierstaat en gezinsbladen uit 1974 (scans via de familie, december 2026)"
     }
-   ]
+   ],
+   "ovl": "17-03-1921",
+   "ovlplaats": "Den Haag",
+   "notitie": "Volgens het gezinsblad van Wouter van Zeeland: overleden in Den Haag op 17 maart 1921, 21 jaar oud."
   },
   {
    "id": "b12c",
@@ -2490,8 +2503,13 @@ window.STAMBOOM = {
      "soort": "akte",
      "tekst": "Gezinskaart Den Haag (ouders), vanaf 1913",
      "url": "https://www.openarchieven.nl/hga:A420F302-33F3-460C-BA19-ED50C6640477"
+    },
+    {
+     "soort": "publicatie",
+     "tekst": "Kwartierlijst Van Zeeland 's-Gravenhage, samengesteld door W. van Zeeland, uitgave 8 november 1988, met hoofdkwartierstaat en gezinsbladen uit 1974 (scans via de familie, december 2026)"
     }
-   ]
+   ],
+   "notitie": "Volgens het gezinsblad van Wouter van Zeeland: getrouwd op 14 maart 1928 met H. A. Uding."
   },
   {
    "id": "b12d",
@@ -2507,8 +2525,14 @@ window.STAMBOOM = {
      "soort": "akte",
      "tekst": "Gezinskaart Den Haag (ouders), vanaf 1913",
      "url": "https://www.openarchieven.nl/hga:A420F302-33F3-460C-BA19-ED50C6640477"
+    },
+    {
+     "soort": "publicatie",
+     "tekst": "Kwartierlijst Van Zeeland 's-Gravenhage, samengesteld door W. van Zeeland, uitgave 8 november 1988, met hoofdkwartierstaat en gezinsbladen uit 1974 (scans via de familie, december 2026)"
     }
-   ]
+   ],
+   "ovl": "1974",
+   "notitie": "Volgens het gezinsblad van Wouter van Zeeland: overleden in 1974, getrouwd op 27 februari 1929 met Dirkje Pronk (geboren in Scheveningen op 6 oktober 1905), dochter van Wouter Pronk en Jobje Roeleveld. Hun zoon Wouter van Zeeland (geboren in Den Haag op 16 februari 1933) stelde de kwartierstaat samen. Over de sterfdatum spreken zijn eigen stukken elkaar tegen: de hoofdstaat noemt 17 september 1974, het gezinsblad en de kwartierlijst 17 juli 1974."
   },
   {
    "id": "b31",
