@@ -318,14 +318,13 @@ window.VERHALEN = [{
       'Een auto met post had zo\'n vergunning. Daardoor kon Hendricus over de rivier, waar bijna niemand anders meer langs kwam. Volgens de familie heeft hij zo meerdere mensen over de IJssel gesmokkeld, verstopt in of tussen de postzakken. Als hij was betrapt, had dat hem en zijn passagiers het leven kunnen kosten. En thuis in Den Haag wachtte een groot gezin.',
       'Wie die mensen waren, en waarom ze over de IJssel moesten, weten we niet. Het kunnen onderduikers zijn geweest, mannen die aan de Arbeitseinsatz wilden ontkomen, of mensen die naar familie wilden. Bij welke brug hij reed, Zutphen, Deventer, Zwolle of Kampen, is ook nog onbekend.'
     ] },
-    { kop: 'Een lintje', tekst: [
-      'Volgens de familie werkte Hendricus lang en trouw voor dezelfde werkgever, en is hij daarvoor geridderd in de Orde van Oranje-Nassau. Of het echt een ridderorde was, of een eremedaille die aan die orde verbonden is en vaak voor lange, trouwe dienst werd gegeven, moet nog worden nagekeken.',
-      'Hij overleed [[#h1954|in 1954]] in Den Haag, 57 jaar oud.'
+    { kop: 'Na de oorlog', tekst: [
+      'Hendricus overleed [[#h1954|in 1954]] in Den Haag, 57 jaar oud. Zijn zoon [[k6|Barend]] kreeg later wel een lintje: hij werd geridderd in de Orde van Oranje-Nassau, voor lange en trouwe dienst bij dezelfde werkgever. Van die receptie is nog een heel receptieboek bewaard.'
     ] },
     { kop: 'Wat zeker is en wat niet', lijst: [
       '<b>Zeker, uit akten:</b> zijn geboorte, zijn huwelijk met Goo, zijn beroep van brievenbesteller en zijn overlijden.',
-      '<b>Uit de familie:</b> de postzakken, de houtgasauto, de mensen die hij over de IJssel smokkelde en het lintje.',
-      '<b>Nog uit te zoeken:</b> over welke brug hij reed, wie hij hielp, en welke onderscheiding hij kreeg en wanneer.',
+      '<b>Uit de familie:</b> de postzakken, de houtgasauto en de mensen die hij over de IJssel smokkelde.',
+      '<b>Nog uit te zoeken:</b> over welke brug hij reed en wie hij hielp.',
       '<b>Algemeen beeld:</b> wat er staat over houtgasauto\'s en de controles bij de IJssel, gaat over die tijd in het algemeen, niet over Hendricus zelf.'
     ] }
   ],

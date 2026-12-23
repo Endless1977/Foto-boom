@@ -18,6 +18,7 @@ window.WISTJEDAT = [
   { tekst: 'Judocus Ivens, schipper in Graauw, trouwde drie keer. Pas met zijn derde vrouw kreeg hij Petrus Josephus.', personen: ['k28'], verhaal: 'ivens-graauw' },
   { tekst: 'Petrus Ivens had waarschijnlijk een zus die begijn werd: een vrome vrouw die alleen bleef, zonder eeuwige geloften.', personen: ['b281'], verhaal: 'ivens-graauw' },
   { tekst: 'Barend van Zeeland was het zesde van twaalf kinderen.', personen: ['k6'] },
+  { tekst: 'Opa Barend van Zeeland is geridderd in de Orde van Oranje-Nassau, voor lange en trouwe dienst. Van de receptie is nog een heel receptieboek bewaard.', personen: ['k6'] },
   { tekst: 'Overgrootvader Hendricus van Zeeland was postbode. In de oorlog reed hij met een houtgasauto postzakken over de IJssel, en smokkelde hij soms mensen mee tussen de zakken.', personen: ['k12'], verhaal: 'hendricus-ijssel' },
   { tekst: 'De oudste Zuijdervliet die we kennen, Jacob, werd rond 1630 geboren in Hazerswoude.', personen: ['k2048'], verhaal: 'schippers-zuijdervliet' },
   { tekst: 'In de oorlog mocht Martha Ivens de etensbakjes van Duitse soldaten uitschrapen. Ze zaten in een werkplaatsje in haar straat, de Wolphaertstraat in Rotterdam; één heette Heinz.', personen: ['k7'], verhaal: 'martha-oorlog' },

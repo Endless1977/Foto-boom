@@ -1,7 +1,7 @@
 // Openbare gegevens: alleen mensen die zijn overleden of ruim 100 jaar geleden zijn geboren.
 // De rest staat hier als "afgeschermd". Hun namen komen uit het privébestand, dat nooit in deze repo hoort.
 window.STAMBOOM = {
- "uitgave": "2026-12-23 13:09",
+ "uitgave": "2026-12-23 13:11",
  "start": "k1",
  "personen": [
   {
@@ -42,7 +42,7 @@ window.STAMBOOM = {
      "plaats": "Den Haag"
     }
    ],
-   "notitie": "Begraven in Ugchelen, samen met zijn vrouw. De plaats van overlijden is nog niet bekend. In het trouwboekje van zijn ouders staat hij als zesde van twaalf kinderen. De geboortedatum staat ook op hun gezinskaart.",
+   "notitie": "Begraven in Ugchelen, samen met zijn vrouw. De plaats van overlijden is nog niet bekend. In het trouwboekje van zijn ouders staat hij als zesde van twaalf kinderen. De geboortedatum staat ook op hun gezinskaart.\n\nBarend is geridderd in de Orde van Oranje-Nassau, voor lange en trouwe dienst bij dezelfde werkgever. Van de receptie is nog een heel receptieboek bewaard gebleven; dat heeft Joris. Wanneer het was, bij welke werkgever, en of het een ridderorde was of een eremedaille die aan die orde verbonden is, staat vast in dat boek.",
    "bronnen": [
     {
      "soort": "akte",
@@ -116,7 +116,7 @@ window.STAMBOOM = {
      "plaats": "Den Haag"
     }
    ],
-   "notitie": "In de familie werd 56 jaar als leeftijd genoemd; de overlijdensakte zegt 57. Aktes spellen Hendricus en Hendrikus door elkaar.\n\nMet zijn vrouw Goo en hun kinderen woonde hij in de Van Vlotenstraat 60 in Den Haag (doorgegeven door de familie).\n\nVerteld door zijn achterkleinzoon: in de oorlog bracht en haalde hij als postman postzakken over de IJssel, met een auto die was omgebouwd tot houtgasauto. Bij de IJssel controleerden de Duitsers streng. Toch smokkelde hij meerdere mensen over de rivier, verstopt in of naast de postzakken. Voor wie hij precies reed en over welke brug, is nog niet bekend.\n\nVolgens de familie is hij geridderd in de Orde van Oranje-Nassau, voor lange en trouwe dienst bij dezelfde werkgever. Of het om een ridderorde ging of om een eremedaille die aan die orde verbonden is, moet nog worden nagekeken. (Eerder stond dit verhaal bij zijn zoon Barend; Joris verbeterde dat op 23 december 2026.)",
+   "notitie": "In de familie werd 56 jaar als leeftijd genoemd; de overlijdensakte zegt 57. Aktes spellen Hendricus en Hendrikus door elkaar.\n\nMet zijn vrouw Goo en hun kinderen woonde hij in de Van Vlotenstraat 60 in Den Haag (doorgegeven door de familie).\n\nVerteld door zijn achterkleinzoon: in de oorlog bracht en haalde hij als postman postzakken over de IJssel, met een auto die was omgebouwd tot houtgasauto. Bij de IJssel controleerden de Duitsers streng. Toch smokkelde hij meerdere mensen over de rivier, verstopt in of naast de postzakken. Voor wie hij precies reed en over welke brug, is nog niet bekend. (Eerder stond dit verhaal bij zijn zoon Barend; Joris verbeterde dat op 23 december 2026.)",
    "bronnen": [
     {
      "soort": "akte",
