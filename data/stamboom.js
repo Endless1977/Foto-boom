@@ -1,7 +1,7 @@
 // Openbare gegevens: alleen mensen die zijn overleden of ruim 100 jaar geleden zijn geboren.
 // De rest staat hier als "afgeschermd". Hun namen komen uit het privébestand, dat nooit in deze repo hoort.
 window.STAMBOOM = {
- "uitgave": "2026-12-23 17:25",
+ "uitgave": "2026-12-23 17:54",
  "start": "k1",
  "personen": [
   {
@@ -2643,7 +2643,7 @@ window.STAMBOOM = {
    "gebplaats": "Berkel en Rodenrijs",
    "ovl": "25-03-2016",
    "ovlplaats": "Venlo",
-   "notitie": "Oma van Joris. Haar geboorteakte staat nog niet in Open Archieven. Volgens het Gemeentearchief Venlo staat er een foto op haar bidprentje.\n\nHaar ouders zijn nog niet bewezen. Wat hier achter haar staat, is een vermoeden. In 1922 woonden er in Berkel veel gezinnen Van den Bulk. Eén echtpaar past goed bij haar namen: Jacobus Cornelis van den Bulk en Maria Bes. Zij trouwden daar op 4 juli 1919, kregen in oktober 1920 een zoon, en de moeder van Maria heette Jacoba. In de familie wordt verteld dat haar moeder waarschijnlijk Maria heette. Dat zijn aanwijzingen en geen bewijs. Haar geboorteakte uit 1922 kan het uitwijzen.\n\nDe proefdruk van haar gedachtenisprentje noemt 26 maart 2016 als dag van overlijden, het Venlose archief 25 maart. Op 31 maart 2016 nam de familie afscheid in Venlo-Blerick.",
+   "notitie": "Oma van Joris. Haar geboorteakte staat nog niet in Open Archieven. Volgens het Gemeentearchief Venlo staat er een foto op haar bidprentje.\n\nOver de sterfdatum is er twijfel: de index van het Gemeentearchief Venlo geeft 25 maart 2016, maar op het gedachtenisprentje zelf staat 26 maart 2016. Het afscheid was op 31 maart 2016 in 't Raodhoes in Venlo-Blerick, daarna is zij in stilte gecremeerd. Op het prentje heet zij Co Zuijdervliet-van den Bulk, echtgenote van Toon Zuijdervliet.\n\nHaar ouders zijn nog niet bewezen. Wat hier achter haar staat, is een vermoeden. In 1922 woonden er in Berkel veel gezinnen Van den Bulk. Eén echtpaar past goed bij haar namen: Jacobus Cornelis van den Bulk en Maria Bes. Zij trouwden daar op 4 juli 1919, kregen in oktober 1920 een zoon, en de moeder van Maria heette Jacoba. In de familie wordt verteld dat haar moeder waarschijnlijk Maria heette. Dat zijn aanwijzingen en geen bewijs. Haar geboorteakte uit 1922 kan het uitwijzen.\n\nDe proefdruk van haar gedachtenisprentje noemt 26 maart 2016 als dag van overlijden, het Venlose archief 25 maart. Op 31 maart 2016 nam de familie afscheid in Venlo-Blerick.",
    "bronnen": [
     {
      "soort": "familie",
