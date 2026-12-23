@@ -1,7 +1,7 @@
 // Openbare gegevens: alleen mensen die zijn overleden of ruim 100 jaar geleden zijn geboren.
 // De rest staat hier als "afgeschermd". Hun namen komen uit het privébestand, dat nooit in deze repo hoort.
 window.STAMBOOM = {
- "uitgave": "2026-12-23 16:39",
+ "uitgave": "2026-12-23 17:08",
  "start": "k1",
  "personen": [
   {
@@ -2412,7 +2412,7 @@ window.STAMBOOM = {
    "ovlplaats": "Hengelo",
    "vader": "k6",
    "moeder": "k7",
-   "notitie": "Zijn as is op 5 januari 2021 bijgezet in het graf van zijn ouders in Ugchelen.",
+   "notitie": "Zijn as is op 5 januari 2021 bijgezet in het graf van zijn ouders in Ugchelen. Hij noemde zichzelf Cies, Ciens, Snies, Sniens, Swiens, Siec of Sneeze, en in de derde persoon \"ome Sneeze\" of \"ome Cies\"; Joris noemde hij Smakkie. Van hun mailwisseling van 2007 tot 2017 zijn 326 berichten bewaard gebleven.",
    "bronnen": [
     {
      "soort": "akte",

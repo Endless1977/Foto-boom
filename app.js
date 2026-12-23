@@ -234,7 +234,7 @@ function toonPersoon(id) {
     ${rij('Vader', va && plink(va))}${rij('Moeder', mo && plink(mo))}
     ${[...partners(p)].map(([q, h]) => rij('Partner', plink(P.get(q)) + (h.datum || h.plaats ? `<br><span class="stil">Getrouwd ${esc([h.datum, h.plaats].filter(Boolean).join(', '))}</span>` : ''))).join('')}</dl>
     ${p.notitie ? `<p>${esc(p.notitie).replace(/\n/g, '<br>')}</p>` : ''}
-    <div class="rij">${id !== midden ? `<button class="hoofd" data-doe="midden" data-id="${esc(id)}">Zet in het midden</button>` : ''}${P.get(begin) && !P.get(begin).afgeschermd && id !== begin ? `<a class="knop" href="#band:${esc(begin)}:${esc(id)}" data-sluit>Hoe is dit familie van mij?</a>` : ''}${(() => { const k = plaatsSleutel(p.gebplaats); return k && inNL(PL[k]) && jaar(p.geb) ? `<button data-doe="tijd" data-id="${esc(id)}">Tijdreis naar ${esc(p.gebplaats.replace(/\s*\(.*?\)/g, ''))}, ${esc(jaar(p.geb))}</button>` : ''; })()}<button data-doe="bewerk" data-id="${esc(id)}">Bewerken</button>
+    <div class="rij">${id !== midden ? `<button class="hoofd" data-doe="midden" data-id="${esc(id)}">Zet in het midden</button>` : ''}${P.get(begin) && !P.get(begin).afgeschermd && id !== begin ? `<a class="knop" href="#band:${esc(begin)}:${esc(id)}" data-sluit>Hoe is dit familie van mij?</a>` : ''}${brieven().some(b => b.van === id) ? `<a class="knop" href="#brieven" data-sluit>Lees de brieven</a>` : ''}${(() => { const k = plaatsSleutel(p.gebplaats); return k && inNL(PL[k]) && jaar(p.geb) ? `<button data-doe="tijd" data-id="${esc(id)}">Tijdreis naar ${esc(p.gebplaats.replace(/\s*\(.*?\)/g, ''))}, ${esc(jaar(p.geb))}</button>` : ''; })()}<button data-doe="bewerk" data-id="${esc(id)}">Bewerken</button>
       ${va ? '' : `<button data-doe="ouder" data-w="vader" data-id="${esc(id)}">Vader toevoegen</button>`}${mo ? '' : `<button data-doe="ouder" data-w="moeder" data-id="${esc(id)}">Moeder toevoegen</button>`}<button data-doe="kindvan" data-id="${esc(id)}">Kind toevoegen</button></div>
     ${kinderen(p).length ? `<h3>Kinderen</h3><ul>${lijst(kinderen(p))}</ul>` : ''}
     ${broers.length ? `<h3>Broers en zussen</h3><ul>${lijst(broers)}</ul>` : ''}
@@ -385,7 +385,9 @@ $('#tab-zoek').addEventListener('click', async e => {
 function bewaarBestand(blob, n) { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = n; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 60000); }
 const uitgave = () => { try { return localStorage.uitgave || ''; } catch { return ''; } };
 const vandaag = () => new Date().toLocaleDateString('sv');
+function briefTab() { const b = $('nav [data-tab="brieven"]'); if (b) b.hidden = !brieven().length; }
 function stand() {
+  briefTab();
   const n = [...eigen.values()].filter(p => !p.weg).length, fn = eigenFotos().length;
   $('#stand').textContent = n || fn || taken.length ? `Op dit apparaat: ${n} eigen of aangepaste personen, ${fn} foto's en ${taken.length} zoekvragen.${uitgave() ? ` Uitgave van de zip: ${uitgave()}.` : ''}` : 'Op dit apparaat staat nog niets extra\'s. Je ziet alleen de openbare gegevens.';
 }
@@ -393,7 +395,7 @@ $('#bewaar').onclick = async e => {
   e.target.disabled = true;
   try {
     const mijn = eigenFotos(), lijst = mijn.map(({ blob, klein, ...f }) => ({ ...f, type: blob.type, pad: `fotos/${f.id}-${f.bestand.replace(/[^\w.\-]+/g, '_')}` }));
-    const j = { type: 'familiearchief', versie: 1, uitgave: uitgave(), stam: stamouder, begin, gemaakt: vandaag(), personen: [...eigen.values()], taken, fotos: lijst, verhalen: eigenVerhalen(), albums: albums() };
+    const j = { type: 'familiearchief', versie: 1, uitgave: uitgave(), stam: stamouder, begin, gemaakt: vandaag(), personen: [...eigen.values()], taken, fotos: lijst, verhalen: eigenVerhalen(), albums: albums(), brieven: brieven() };
     bewaarBestand(await Zip.maak([{ naam: 'archief.json', blob: new Blob([JSON.stringify(j, null, 1)]) }, ...lijst.map((f, i) => ({ naam: f.pad, blob: mijn[i].blob }))]), `familiearchief-${vandaag()}.zip`);
   } catch (x) { alert(x.message); }
   e.target.disabled = false;
@@ -416,7 +418,7 @@ $('#open').onchange = $('#openBegin').onchange = async e => {
     const fs = []; let mis = 0;
     for (const { pad, type, ...x } of j.fotos || []) { const b = zip?.get(pad); if (!b) { mis++; continue; } const blob = new Blob([await b.arrayBuffer()], { type }); fs.push({ ...x, blob, klein: await verklein(blob) }); }
     if (!(await bewaar('personen', ps) && await bewaar('taken', j.taken || []) && await bewaar('fotos', fs))) return;
-    try { localStorage.uitgave = j.uitgave || ''; if (j.stam) localStorage.stam = j.stam; if (j.begin) localStorage.begin = j.begin; if ((j.verhalen || []).length) localStorage.verhalen = JSON.stringify(j.verhalen); else localStorage.removeItem('verhalen'); if (j.albums) localStorage.albums = JSON.stringify(j.albums); } catch {}
+    try { localStorage.uitgave = j.uitgave || ''; if (j.stam) localStorage.stam = j.stam; if (j.begin) localStorage.begin = j.begin; if ((j.verhalen || []).length) localStorage.verhalen = JSON.stringify(j.verhalen); else localStorage.removeItem('verhalen'); if (j.albums) localStorage.albums = JSON.stringify(j.albums); if ((j.brieven || []).length) localStorage.brieven = JSON.stringify(j.brieven); else localStorage.removeItem('brieven'); } catch {}
     if (j.begin) begin = midden = j.begin;
     if (j.stam) stamouder = j.stam;
     await laad(); teken(); meld(`Geopend (uitgave ${j.uitgave || 'onbekend'}): ${ps.length} personen, ${fs.length} foto's en ${(j.taken || []).length} zoekvragen.${mis ? ` ${mis} foto's ontbraken in de zip.` : ''}`);
@@ -425,7 +427,7 @@ $('#open').onchange = $('#openBegin').onchange = async e => {
 };
 $('#wis').onclick = async () => {
   if (!confirm('Alle eigen gegevens en foto\'s van dit apparaat wissen? Dit kan niet ongedaan worden gemaakt. Heb je een zip opgeslagen?')) return;
-  await Promise.all(['personen', 'fotos', 'taken'].map(v => DB.leeg(v))); try { ['uitgave', 'stam', 'begin', 'verhalen', 'albums'].forEach(k => localStorage.removeItem(k)); } catch {} begin = midden = STAMBOOM.start; stamouder = 'k8'; await laad(); teken(); meld('Alles van dit apparaat is gewist.');
+  await Promise.all(['personen', 'fotos', 'taken'].map(v => DB.leeg(v))); try { ['uitgave', 'stam', 'begin', 'verhalen', 'albums', 'brieven'].forEach(k => localStorage.removeItem(k)); } catch {} begin = midden = STAMBOOM.start; stamouder = 'k8'; await laad(); teken(); meld('Alles van dit apparaat is gewist.');
 };
 $('#gedcom').onclick = () => {
   const M = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'];
@@ -808,9 +810,34 @@ function tekenScan(id, naamIn) {
   el.querySelector('.scanrij').onclick = e => { const b = e.target.closest('[data-id]'); if (b) toonFoto(b.dataset.id); };
 }
 
+
+/* ---------- brieven en mails ---------- */
+const brieven = () => { try { return JSON.parse(localStorage.brieven || '[]'); } catch { return []; } };
+function tekenBrieven(zoek) {
+  const el = $('#tab-brieven'), L = brieven();
+  if (!L.length) { el.innerHTML = '<h2>Brieven en mails</h2><p>Er zitten geen brieven in deze zip.</p>'; return; }
+  const q = (zoek ?? $('#briefzoek')?.value ?? '').toLowerCase().trim();
+  const t = q ? L.filter(b => (b.onderwerp + ' ' + b.tekst + ' ' + b.vannaam + ' ' + b.datum).toLowerCase().includes(q)) : L;
+  const nm = id => { const p = P.get(id); return p ? naam(p) : ''; };
+  const wie = [...new Set(L.map(b => b.van))].map(nm).filter(Boolean);
+  el.innerHTML = `<h2>Brieven en mails</h2><p>${L.length} berichten${wie.length ? ', van ' + wie.join(' en ') : ''}. Ze staan op volgorde van datum.</p>
+    <label>Zoeken in de brieven <input id="briefzoek" type="search" value="${esc(q)}" placeholder="bijvoorbeeld: Elvis, Hijo, computer"></label>
+    ${q ? `<p class="stil">${t.length} ${t.length === 1 ? 'bericht' : 'berichten'} gevonden.</p>` : ''}
+    <div class="brieflijst">${t.map(b => `<article class="brief dicht" data-brief="${esc(b.id)}"><button class="open" type="button">Lees</button><h3>${esc(b.onderwerp)}</h3>
+      <div class="kop">${esc(b.vannaam || nm(b.van))} &middot; ${esc(b.datum)}</div>
+      <p class="inkijk">${esc(b.tekst.replace(/\s+/g, ' ').slice(0, 180))}</p>
+      ${b.tekst.split(/\n{2,}/).map(p => `<p>${esc(p)}</p>`).join('')}</article>`).join('')}</div>`;
+  $('#briefzoek').oninput = e => { clearTimeout(window._bz); window._bz = setTimeout(() => tekenBrieven(e.target.value), 250); };
+  el.querySelectorAll('.brief').forEach(c => c.querySelector('button.open').onclick = () => {
+    c.classList.toggle('dicht'); c.querySelector('button.open').textContent = c.classList.contains('dicht') ? 'Lees' : 'Inklappen';
+  });
+}
+
 function tab(n) {
   const m = n.match(/^verhaal-([\w-]+)(?::([\w-]+))?$/);
   if (n === 'verhalen' || m) { tekenVerhalen(m?.[1], m?.[2]); n = 'verhalen'; }
+  briefTab();
+  if (n === 'brieven') tekenBrieven();
   if (n === 'kaart') setTimeout(tekenKaart);
   const sc = n.match(/^scan:([\w-]+)(?::(.*))?$/); if (sc) { tekenScan(sc[1], decodeURIComponent(sc[2] || '')); n = 'scan'; }
   const band = n.match(/^band(?::([\w-]*):([\w-]*))?$/); if (band) { tekenBand(band[1] || undefined, band[2] || ''); n = 'band'; }

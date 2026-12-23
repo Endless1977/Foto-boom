@@ -189,3 +189,15 @@ a.knop.hoofd{color:var(--zwaan)}
 .scanknop{display:block;text-align:center;font-size:1.3rem;padding:1rem}
 .scanrij{display:grid;grid-template-columns:repeat(auto-fill,minmax(6rem,1fr));gap:.5rem;margin:.8rem 0}
 .scanrij button{all:unset;cursor:pointer;text-align:center}.scanrij img{width:100%;aspect-ratio:3/4;object-fit:cover;border:1px solid var(--inkt)}
+
+/* brieven */
+.brieflijst{display:grid;gap:.8rem;margin-top:1rem}
+.brief{border:1.5px solid var(--inkt);padding:.8rem 1rem;background:var(--zwaan)}
+.brief>h3{margin:0 0 .2rem;font-size:1.05rem}
+.brief .kop{font-size:.85rem;color:#555;margin-bottom:.5rem}
+.brief p{margin:.4rem 0;white-space:pre-wrap}
+.brief.dicht p{display:none}
+.brief.dicht .inkijk{display:block;margin:0;color:#444;white-space:normal;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.brief:not(.dicht) .inkijk{display:none}
+.brief button.open{all:unset;cursor:pointer;float:right;font-size:.85rem;text-decoration:underline}
+#briefzoek{max-width:24rem}
