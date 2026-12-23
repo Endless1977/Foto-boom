@@ -227,22 +227,22 @@ window.VERHALEN = [{
       'Hoe verder je teruggaat, hoe minder zeker het wordt. Dit verhaal begint daarom bij wat vaststaat, en gaat stap voor stap terug naar wat alleen een mogelijkheid is.'
     ] },
     { kop: 'Een herberg aan de Warmoesstraat', tekst: [
-      '[[k192|Nicolaas van Zeeland]], ook Klaas genoemd, werd [[#v1747|in 1747]] gedoopt in Voorburg. Hij was schoenmaker en herbergier in Den Haag. [[#v1786|In 1786]] kocht hij een huis met een tapperij aan de Warmoesstraat, voor 1000 gulden. Op 8 maart 1809, een dag voor zijn dood, werd het verkocht voor 450 gulden.',
+      '[[k192|Nicolaas van Zeeland]], ook Klaas genoemd, werd [[#v1747|in 1747]] gedoopt in Voorburg. Hij was schoenmaker en herbergier in Den Haag. [[#v1786|In 1786]] kocht hij een huis met een tapperij aan de Warmoesstraat, voor 1000 gulden. Op 8 maart 1809, een dag voor zijn dood, werd het verkocht voor 450 gulden. Van een vriendin, Adriana Vockestaert, kreeg hij ooit een gouden ketting met een juwelen bootje als legaat. Waar die is gebleven, weet niemand.',
       'Zijn zoon Lambertus werd ook schoenmaker. Daarna volgden een metselaar, een steendrukker en een brievenbesteller: vier generaties Haagse vaklui tot aan Wilhelmus, de man van Goo Vogel.'
     ] },
     { kop: 'Koeien in Den Haag', tekst: [
       'De vader van Nicolaas, [[k384|Lambert Gerritse van Zeeland]], was veehouder. [[#v1749|In 1749]] huurde hij 22 morgen weiland onder Rijswijk en verhuisde hij van Voorburg naar Den Haag. Daar had hij een huis met een stal voor veertien koeien. Hij overleed in 1759 aan een borstziekte.',
-      'Zijn vader [[k768|Gerrit Dircks van Zeeland]] was hovenier in Voorburg. Hij kwam waarschijnlijk uit Brabant: hij zou in 1685 in Nieuwkuijk zijn getrouwd. Zijn vrouw Emmeke de Weijer erfde land in Lexmond van haar oom.'
+      'Zijn vader [[k768|Gerrit Dircks van Zeeland]] was hovenier in Voorburg. Hij overleed in 1742, tachtig jaar oud. Toen hij in 1704 in Rijswijk trouwde met Emmeke de Weijer, woonden ze allebei in Den Bosch. In die akte staat hij als jongeman, dus nog niet eerder getrouwd. Emmeke erfde later land in Lexmond van haar oom Joost, oud-schepen van dat dorp.'
     ], foto: { id: 'openbaar-voorburg-1790', bij: 'Het dorp Voorburg rond 1790. Hier was Gerrit hovenier en werd Nicolaas gedoopt.' } },
     { kop: 'Schepenen in Gemert', tekst: [
-      'Volgens de familie is er vroeger een kwartierstaat gemaakt die doorloopt tot een Diederik van Seeland, rond 1300 in Brabant. De papieren van dat onderzoek zijn nog niet teruggevonden.',
+      'Familielid Wouter van Zeeland schreef in 1998 een genealogie van de Van Zeelands van Den Bosch en Den Haag. Daarin komt hij met akten niet verder dan Gerrit Dircks. Hij opperde dat Gerrit dezelfde kon zijn als een Gerard Dirksz van Zeeland, ruiter in Den Bosch, die in 1685 in Nieuwkuijk trouwde en uit een bekend Brabants geslacht kwam. Maar hij zei er eerlijk bij dat het bewijs ontbreekt. Een DNA-onderzoek in 2016 tussen Haagse en Brabantse Van Zeelanden liet ook geen verwantschap zien.',
       'Wel bekend is de familie Van Seelandt in Gemert. Joannes van Seelant kwam tussen 1440 en 1460 van het dorp Zeeland naar Gemert. Zijn zoon [[k49152|Dirk Joannes van Seelandt]] was van 1492 tot 1514 schepen van Gemert en bezat er twee huizen. Volgens de familie is hij zeker een voorouder. Zijn kleinzoon Willem was schepen, brouwer en herbergier.',
-      'Tussen Gemert en Gerrit in Voorburg mist nog minstens één generatie. En of de lijn verder teruggaat naar de Van Zeelands in Den Bosch rond 1300, is alleen een mogelijkheid.'
+      'Tussen Gemert en Gerrit in Voorburg mist nog minstens één generatie. De hele Brabantse lijn is dus een mogelijkheid, geen zekerheid.'
     ], foto: { id: 'openbaar-gemert-kasteel-1913', bij: 'De poort van het kasteel van Gemert in 1913. Dirk Joannes van Seelandt was hier schepen.' } },
     { kop: 'Wat zeker is en wat niet', lijst: [
       '<b>Zeker, uit akten:</b> de lijn in Den Haag vanaf Lambertus (overleden 1848) tot nu.',
       '<b>Uit online stambomen en notariële akten die nog bekeken moeten worden:</b> Nicolaas, Lambert en Gerrit.',
-      '<b>Onzeker:</b> de aansluiting op Gemert, en alles voor 1440. Op de site staat dat met een stippellijn.'
+      '<b>Onzeker:</b> wie de ouders van Gerrit Dircks waren, de aansluiting op Brabant en Gemert, en alles voor 1440. Op de site staat dat met een stippellijn.'
     ] }
   ],
   tijdlijn: [
@@ -258,7 +258,9 @@ window.VERHALEN = [{
   bronnen: [
     ['Online stambomen van de familie Van Zeeland', ''],
     ['Notarieel archief Den Haag, inv. nr. 2993 en 3040', ''],
-    ['Akten via Open Archieven', 'https://www.openarchieven.nl/']
+    ['Akten via Open Archieven', 'https://www.openarchieven.nl/'],
+    ['W. van Zeeland, Genealogie Van Zeeland, Den Bosch-Den Haag (1998, ingezonden bij Gens Haga)', ''],
+    ['Stamboom Van Zeeland van Aldo van Zeeland, Genealogie Online', 'https://www.genealogieonline.nl/stamboom_van_zeeland/']
   ]
 }, {
   id: 'ivens-graauw',

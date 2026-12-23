@@ -1,7 +1,7 @@
 // Openbare gegevens: alleen mensen die zijn overleden of ruim 100 jaar geleden zijn geboren.
 // De rest staat hier als "afgeschermd". Hun namen komen uit het privébestand, dat nooit in deze repo hoort.
 window.STAMBOOM = {
- "uitgave": "2026-12-23 14:04",
+ "uitgave": "2026-12-23 14:11",
  "start": "k1",
  "personen": [
   {
@@ -1169,7 +1169,7 @@ window.STAMBOOM = {
    "voornamen": "Lambertus",
    "achternaam": "van Zeeland",
    "geslacht": "m",
-   "geb": "ca. 1790",
+   "geb": "07-09-1790",
    "ovl": "30-08-1848",
    "ovlplaats": "Den Haag",
    "beroep": "Schoenmaker, later bediende",
@@ -1177,10 +1177,12 @@ window.STAMBOOM = {
    "moeder": "k193",
    "huwelijken": [
     {
-     "partner": "k97"
+     "partner": "k97",
+     "datum": "30-06-1813",
+     "plaats": "Den Haag"
     }
    ],
-   "notitie": "Zijn overlijdensakte noemt 58 jaar. Online stambomen geven 7 februari of 7 september 1790 als geboorte of doop; bij 58 jaar past alleen februari. Het doopboek moet dit bevestigen. Diezelfde stambomen noemen een huwelijk op 30 juni 1813.",
+   "notitie": "Zijn overlijdensakte noemt 58 jaar. Online stambomen geven 7 februari of 7 september 1790 als geboorte of doop; bij 58 jaar past alleen februari. Het doopboek moet dit bevestigen. Diezelfde stambomen noemen een huwelijk op 30 juni 1813.\n\nVolgens Wouter van Zeeland (1998): geboren in Den Haag op 7 september 1790, schoenmaker, getrouwd in Den Haag op 30 juni 1813 met Sophia Louisa Vinnebergen. Zij kregen tien kinderen, van wie er vijf jong stierven.",
    "bronnen": [
     {
      "soort": "akte",
@@ -1201,8 +1203,13 @@ window.STAMBOOM = {
      "soort": "stamboom",
      "tekst": "Kwartierstaat Lieke van Driel (Otto P. van Driel)",
      "url": "https://www.genealogieonline.nl/kwartierstaat-lieke-van-driel/I23608.php"
+    },
+    {
+     "soort": "publicatie",
+     "tekst": "W. van Zeeland, \"Genealogie Van Zeeland, Den Bosch-Den Haag\", ingezonden bij Gens Haga, 8 juli 1998 (kopie via Aldo van Zeeland, december 2026; Gens Haga staat bij het CBG in Den Haag)"
     }
-   ]
+   ],
+   "gebplaats": "Den Haag"
   },
   {
    "id": "k97",
@@ -1215,7 +1222,7 @@ window.STAMBOOM = {
    "ovlplaats": "Rotterdam",
    "vader": "k194",
    "moeder": "k195",
-   "notitie": "Haar overlijdensakte geeft een leeftijd van 61 jaar en 18 dagen, dus een geboorte in oktober 1791. Online stambomen noemen een doop op 7 oktober 1793.",
+   "notitie": "Haar overlijdensakte geeft een leeftijd van 61 jaar en 18 dagen, dus een geboorte in oktober 1791. Online stambomen noemen een doop op 7 oktober 1793.\n\nVolgens Wouter van Zeeland (1998): Sophia Louisa Vinnebergen, geboren in Den Haag op 7 oktober 1793, overleden in Rotterdam op 25 oktober 1852 op het adres Vest 5. Dochter van Joannes Michael Vinnebergen, korporaal bij de infanterie, en Anna Auriot.",
    "bronnen": [
     {
      "soort": "akte",
@@ -1231,6 +1238,10 @@ window.STAMBOOM = {
      "soort": "stamboom",
      "tekst": "Kwartierstaat Lieke van Driel (Otto P. van Driel)",
      "url": "https://www.genealogieonline.nl/kwartierstaat-lieke-van-driel/I23611.php"
+    },
+    {
+     "soort": "publicatie",
+     "tekst": "W. van Zeeland, \"Genealogie Van Zeeland, Den Bosch-Den Haag\", ingezonden bij Gens Haga, 8 juli 1998 (kopie via Aldo van Zeeland, december 2026; Gens Haga staat bij het CBG in Den Haag)"
     }
    ]
   },
@@ -1614,7 +1625,7 @@ window.STAMBOOM = {
      "plaats": "Den Haag"
     }
    ],
-   "notitie": "Zijn naam staat in de overlijdensakte van zijn zoon Lambertus. De andere gegevens komen uit twee online stambomen, die dezelfde doopdatum geven. Volgens een van de twee was het een rooms-katholieke doop. In het doopboek van Voorburg moet dat nog worden nagekeken.\n\nIn 1786 kocht hij een huis met tapperij aan de Warmoesstraat in Den Haag voor 1000 gulden. Op 8 maart 1809, een dag voor zijn dood, werd het voor 450 gulden verkocht. De stambomen noemen daarbij het transportregister van Den Haag: nr. 1146, fo. 201, en 1801-1811, nr. 46, fo. 105.\n\nDat hij een zoon was van Lambert en Grietje, blijkt volgens die stambomen uit een notariële akte van 1 mei 1771. Daarin staat Klaas van Zeeland als een van de zes kinderen en erfgenamen (notarieel archief Den Haag, inv. nr. 2993).",
+   "notitie": "Zijn naam staat in de overlijdensakte van zijn zoon Lambertus. De andere gegevens komen uit twee online stambomen, die dezelfde doopdatum geven. Volgens een van de twee was het een rooms-katholieke doop. In het doopboek van Voorburg moet dat nog worden nagekeken.\n\nIn 1786 kocht hij een huis met tapperij aan de Warmoesstraat in Den Haag voor 1000 gulden. Op 8 maart 1809, een dag voor zijn dood, werd het voor 450 gulden verkocht. De stambomen noemen daarbij het transportregister van Den Haag: nr. 1146, fo. 201, en 1801-1811, nr. 46, fo. 105.\n\nDat hij een zoon was van Lambert en Grietje, blijkt volgens die stambomen uit een notariële akte van 1 mei 1771. Daarin staat Klaas van Zeeland als een van de zes kinderen en erfgenamen (notarieel archief Den Haag, inv. nr. 2993).\n\nVolgens Wouter van Zeeland (1998): schoenmaker en herbergier, burger van Den Haag op 14 december 1785. Op 26 april 1786 kocht hij voor 1000 gulden een huis met tapperij aan de Warmoesstraat, in het slop van de drie boeren, met vaatwerk, kannen en maten. Op 8 maart 1809, een dag voor zijn dood, verkocht hij het voor maar 450 gulden. Hij overleed aan \"verval van krachten\" en werd begraven in Eikenduinen. Hij trad vaak op als getuige en executeur. Van Adriana Vockestaert kreeg hij een gouden ketting met een juwelen bootje als legaat. Waar die is gebleven, weet niemand.",
    "bronnen": [
     {
      "soort": "akte",
@@ -1630,6 +1641,10 @@ window.STAMBOOM = {
      "soort": "stamboom",
      "tekst": "Stamboom Van Zeeland (A. v Z.)",
      "url": "https://www.genealogieonline.nl/stamboom_van_zeeland/I32570070.php"
+    },
+    {
+     "soort": "publicatie",
+     "tekst": "W. van Zeeland, \"Genealogie Van Zeeland, Den Bosch-Den Haag\", ingezonden bij Gens Haga, 8 juli 1998 (kopie via Aldo van Zeeland, december 2026; Gens Haga staat bij het CBG in Den Haag)"
     }
    ]
   },
@@ -1640,7 +1655,7 @@ window.STAMBOOM = {
    "geslacht": "v",
    "vader": "k386",
    "moeder": "k387",
-   "notitie": "In de overlijdensakte van haar zoon staat zij als Pieternella Everstijn.",
+   "notitie": "In de overlijdensakte van haar zoon staat zij als Pieternella Everstijn.\n\nVolgens Wouter van Zeeland (1998): gedoopt in 's-Gravenzande op 19 februari 1754, overleden in Den Haag op 3 november 1834. Dochter van Cornelis Eversteijn en Maria Pieterse Vermeulen.",
    "bronnen": [
     {
      "soort": "akte",
@@ -1656,8 +1671,16 @@ window.STAMBOOM = {
      "soort": "stamboom",
      "tekst": "Stamboom Van Zeeland (A. v Z.)",
      "url": "https://www.genealogieonline.nl/stamboom_van_zeeland/I635899.php"
+    },
+    {
+     "soort": "publicatie",
+     "tekst": "W. van Zeeland, \"Genealogie Van Zeeland, Den Bosch-Den Haag\", ingezonden bij Gens Haga, 8 juli 1998 (kopie via Aldo van Zeeland, december 2026; Gens Haga staat bij het CBG in Den Haag)"
     }
-   ]
+   ],
+   "geb": "ged. 19-02-1754",
+   "gebplaats": "'s-Gravenzande",
+   "ovl": "03-11-1834",
+   "ovlplaats": "Den Haag"
   },
   {
    "id": "k386",
@@ -1700,7 +1723,7 @@ window.STAMBOOM = {
      "partner": "k195"
     }
    ],
-   "notitie": "Een online stamboom noemt hem Johannes Michael Vinnebergen (1767-1811).",
+   "notitie": "Een online stamboom noemt hem Johannes Michael Vinnebergen (1767-1811).\n\nVolgens Wouter van Zeeland (1998): Joannes Michael Vinnebergen, korporaal bij de infanterie.",
    "bronnen": [
     {
      "soort": "akte",
@@ -1711,6 +1734,10 @@ window.STAMBOOM = {
      "soort": "stamboom",
      "tekst": "Kwartierstaat Lieke van Driel (Otto P. van Driel)",
      "url": "https://www.genealogieonline.nl/kwartierstaat-lieke-van-driel/I23609.php"
+    },
+    {
+     "soort": "publicatie",
+     "tekst": "W. van Zeeland, \"Genealogie Van Zeeland, Den Bosch-Den Haag\", ingezonden bij Gens Haga, 8 juli 1998 (kopie via Aldo van Zeeland, december 2026; Gens Haga staat bij het CBG in Den Haag)"
     }
    ]
   },
@@ -1815,7 +1842,7 @@ window.STAMBOOM = {
      "plaats": "Den Haag"
     }
    ],
-   "notitie": "Volgens twee online stambomen is hij in notariële akten te volgen. Op 12 juni 1739 gaven hij en zijn zus Elisabeth volmacht om land in Lexmond te verkopen, geërfd van Joost de Weijer. Hun ouders Gerrit van Zeeland en Emmigje de Weijer staan ook in die akte (notarieel archief Den Haag, inv. nr. 3040, akte 27).\n\nIn 1749 huurde hij 22 morgen weiland onder Rijswijk en verhuisde hij van Voorburg naar Den Haag. Daar had hij een huis met een stal voor veertien beesten. Als doodsoorzaak staat er borstziekte.\n\nDe akten zelf moeten nog worden bekeken.",
+   "notitie": "Volgens twee online stambomen is hij in notariële akten te volgen. Op 12 juni 1739 gaven hij en zijn zus Elisabeth volmacht om land in Lexmond te verkopen, geërfd van Joost de Weijer. Hun ouders Gerrit van Zeeland en Emmigje de Weijer staan ook in die akte (notarieel archief Den Haag, inv. nr. 3040, akte 27).\n\nIn 1749 huurde hij 22 morgen weiland onder Rijswijk en verhuisde hij van Voorburg naar Den Haag. Daar had hij een huis met een stal voor veertien beesten. Als doodsoorzaak staat er borstziekte.\n\nDe akten zelf moeten nog worden bekeken.\n\nVolgens Wouter van Zeeland (1998): veehouder, burger van Den Haag op 30 juni 1750, overleden op 24 november 1759 aan borstziekte en op 30 november begraven in Den Haag. In 1749 huurde hij weiland in de Noordpolder bij Rijswijk, aan de Hoefkade, en verhuisde hij van Voorburg naar Den Haag. Op 14 maart 1749 kocht hij een huis met een stal voor veertien koeien aan de zuidkant van de Harderinnestraat (Het Zand). Een koopman gaf hem 83 gulden terug voor een koe die aan een besmettelijke ziekte was gestorven. Hij en Grietje kregen tien kinderen.",
    "bronnen": [
     {
      "soort": "stamboom",
@@ -1826,6 +1853,10 @@ window.STAMBOOM = {
      "soort": "stamboom",
      "tekst": "Stamboom Van Zeeland (A. v Z.)",
      "url": "https://www.genealogieonline.nl/stamboom_van_zeeland/I19963520.php"
+    },
+    {
+     "soort": "publicatie",
+     "tekst": "W. van Zeeland, \"Genealogie Van Zeeland, Den Bosch-Den Haag\", ingezonden bij Gens Haga, 8 juli 1998 (kopie via Aldo van Zeeland, december 2026; Gens Haga staat bij het CBG in Den Haag)"
     }
    ]
   },
@@ -1834,7 +1865,7 @@ window.STAMBOOM = {
    "voornamen": "Grietje",
    "achternaam": "van der Klugt",
    "geslacht": "v",
-   "geb": "1703",
+   "geb": "ged. 16-06-1705",
    "ovl": "1771",
    "vader": "k770",
    "moeder": "k771",
@@ -1843,8 +1874,14 @@ window.STAMBOOM = {
      "soort": "stamboom",
      "tekst": "Kwartierstaat Lieke van Driel (Otto P. van Driel)",
      "url": "https://www.genealogieonline.nl/kwartierstaat-lieke-van-driel/I24471.php"
+    },
+    {
+     "soort": "publicatie",
+     "tekst": "W. van Zeeland, \"Genealogie Van Zeeland, Den Bosch-Den Haag\", ingezonden bij Gens Haga, 8 juli 1998 (kopie via Aldo van Zeeland, december 2026; Gens Haga staat bij het CBG in Den Haag)"
     }
-   ]
+   ],
+   "gebplaats": "Loosduinen",
+   "notitie": "Volgens Wouter van Zeeland (1998): gedoopt in Loosduinen op 16 juni 1705, overleden op 10 februari 1771 aan koortsen en op 16 februari begraven in Den Haag, 68 jaar oud. Dochter van Maerten van der Klugt en Geertrui Hubers van Tetteroo."
   },
   {
    "id": "k768",
@@ -1864,7 +1901,7 @@ window.STAMBOOM = {
      "plaats": "Rijswijk"
     }
    ],
-   "notitie": "Zou eerst op 21 mei 1685 in Nieuwkuijk (Brabant) zijn getrouwd met Jenneke Daniels Pullen. De trouw- en doopboeken van Nieuwkuijk en omgeving zijn de plek om verder te zoeken. Een tweede stamboom noemt ook Den Bosch als woonplaats.\n\nDat Emmeke zijn vrouw was en hun kinderen erfden van haar oom Joost de Weijer, staat volgens die stamboom in een akte van notaris Tukker in Vianen, 17 mei 1723 (inv. nr. 7838). De akte zelf moet nog worden bekeken.",
+   "notitie": "Zou eerst op 21 mei 1685 in Nieuwkuijk (Brabant) zijn getrouwd met Jenneke Daniels Pullen. De trouw- en doopboeken van Nieuwkuijk en omgeving zijn de plek om verder te zoeken. Een tweede stamboom noemt ook Den Bosch als woonplaats.\n\nDat Emmeke zijn vrouw was en hun kinderen erfden van haar oom Joost de Weijer, staat volgens die stamboom in een akte van notaris Tukker in Vianen, 17 mei 1723 (inv. nr. 7838). De akte zelf moet nog worden bekeken.\n\nVolgens Wouter van Zeeland (1998): geboren ca. 1662, hovenier in Voorburg (1733), overleden in Den Haag op 11 januari 1742, 80 jaar oud. Hij trouwde op 26 oktober 1704 katholiek in Rijswijk (ondertrouw 24 oktober) met Emmeke Cornelis de Weijer, allebei wonend in Den Bosch. Opvallend: in die akte staat hij als jongeman, dus ongetrouwd. Dat maakt het minder waarschijnlijk dat hij dezelfde is als de Gerard Dirksz van Zeeland, ruiter in garnizoen in Den Bosch, die op 21 mei 1685 in Nieuwkuijk trouwde met Jenneke Daniels Pullen. Wouter noemde dat zelf een aanname zonder bewijs, en Aldo van Zeeland heeft het ook nooit kunnen bewijzen. Gerrit Dircks is de oudste voorvader die met archiefstukken vaststaat.",
    "bronnen": [
     {
      "soort": "stamboom",
@@ -1875,6 +1912,10 @@ window.STAMBOOM = {
      "soort": "stamboom",
      "tekst": "Stamboom Van Zeeland (A. v Z.)",
      "url": "https://www.genealogieonline.nl/stamboom_van_zeeland/I83205965.php"
+    },
+    {
+     "soort": "publicatie",
+     "tekst": "W. van Zeeland, \"Genealogie Van Zeeland, Den Bosch-Den Haag\", ingezonden bij Gens Haga, 8 juli 1998 (kopie via Aldo van Zeeland, december 2026; Gens Haga staat bij het CBG in Den Haag)"
     }
    ]
   },
@@ -1889,8 +1930,13 @@ window.STAMBOOM = {
      "soort": "stamboom",
      "tekst": "Kwartierstaat Lieke van Driel (Otto P. van Driel)",
      "url": "https://www.genealogieonline.nl/kwartierstaat-lieke-van-driel/I24498.php"
+    },
+    {
+     "soort": "publicatie",
+     "tekst": "W. van Zeeland, \"Genealogie Van Zeeland, Den Bosch-Den Haag\", ingezonden bij Gens Haga, 8 juli 1998 (kopie via Aldo van Zeeland, december 2026; Gens Haga staat bij het CBG in Den Haag)"
     }
-   ]
+   ],
+   "notitie": "Volgens Wouter van Zeeland (1998): Emmeke (Emmigje) Cornelis de Weijer, wonend in Den Bosch toen ze in 1704 trouwde, misschien een dochter van Cornelis Willemsz de Weijer. Haar oom Joost de Wijer, oud-schepen van Lexmond, maakte op 17 mei 1723 bij notaris Tukker in Vianen haar kinderen tot zijn erfgenamen. Zij erfde het vruchtgebruik, waaronder een hofstede in de Nes van Lexmond."
   },
   {
    "id": "k770",
@@ -1936,7 +1982,7 @@ window.STAMBOOM = {
      "partner": "k1537"
     }
    ],
-   "notitie": "Hier stoppen beide online stambomen. Volgens de familie bestaat er een kwartierstaat die doorloopt tot een Diederik van Seeland, rond 1300 in Brabant. Alles hierboven is een mogelijke lijn die nog bewezen moet worden.",
+   "notitie": "Hier stoppen beide online stambomen. Volgens de familie bestaat er een kwartierstaat die doorloopt tot een Diederik van Seeland, rond 1300 in Brabant. Alles hierboven is een mogelijke lijn die nog bewezen moet worden.\n\nWouter van Zeeland (1998) schreef dat Gerrit Dircks misschien een zoon is van Dirk van Zeeland en Jenneke Janse: die ouders komen uit het boek van B.W. van Schijndel, \"Une Généalogie brabançonne: Les van Zeeland 1230-1965\" (1967), blz. 79, noot 21, en horen eigenlijk bij de Gerard Dirksz die in 1685 in Nieuwkuijk trouwde. Of dat dezelfde man is, is niet bewezen. Een DNA-onderzoek uit 2016 van Aldo van Zeeland met Brabantse Van Zeelanden liet geen verwantschap zien tussen de Haagse en de Brabantse tak. De hele Brabantse lijn hierboven is dus onzeker.",
    "bronnen": [
     {
      "soort": "stamboom",
@@ -1947,6 +1993,10 @@ window.STAMBOOM = {
      "soort": "stamboom",
      "tekst": "Stamboom Van Zeeland (A. v Z.)",
      "url": "https://www.genealogieonline.nl/stamboom_van_zeeland/I62973060.php"
+    },
+    {
+     "soort": "publicatie",
+     "tekst": "W. van Zeeland, \"Genealogie Van Zeeland, Den Bosch-Den Haag\", ingezonden bij Gens Haga, 8 juli 1998 (kopie via Aldo van Zeeland, december 2026; Gens Haga staat bij het CBG in Den Haag)"
     }
    ]
   },
