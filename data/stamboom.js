@@ -1,7 +1,7 @@
 // Openbare gegevens: alleen mensen die zijn overleden of ruim 100 jaar geleden zijn geboren.
 // De rest staat hier als "afgeschermd". Hun namen komen uit het privébestand, dat nooit in deze repo hoort.
 window.STAMBOOM = {
- "uitgave": "2026-12-24 15:14",
+ "uitgave": "2026-12-24 21:09",
  "start": "k1",
  "personen": [
   {
@@ -470,7 +470,7 @@ window.STAMBOOM = {
      "plaats": "Den Haag"
     }
    ],
-   "notitie": "Een online stamboom geeft als overlijden 7 juni 1939 in Den Haag. De akte is nog niet gevonden.\n\nVolgens de kwartierstaat van Wouter van Zeeland: overleden in Den Haag op 7 juni 1939. Het gezinsblad noemt de ondertrouw op 4 oktober 1893 en het huwelijk op 11 oktober 1893.\n\nVolgens de stamboom van Aldo van Zeeland was Wilhelmus Hendricus steendrukker en later magazijnmeester bij de chocoladefabriek van Rademakers. Over zijn geboortedatum lopen de bronnen uiteen: Wouter van Zeeland noteerde 20 september 1861, Aldo van Zeeland 21 september 1861.",
+   "notitie": "Een online stamboom geeft als overlijden 7 juni 1939 in Den Haag. De akte is nog niet gevonden.\n\nVolgens de kwartierstaat van Wouter van Zeeland: overleden in Den Haag op 7 juni 1939. Het gezinsblad noemt de ondertrouw op 4 oktober 1893 en het huwelijk op 11 oktober 1893.\n\nVolgens de stamboom van Aldo van Zeeland was Wilhelmus Hendricus steendrukker en later magazijnmeester bij de chocoladefabriek van Rademakers. Zijn geboortedatum is 20 september 1861; dat staat op de gezinskaart, en Aldo van Zeeland heeft zijn eigen stamboom daarop gecorrigeerd.",
    "bronnen": [
     {
      "soort": "akte",
@@ -4157,6 +4157,67 @@ window.STAMBOOM = {
      "soort": "stamboom",
      "tekst": "Stamboom Wim en Annelies de Leede",
      "url": "https://www.genealogieonline.nl/en/stamboom-de-leede/I14613.php"
+    }
+   ]
+  },
+  {
+   "id": "b24b",
+   "voornamen": "Lambertus Johannes",
+   "achternaam": "van Zeeland",
+   "geslacht": "m",
+   "vader": "k48",
+   "moeder": "k49",
+   "ovl": "voor juni 1889",
+   "notitie": "Een broer van Wilhelmus Hendricus, vernoemd naar hun vader. Hij overleed jong: op 12 juni 1889 hertrouwde zijn weduwe Anna Maria Pieternella Kersbergen in Den Haag met Arie Cornelis van Veen. Hun kind werd bij dat huwelijk erkend en ging als Van Veen door het leven. Gevonden via Aldo van Zeeland, december 2026.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijksakte 's-Gravenhage 12-06-1889, aktenr. 554, Haags Gemeentearchief",
+     "url": "https://www.openarchieven.nl/hga:1EA9E5E5-0AE8-404B-AC71-C37CD19054CA"
+    }
+   ]
+  },
+  {
+   "id": "b24bp",
+   "voornamen": "Anna Maria Pieternella",
+   "achternaam": "Kersbergen",
+   "geslacht": "v",
+   "geb": "1856 of 1857",
+   "beroep": "strijkster",
+   "vader": "b24bv",
+   "moeder": "b24bm",
+   "notitie": "Weduwe van Lambertus Johannes van Zeeland. Hertrouwd op 12 juni 1889 in Den Haag met Arie Cornelis van Veen, bediende, 25 jaar.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijksakte 's-Gravenhage 12-06-1889, aktenr. 554, Haags Gemeentearchief",
+     "url": "https://www.openarchieven.nl/hga:1EA9E5E5-0AE8-404B-AC71-C37CD19054CA"
+    }
+   ]
+  },
+  {
+   "id": "b24bv",
+   "voornamen": "Arnoldus",
+   "achternaam": "Kersbergen",
+   "geslacht": "m",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijksakte 's-Gravenhage 12-06-1889, aktenr. 554, Haags Gemeentearchief",
+     "url": "https://www.openarchieven.nl/hga:1EA9E5E5-0AE8-404B-AC71-C37CD19054CA"
+    }
+   ]
+  },
+  {
+   "id": "b24bm",
+   "voornamen": "Petronella Elisabeth",
+   "achternaam": "van Vloodorp",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijksakte 's-Gravenhage 12-06-1889, aktenr. 554, Haags Gemeentearchief",
+     "url": "https://www.openarchieven.nl/hga:1EA9E5E5-0AE8-404B-AC71-C37CD19054CA"
     }
    ]
   },
