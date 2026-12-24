@@ -1,7 +1,7 @@
 // Openbare gegevens: alleen mensen die zijn overleden of ruim 100 jaar geleden zijn geboren.
 // De rest staat hier als "afgeschermd". Hun namen komen uit het privébestand, dat nooit in deze repo hoort.
 window.STAMBOOM = {
- "uitgave": "2026-12-23 17:54",
+ "uitgave": "2026-12-24 13:30",
  "start": "k1",
  "personen": [
   {
@@ -470,7 +470,7 @@ window.STAMBOOM = {
      "plaats": "Den Haag"
     }
    ],
-   "notitie": "Een online stamboom geeft als overlijden 7 juni 1939 in Den Haag. De akte is nog niet gevonden.\n\nVolgens de kwartierstaat van Wouter van Zeeland: overleden in Den Haag op 7 juni 1939. Het gezinsblad noemt de ondertrouw op 4 oktober 1893 en het huwelijk op 11 oktober 1893.",
+   "notitie": "Een online stamboom geeft als overlijden 7 juni 1939 in Den Haag. De akte is nog niet gevonden.\n\nVolgens de kwartierstaat van Wouter van Zeeland: overleden in Den Haag op 7 juni 1939. Het gezinsblad noemt de ondertrouw op 4 oktober 1893 en het huwelijk op 11 oktober 1893.\n\nVolgens de stamboom van Aldo van Zeeland was Wilhelmus Hendricus steendrukker en later magazijnmeester bij de chocoladefabriek van Rademakers. Over zijn geboortedatum lopen de bronnen uiteen: Wouter van Zeeland noteerde 20 september 1861, Aldo van Zeeland 21 september 1861.",
    "bronnen": [
     {
      "soort": "akte",
@@ -495,6 +495,11 @@ window.STAMBOOM = {
     {
      "soort": "publicatie",
      "tekst": "Kwartierlijst Van Zeeland 's-Gravenhage, samengesteld door W. van Zeeland, uitgave 8 november 1988, met hoofdkwartierstaat en gezinsbladen uit 1974 (scans via de familie, december 2026)"
+    },
+    {
+     "soort": "familie",
+     "tekst": "Stamboom Van Zeeland van Aldo van Zeeland op Genealogie Online",
+     "url": "https://www.genealogieonline.nl/stamboom_van_zeeland/"
     }
    ],
    "ovl": "07-06-1939",
