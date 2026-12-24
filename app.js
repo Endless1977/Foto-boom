@@ -707,13 +707,41 @@ function tekenWelkom() {
   const el = $('#tab-welkom'), ik = P.get(begin), eigen = ik && !ik.afgeschermd;
   const vo = eigen ? new Map([...voorouders(begin)].filter(([i, x]) => x.n > 0 && !P.get(i).schakel && !P.get(i).afgeschermd).map(([i, x]) => [i, x.n])) : null;
   const oudste = vo && [...vo.keys()].map(i => P.get(i)).filter(p => jaar(p.geb) && zekereVoorouders(begin).has(p.id)).sort((a, b) => jaar(a.geb) - jaar(b.geb))[0], twijfel = vo ? vo.size - zekereVoorouders(begin).size : 0;
-  const rij = (n, kop) => { const l = [...vo].filter(([, x]) => x === n).map(([i]) => P.get(i)); return l.length ? `<h3>${kop}</h3><div class="gezichten">${l.map(p => `<button data-persoon="${esc(p.id)}">${portret(p)}<b>${esc(naam(p))}</b><span>${jaren(p)}</span></button>`).join('')}</div>` : ''; };
+  // de voorouders op hun eigen plek zetten, zodat de lijnen kloppen: plek 2i en 2i+1 zijn de ouders van plek i
+  const toonbaar = p => p && !p.schakel && !p.afgeschermd;
+  const ouderrijen = () => {
+    const rr = []; let vorig = [ik];
+    for (let g = 1; g <= 4; g++) {
+      const r = [];
+      vorig.forEach(p => { const v = p && P.get(p.vader), m = p && P.get(p.moeder); r.push(toonbaar(v) ? v : null, toonbaar(m) ? m : null); });
+      if (!r.some(Boolean)) break;
+      rr.push(r); vorig = r;
+    }
+    return rr;
+  };
+  const kaartje = p => p ? `<button data-persoon="${esc(p.id)}">${portret(p)}<b>${esc(naam(p))}</b><span>${jaren(p)}</span></button>` : '<div class="leeg"></div>';
+  // de verbindingslijnen: een svg die met de kolommen meeschaalt, dus geen gemeten posities nodig
+  const lijnen = (boven, onder) => {
+    const x = (i, len) => (i + 0.5) / len;
+    const d = [];
+    boven.forEach((p, i) => { if (!p) return; [2 * i, 2 * i + 1].forEach(j => { if (onder[j]) d.push(`M${x(i, boven.length)} 0 V0.45 H${x(j, onder.length)} V1`); }); });
+    return d.length ? `<svg class="lijnen" viewBox="0 0 1 1" preserveAspectRatio="none" aria-hidden="true"><path d="${d.join(' ')}" vector-effect="non-scaling-stroke"/></svg>` : '';
+  };
+  const koppen = ['Je ouders', 'Je grootouders', 'Je overgrootouders', 'Je betovergrootouders'];
+  const kwartier = () => {
+    const rr = ouderrijen(); if (!rr.length) return '';
+    let h = `<div class="kwartier"><div class="kwrij ik"><div class="gezichten" style="--kol:1">${kaartje(ik)}</div></div>`;
+    rr.forEach((r, g) => {
+      h += `<div class="kwrij"><h3>${koppen[g]}</h3>${lijnen(g ? rr[g - 1] : [ik], r)}<div class="gezichten" style="--kol:${r.length}">${r.map(kaartje).join('')}</div></div>`;
+    });
+    return h + '</div>';
+  };
   const mijnV = eigen ? VH.filter(v => v.personen.some(i => vo.has(i))) : VH;
   el.innerHTML = `<div class="welkomkop">${eigen ? `<h2>Welkom, ${kort1(ik)}!</h2><p>Dit is jouw familie. In dit archief staan <b>${vo.size}</b> voorouders van jou${twijfel ? `, van wie ${twijfel} nog onzeker` : ''}${oudste ? `. De oudste die zeker is, is ${esc(naam(oudste))}, uit ${esc(jaar(oudste.geb))}` : ''}.</p>`
       : `<h2>Welkom bij het familiearchief</h2><p>Hier staan de families Zuijdervliet en Van Zeeland, met de Ivens, Müller, Vogel en vele anderen: schippers, herbergiers, boeren en een meisje van een Pruisisch landgoed. Kijk rond, lees de verhalen en ontdek waar iedereen vandaan kwam.</p><p class="stil">Heb je een eigen bestand gekregen? <a href="#beheer">Open het onder Archief</a>, dan zie je hier je eigen familie.</p>`}
     <div class="rij"><a class="knop hoofd" href="#waaier">Bekijk de stamboom</a><a class="knop" href="#band">Hoe ben ik familie van…?</a><a class="knop" href="#verhalen">Verhalen</a><a class="knop" href="#kaart">Kaart</a></div></div>
     <div id="wjdvak">${wistJeDat(vo)}</div>
-    ${eigen ? rij(1, 'Je ouders') + rij(2, 'Je grootouders') + rij(3, 'Je overgrootouders') + rij(4, 'Je betovergrootouders') : ''}
+    ${eigen ? kwartier() : ''}
     ${mijnV.length ? `<h3>${eigen ? 'Verhalen over jouw voorouders' : 'Verhalen'}</h3><div class="vlijst">${mijnV.slice(0, 6).map(x => `<a class="vkaart" href="#verhaal-${esc(x.id)}"><img src="${esc(beeldVan(x.beeld)?.src || '')}" alt=""><span><b>${esc(x.titel)}</b><br>${esc(x.ondertitel)}</span></a>`).join('')}</div>` : ''}`;
 }
 $('#tab-welkom').addEventListener('click', e => {

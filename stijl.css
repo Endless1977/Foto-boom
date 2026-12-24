@@ -201,3 +201,17 @@ a.knop.hoofd{color:var(--zwaan)}
 .brief:not(.dicht) .inkijk{display:none}
 .brief button.open{all:unset;cursor:pointer;float:right;font-size:.85rem;text-decoration:underline}
 #briefzoek{max-width:24rem}
+
+/* kwartier op de welkompagina: generaties op hun plek, met lijnen ertussen */
+.kwartier{overflow-x:auto;padding-bottom:.4rem}
+.kwrij h3{margin:.9rem 0 0}
+.kwrij.ik{display:flex;justify-content:center}
+.kwartier .gezichten{display:grid;grid-template-columns:repeat(var(--kol),minmax(5.6rem,1fr));gap:.4rem;min-width:calc(var(--kol) * 5.8rem);justify-items:center}
+.kwartier .gezichten button{width:100%;max-width:9.5rem}
+.kwartier .gezichten img,.kwartier .gezichten .letter{width:min(6.5rem,90%);height:auto;aspect-ratio:1}
+.kwartier .gezichten b{font-size:clamp(.78rem,1.6vw,1rem);line-height:1.1}
+.kwartier .gezichten span{font-size:clamp(.7rem,1.3vw,.9rem)}
+.kwartier .leeg{min-height:1px}
+svg.lijnen{display:block;width:100%;height:1.5rem;margin:.15rem 0 .35rem;min-width:calc(var(--kol) * 5.8rem)}
+svg.lijnen path{fill:none;stroke:var(--golf);stroke-width:2.5;stroke-linejoin:round}
+@media(max-width:640px){.kwartier .gezichten{min-width:calc(var(--kol) * 4.6rem)}svg.lijnen{height:1.1rem}}
