@@ -1,7 +1,7 @@
 // Openbare gegevens: alleen mensen die zijn overleden of ruim 100 jaar geleden zijn geboren.
 // De rest staat hier als "afgeschermd". Hun namen komen uit het privébestand, dat nooit in deze repo hoort.
 window.STAMBOOM = {
- "uitgave": "2026-12-24 13:30",
+ "uitgave": "2026-12-24 15:14",
  "start": "k1",
  "personen": [
   {
@@ -2534,10 +2534,15 @@ window.STAMBOOM = {
     {
      "soort": "publicatie",
      "tekst": "Kwartierlijst Van Zeeland 's-Gravenhage, samengesteld door W. van Zeeland, uitgave 8 november 1988, met hoofdkwartierstaat en gezinsbladen uit 1974 (scans via de familie, december 2026)"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijksakte 's-Gravenhage 27-02-1929, Haags Gemeentearchief 0335-01 inv. 1020, akte B228",
+     "url": "https://www.openarchieven.nl/hga:C4AE8F8C-3DB5-4B73-8664-E6DF8E9B21BC"
     }
    ],
    "ovl": "1974",
-   "notitie": "Volgens het gezinsblad van Wouter van Zeeland: overleden in 1974, getrouwd op 27 februari 1929 met Dirkje Pronk (geboren in Scheveningen op 6 oktober 1905), dochter van Wouter Pronk en Jobje Roeleveld. Hun zoon Wouter van Zeeland (geboren in Den Haag op 16 februari 1933) stelde de kwartierstaat samen. Over de sterfdatum spreken zijn eigen stukken elkaar tegen: de hoofdstaat noemt 17 september 1974, het gezinsblad en de kwartierlijst 17 juli 1974."
+   "notitie": "Volgens het gezinsblad van Wouter van Zeeland: overleden in 1974, getrouwd op 27 februari 1929 met Dirkje Pronk (geboren in Scheveningen op 6 oktober 1905), dochter van Wouter Pronk en Jobje Roeleveld. Hun zoon Wouter van Zeeland (geboren in Den Haag op 16 februari 1933) stelde de kwartierstaat samen. Over de sterfdatum spreken zijn eigen stukken elkaar tegen: de hoofdstaat noemt 17 september 1974, het gezinsblad en de kwartierlijst 17 juli 1974.\n\nDe trouwakte van 27 februari 1929 bevestigt de datum: Lambertus Johannes Jacobus Hendricus van Zeeland, 25 jaar, trambestuurder, zoon van Wilhelmus Hendricus van Zeeland (magazijnknecht) en Gijsje van der Loo, trouwde met Dirkje Pronk, 23 jaar, dochter van Wouter Pronk (kuiper) en Jobje Roeleveld. In de getypte kwartierlijst van 1988 staat 29 februari 1929, maar 1929 was geen schrikkeljaar."
   },
   {
    "id": "b31",
