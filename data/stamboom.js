@@ -1,7 +1,7 @@
 // Openbare gegevens: alleen mensen die zijn overleden of ruim 100 jaar geleden zijn geboren.
 // De rest staat hier als "afgeschermd". Hun namen komen uit het privébestand, dat nooit in deze repo hoort.
 window.STAMBOOM = {
- "uitgave": "2026-12-24 21:09",
+ "uitgave": "2026-12-25 12:58",
  "start": "k1",
  "personen": [
   {
@@ -158,7 +158,7 @@ window.STAMBOOM = {
    "gebplaats": "Den Haag",
    "vader": "k26",
    "moeder": "k27",
-   "notitie": "De familie noemde 1898 als geboortejaar; de gezinskaart geeft 6 mei 1897. In de trouwakte van haar ouders uit 1900 staat zij als kind vermeld.\n\nVolgens de familie was zij wees. De akten van Den Haag passen daarbij: haar vader overleed in 1901, toen zij 4 was, haar broertje Johannes Karel in januari 1902 en haar moeder in december 1906. Goo was toen 9 jaar. Bij wie zij daarna opgroeide, is nog niet bekend.\n\nMet haar man en kinderen woonde zij in de Van Vlotenstraat 60 in Den Haag (doorgegeven door de familie).",
+   "notitie": "De familie noemde 1898 als geboortejaar; de gezinskaart geeft 6 mei 1897. In de trouwakte van haar ouders uit 1900 staat zij als kind vermeld.\n\nVolgens de familie was zij wees. De akten van Den Haag passen daarbij: haar vader overleed in 1901, toen zij 4 was, haar broertje Johannes Karel in januari 1902 en haar moeder in december 1906. Goo was toen 9 jaar. Bij wie zij daarna opgroeide, is nog niet bekend.\n\nMet haar man en kinderen woonde zij in de Van Vlotenstraat 60 in Den Haag (doorgegeven door de familie).\n\nVolgens Aldo van Zeeland is Goo in 1981 overleden.",
    "bronnen": [
     {
      "soort": "akte",
@@ -182,8 +182,14 @@ window.STAMBOOM = {
     {
      "soort": "familie",
      "tekst": "Verteld door familie, december 2026"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Stamboom Van Zeeland (A. v Z.)",
+     "url": "https://www.genealogieonline.nl/stamboom_van_zeeland/I45283471.php"
     }
-   ]
+   ],
+   "ovl": "1981"
   },
   {
    "id": "k14",
@@ -856,7 +862,7 @@ window.STAMBOOM = {
      "plaats": "Den Haag"
     }
    ],
-   "notitie": "Geboorte- en overlijdensdatum zijn die van de akte. De overlijdensakte noemt 43 jaar, terwijl hij volgens zijn geboorteakte 46 was. Naam en beroep komen wel precies overeen.",
+   "notitie": "Geboorte- en overlijdensdatum zijn die van de akte. De overlijdensakte noemt 43 jaar, terwijl hij volgens zijn geboorteakte 46 was. Naam en beroep komen wel precies overeen.\n\nVan Lambertus Joannes en Johanna Petronella zijn zeven kinderen bekend, van wie er vier jong overleden: Dirk Cornelis August (zeven maanden), Johanna Petronella Catharina (vier jaar), Karel Constant (twee jaar) en Ludovicus Petrus (vierentwintig jaar). Lambertus Johannes werd 33. Alleen Wilhelmus Hendricus en Sophia Maria werden oud.",
    "bronnen": [
     {
      "soort": "akte",
@@ -872,6 +878,11 @@ window.STAMBOOM = {
      "soort": "akte",
      "tekst": "Overlijden Den Haag, akte 2056",
      "url": "https://www.openarchieven.nl/hga:F950969E-4740-44D0-BCAA-19654595C41A"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Stamboom Van Zeeland (A. v Z.)",
+     "url": "https://www.genealogieonline.nl/stamboom_van_zeeland/I45283471.php"
     }
    ]
   },
@@ -2465,10 +2476,15 @@ window.STAMBOOM = {
     {
      "soort": "publicatie",
      "tekst": "Kwartierlijst Van Zeeland 's-Gravenhage, samengesteld door W. van Zeeland, uitgave 8 november 1988, met hoofdkwartierstaat en gezinsbladen uit 1974 (scans via de familie, december 2026)"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Stamboom Van Zeeland (A. v Z.)",
+     "url": "https://www.genealogieonline.nl/stamboom_van_zeeland/I45283471.php"
     }
    ],
    "ovl": "18-06-1983",
-   "notitie": "Volgens het gezinsblad van Wouter van Zeeland: overleden op 18 juni 1983, getrouwd met Dirk Bronstijn."
+   "notitie": "Volgens het gezinsblad van Wouter van Zeeland: overleden op 18 juni 1983, getrouwd met Dirk Bronstijn.\n\nVolgens Aldo van Zeeland overleed zij op 18 augustus 1983; het gezinsblad van Wouter noemt 18 juni 1983."
   },
   {
    "id": "b12b",
@@ -2512,9 +2528,16 @@ window.STAMBOOM = {
     {
      "soort": "publicatie",
      "tekst": "Kwartierlijst Van Zeeland 's-Gravenhage, samengesteld door W. van Zeeland, uitgave 8 november 1988, met hoofdkwartierstaat en gezinsbladen uit 1974 (scans via de familie, december 2026)"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Stamboom Van Zeeland (A. v Z.)",
+     "url": "https://www.genealogieonline.nl/stamboom_van_zeeland/I45283471.php"
     }
    ],
-   "notitie": "Volgens het gezinsblad van Wouter van Zeeland: getrouwd op 14 maart 1928 met H. A. Uding."
+   "notitie": "Volgens het gezinsblad van Wouter van Zeeland: getrouwd op 14 maart 1928 met H. A. Uding.\n\nVolgens Aldo van Zeeland overleed zij op 3 augustus 1934 in Den Haag, 33 jaar oud.",
+   "ovl": "03-08-1934",
+   "ovlplaats": "Den Haag"
   },
   {
    "id": "b12d",
@@ -2539,10 +2562,15 @@ window.STAMBOOM = {
      "soort": "akte",
      "tekst": "Huwelijksakte 's-Gravenhage 27-02-1929, Haags Gemeentearchief 0335-01 inv. 1020, akte B228",
      "url": "https://www.openarchieven.nl/hga:C4AE8F8C-3DB5-4B73-8664-E6DF8E9B21BC"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Stamboom Van Zeeland (A. v Z.)",
+     "url": "https://www.genealogieonline.nl/stamboom_van_zeeland/I45283471.php"
     }
    ],
-   "ovl": "1974",
-   "notitie": "Volgens het gezinsblad van Wouter van Zeeland: overleden in 1974, getrouwd op 27 februari 1929 met Dirkje Pronk (geboren in Scheveningen op 6 oktober 1905), dochter van Wouter Pronk en Jobje Roeleveld. Hun zoon Wouter van Zeeland (geboren in Den Haag op 16 februari 1933) stelde de kwartierstaat samen. Over de sterfdatum spreken zijn eigen stukken elkaar tegen: de hoofdstaat noemt 17 september 1974, het gezinsblad en de kwartierlijst 17 juli 1974.\n\nDe trouwakte van 27 februari 1929 bevestigt de datum: Lambertus Johannes Jacobus Hendricus van Zeeland, 25 jaar, trambestuurder, zoon van Wilhelmus Hendricus van Zeeland (magazijnknecht) en Gijsje van der Loo, trouwde met Dirkje Pronk, 23 jaar, dochter van Wouter Pronk (kuiper) en Jobje Roeleveld. In de getypte kwartierlijst van 1988 staat 29 februari 1929, maar 1929 was geen schrikkeljaar."
+   "ovl": "17-09-1974",
+   "notitie": "Volgens het gezinsblad van Wouter van Zeeland: overleden in 1974, getrouwd op 27 februari 1929 met Dirkje Pronk (geboren in Scheveningen op 6 oktober 1905), dochter van Wouter Pronk en Jobje Roeleveld. Hun zoon Wouter van Zeeland (geboren in Den Haag op 16 februari 1933) stelde de kwartierstaat samen. Over de sterfdatum spreken zijn eigen stukken elkaar tegen: de hoofdstaat noemt 17 september 1974, het gezinsblad en de kwartierlijst 17 juli 1974.\n\nDe trouwakte van 27 februari 1929 bevestigt de datum: Lambertus Johannes Jacobus Hendricus van Zeeland, 25 jaar, trambestuurder, zoon van Wilhelmus Hendricus van Zeeland (magazijnknecht) en Gijsje van der Loo, trouwde met Dirkje Pronk, 23 jaar, dochter van Wouter Pronk (kuiper) en Jobje Roeleveld. In de getypte kwartierlijst van 1988 staat 29 februari 1929, maar 1929 was geen schrikkeljaar.\n\nZijn sterfdatum is 17 september 1974; de hoofdkwartierstaat had het dus bij het rechte eind en de getypte lijst niet. Zijn vrouw Dirkje Pronk overleed in 1997, 91 jaar oud. Hun zoon Wouter van Zeeland (1933), de samensteller van de kwartierstaat, overleed op 4 november 2020 in Schiedam."
   },
   {
    "id": "b31",
@@ -4165,15 +4193,168 @@ window.STAMBOOM = {
    "voornamen": "Lambertus Johannes",
    "achternaam": "van Zeeland",
    "geslacht": "m",
+   "geb": "23-05-1852",
+   "gebplaats": "Den Haag",
+   "ovl": "13-10-1885",
    "vader": "k48",
    "moeder": "k49",
-   "ovl": "voor juni 1889",
-   "notitie": "Een broer van Wilhelmus Hendricus, vernoemd naar hun vader. Hij overleed jong: op 12 juni 1889 hertrouwde zijn weduwe Anna Maria Pieternella Kersbergen in Den Haag met Arie Cornelis van Veen. Hun kind werd bij dat huwelijk erkend en ging als Van Veen door het leven. Gevonden via Aldo van Zeeland, december 2026.",
+   "notitie": "De oudste broer van Wilhelmus Hendricus, vernoemd naar hun vader. Hij werd 33 jaar. Zijn weduwe Anna Maria Pieternella Kersenbergen hertrouwde op 12 juni 1889 in Den Haag met Arie Cornelis van Veen; hun kind werd bij dat huwelijk erkend en ging als Van Veen door het leven. In 1882 kregen zij al een kind dat op de dag van de geboorte overleed.",
    "bronnen": [
     {
      "soort": "akte",
      "tekst": "Huwelijksakte 's-Gravenhage 12-06-1889, aktenr. 554, Haags Gemeentearchief",
      "url": "https://www.openarchieven.nl/hga:1EA9E5E5-0AE8-404B-AC71-C37CD19054CA"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Stamboom Van Zeeland (A. v Z.)",
+     "url": "https://www.genealogieonline.nl/stamboom_van_zeeland/I45283471.php"
+    }
+   ]
+  },
+  {
+   "id": "b24bp",
+   "voornamen": "Anna Maria Pieternella",
+   "achternaam": "Kersenbergen",
+   "geslacht": "v",
+   "geb": "20-02-1857",
+   "ovl": "06-08-1933",
+   "ovlplaats": "Den Haag",
+   "beroep": "strijkster",
+   "vader": "b24bv",
+   "moeder": "b24bm",
+   "notitie": "Weduwe van Lambertus Johannes van Zeeland. Hertrouwd op 12 juni 1889 in Den Haag met Arie Cornelis van Veen, bediende. In de trouwakte staat haar naam als Kersbergen; Aldo van Zeeland noteert Kersenbergen.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijksakte 's-Gravenhage 12-06-1889, aktenr. 554, Haags Gemeentearchief",
+     "url": "https://www.openarchieven.nl/hga:1EA9E5E5-0AE8-404B-AC71-C37CD19054CA"
+    }
+   ]
+  },
+  {
+   "id": "b24bv",
+   "voornamen": "Arnoldus",
+   "achternaam": "Kersbergen",
+   "geslacht": "m",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijksakte 's-Gravenhage 12-06-1889, aktenr. 554, Haags Gemeentearchief",
+     "url": "https://www.openarchieven.nl/hga:1EA9E5E5-0AE8-404B-AC71-C37CD19054CA"
+    }
+   ]
+  },
+  {
+   "id": "b24bm",
+   "voornamen": "Petronella Elisabeth",
+   "achternaam": "van Vloodorp",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijksakte 's-Gravenhage 12-06-1889, aktenr. 554, Haags Gemeentearchief",
+     "url": "https://www.openarchieven.nl/hga:1EA9E5E5-0AE8-404B-AC71-C37CD19054CA"
+    }
+   ]
+  },
+  {
+   "id": "b24c",
+   "voornamen": "Ludovicus Petrus",
+   "achternaam": "van Zeeland",
+   "geslacht": "m",
+   "geb": "07-09-1854",
+   "gebplaats": "Den Haag",
+   "ovl": "02-03-1879",
+   "ovlplaats": "Den Haag",
+   "vader": "k48",
+   "moeder": "k49",
+   "notitie": "Een broer van Wilhelmus Hendricus; hij werd 24 jaar. Zijn voornaam Ludovicus komt in deze tak vaker voor.",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Stamboom Van Zeeland (A. v Z.)",
+     "url": "https://www.genealogieonline.nl/stamboom_van_zeeland/I45283471.php"
+    }
+   ]
+  },
+  {
+   "id": "b24d",
+   "voornamen": "Dirk Cornelis August",
+   "achternaam": "van Zeeland",
+   "geslacht": "m",
+   "geb": "05-05-1857",
+   "gebplaats": "Den Haag",
+   "ovl": "02-01-1858",
+   "ovlplaats": "Den Haag",
+   "vader": "k48",
+   "moeder": "k49",
+   "notitie": "Zeven maanden oud geworden.",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Stamboom Van Zeeland (A. v Z.)",
+     "url": "https://www.genealogieonline.nl/stamboom_van_zeeland/I45283471.php"
+    }
+   ]
+  },
+  {
+   "id": "b24e",
+   "voornamen": "Johanna Petronella Catharina",
+   "achternaam": "van Zeeland",
+   "geslacht": "v",
+   "geb": "20-03-1859",
+   "gebplaats": "Den Haag",
+   "ovl": "02-04-1863",
+   "ovlplaats": "Den Haag",
+   "vader": "k48",
+   "moeder": "k49",
+   "notitie": "Vier jaar oud geworden.",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Stamboom Van Zeeland (A. v Z.)",
+     "url": "https://www.genealogieonline.nl/stamboom_van_zeeland/I45283471.php"
+    }
+   ]
+  },
+  {
+   "id": "b24f",
+   "voornamen": "Sophia Maria",
+   "achternaam": "van Zeeland",
+   "geslacht": "v",
+   "geb": "09-06-1864",
+   "gebplaats": "Den Haag",
+   "ovl": "19-09-1941",
+   "ovlplaats": "Den Haag",
+   "vader": "k48",
+   "moeder": "k49",
+   "notitie": "Een zus van Wilhelmus Hendricus; zij werd 77 jaar.",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Stamboom Van Zeeland (A. v Z.)",
+     "url": "https://www.genealogieonline.nl/stamboom_van_zeeland/I45283471.php"
+    }
+   ]
+  },
+  {
+   "id": "b24g",
+   "voornamen": "Karel Constant",
+   "achternaam": "van Zeeland",
+   "geslacht": "m",
+   "geb": "08-10-1868",
+   "gebplaats": "Den Haag",
+   "ovl": "22-10-1870",
+   "ovlplaats": "Den Haag",
+   "vader": "k48",
+   "moeder": "k49",
+   "notitie": "Twee jaar oud geworden. Zijn vader overleed een jaar voor hem.",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Stamboom Van Zeeland (A. v Z.)",
+     "url": "https://www.genealogieonline.nl/stamboom_van_zeeland/I45283471.php"
     }
    ]
   },
