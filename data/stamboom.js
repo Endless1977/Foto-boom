@@ -1,7 +1,7 @@
 // Openbare gegevens: alleen mensen die zijn overleden of ruim 100 jaar geleden zijn geboren.
 // De rest staat hier als "afgeschermd". Hun namen komen uit het privébestand, dat nooit in deze repo hoort.
 window.STAMBOOM = {
- "uitgave": "2026-12-25 15:10",
+ "uitgave": "2026-12-27 21:20",
  "start": "k1",
  "personen": [
   {
@@ -158,8 +158,13 @@ window.STAMBOOM = {
    "gebplaats": "Den Haag",
    "vader": "k26",
    "moeder": "k27",
-   "notitie": "De familie noemde 1898 als geboortejaar; de gezinskaart geeft 6 mei 1897. In de trouwakte van haar ouders uit 1900 staat zij als kind vermeld.\n\nVolgens de familie was zij wees. De akten van Den Haag passen daarbij: haar vader overleed in 1901, toen zij 4 was, haar broertje Johannes Karel in januari 1902 en haar moeder in december 1906. Goo was toen 9 jaar. Bij wie zij daarna opgroeide, is nog niet bekend.\n\nMet haar man en kinderen woonde zij in de Van Vlotenstraat 60 in Den Haag (doorgegeven door de familie).\n\nVolgens Aldo van Zeeland is Goo in 1981 overleden.",
+   "notitie": "De familie noemde 1898 als geboortejaar; de gezinskaart geeft 6 mei 1897. In de trouwakte van haar ouders uit 1900 staat zij als kind vermeld.\n\nZij is geboren als Margaretha Brinkman. In haar geboorteakte van 8 mei 1897 staat alleen haar moeder, Johanna Everdina Brinkman, naaister; een vader wordt niet genoemd. In de aantekening erbij staat dat Johannes Karel Vogel haar heeft erkend bij zijn huwelijk met haar moeder. Zij was toen ruim tweeenhalf en kreeg daarmee de naam Vogel. Over die trouwdatum lopen de bronnen een dag uiteen: de trouwakte geeft 31 januari 1900, de aantekening bij de geboorteakte 30 januari 1900.\n\nVolgens de familie was zij wees. De akten van Den Haag passen daarbij: haar vader overleed in 1901, toen zij 4 was, haar broertje Johannes Karel in januari 1902 en haar moeder in december 1906. Goo was toen 9 jaar. Bij wie zij daarna opgroeide, is nog niet bekend.\n\nMet haar man en kinderen woonde zij in de Van Vlotenstraat 60 in Den Haag (doorgegeven door de familie).\n\nVolgens Aldo van Zeeland is Goo in 1981 overleden.",
    "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Geboorte Den Haag 1897, akte 2087",
+     "url": "https://www.openarchieven.nl/hga:884D1B31-8E23-408B-9BBB-8B52E543D1D3"
+    },
     {
      "soort": "akte",
      "tekst": "Trouwboekje van Wilhelmus van Zeeland en Margaretha Vogel, Den Haag 17-09-1919 (in bezit van de familie)"
