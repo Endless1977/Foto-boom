@@ -6,7 +6,10 @@
 <meta name="robots" content="noindex">
 <title>Familiearchief Zuijdervliet en Van Zeeland</title>
 <link rel="icon" href="img/wapen.png">
-<link rel="stylesheet" href="stijl.css?v=20261224a">
+<link rel="stylesheet" href="stijl.css?v=20261227b">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#1d3a5f">
+  <link rel="apple-touch-icon" href="img/app-192.png">
 </head>
 <body>
 <header class="kop">
@@ -92,10 +95,13 @@
     <p id="stand"></p>
     <div class="acties">
       <label class="knop hoofd">Bestand openen<input id="open" type="file" accept=".json,.zip,application/json,application/zip"></label>
+      <button id="installeer" hidden>Op mijn beginscherm zetten</button>
       <button id="bewaar">Archief opslaan als zip</button>
       <button id="gedcom">Stamboom opslaan als GEDCOM</button>
       <button id="wis" class="weg">Alles van dit apparaat wissen</button>
     </div>
+    <p id="opslagstand" class="stil"></p>
+
     <h3>Waar staan de gegevens?</h3>
     <p>Alles wat je toevoegt of opent blijft in deze browser op dit apparaat. Er wordt niets naar GitHub of naar een server gestuurd. Een ander apparaat ziet het dus pas als je daar de zip opent.</p>
     <p>Browsers kunnen opgeslagen gegevens opruimen. Sla daarom na elke sessie een zip op. Die bevat de originele foto's, de bijschriften en alle personen.</p>
@@ -104,11 +110,11 @@
 </main>
 
 <dialog id="paneel" aria-label="Details"></dialog>
-<script src="data/stamboom.js?v=20261224a"></script>
-<script src="data/plaatsen.js?v=20261224a"></script>
-<script src="data/wistjedat.js?v=20261224a"></script>
-<script src="data/verhalen.js?v=20261224a"></script>
-<script src="zip.js?v=20261224a"></script>
-<script src="app.js?v=20261224a"></script>
+<script src="data/stamboom.js?v=20261227b"></script>
+<script src="data/plaatsen.js?v=20261227b"></script>
+<script src="data/wistjedat.js?v=20261227b"></script>
+<script src="data/verhalen.js?v=20261227b"></script>
+<script src="zip.js?v=20261227b"></script>
+<script src="app.js?v=20261227b"></script>
 </body>
 </html>

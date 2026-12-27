@@ -400,8 +400,8 @@ $('#bewaar').onclick = async e => {
   } catch (x) { alert(x.message); }
   e.target.disabled = false;
 };
-$('#open').onchange = $('#openBegin').onchange = async e => {
-  const f = e.target.files[0]; e.target.value = ''; if (!f) return;
+async function leesArchief(f) {
+  if (!f) return;
   try {
     const zip = /\.zip$/i.test(f.name) ? await Zip.lees(f) : null, tekst = zip ? zip.get('archief.json') : f;
     if (!tekst) throw new Error('In deze zip zit geen archief.json. Kies een zip die hier is opgeslagen.');
@@ -421,10 +421,74 @@ $('#open').onchange = $('#openBegin').onchange = async e => {
     try { localStorage.uitgave = j.uitgave || ''; if (j.stam) localStorage.stam = j.stam; if (j.begin) localStorage.begin = j.begin; if ((j.verhalen || []).length) localStorage.verhalen = JSON.stringify(j.verhalen); else localStorage.removeItem('verhalen'); if (j.albums) localStorage.albums = JSON.stringify(j.albums); if ((j.brieven || []).length) localStorage.brieven = JSON.stringify(j.brieven); else localStorage.removeItem('brieven'); } catch {}
     if (j.begin) begin = midden = j.begin;
     if (j.stam) stamouder = j.stam;
+    await blijvend();
     await laad(); teken(); meld(`Geopend (uitgave ${j.uitgave || 'onbekend'}): ${ps.length} personen, ${fs.length} foto's en ${(j.taken || []).length} zoekvragen.${mis ? ` ${mis} foto's ontbraken in de zip.` : ''}`);
     if (location.hash === '#begin') { location.hash = 'families'; scrollTo(0, 0); }
   } catch (x) { alert(x.message); }
 };
+
+$('#open').onchange = $('#openBegin').onchange = async e => { const f = e.target.files[0]; e.target.value = ''; await leesArchief(f); };
+
+/* ---------- als app op het beginscherm ---------- */
+let installeren = null;
+addEventListener('beforeinstallprompt', e => { e.preventDefault(); installeren = e; toonInstalleer(); });
+addEventListener('appinstalled', () => { installeren = null; toonInstalleer(); blijvend(); });
+
+function alsApp() { return matchMedia('(display-mode: standalone)').matches || navigator.standalone; }
+
+function toonInstalleer() {
+  const kaart = $('#appkaart'), k = $('#installeer');
+  const kan = !alsApp();
+  if (k) k.hidden = !kan || !installeren;
+  if (kaart) {
+    kaart.hidden = !kan;
+    const knop = $('#appknop'), uitleg = $('#appuitleg');
+    if (knop) knop.hidden = !installeren;
+    if (uitleg) uitleg.hidden = !!installeren;
+  }
+}
+
+async function blijvend() {
+  try {
+    if (!navigator.storage?.persist) return null;
+    if (await navigator.storage.persisted()) return true;
+    return await navigator.storage.persist();
+  } catch { return null; }
+}
+
+async function opslagTekst() {
+  try {
+    const vast = await navigator.storage?.persisted?.();
+    if (vast) return 'Deze app mag je gegevens blijvend bewaren; de browser ruimt ze niet zomaar op.';
+    if (matchMedia('(display-mode: standalone)').matches) return 'Je gebruikt de app, maar blijvende opslag is nog niet toegekend. Open een archief, dan wordt het opnieuw gevraagd.';
+    return 'Zet de site op je beginscherm, dan blijven je gegevens veel beter bewaard.';
+  } catch { return ''; }
+}
+
+/* een zip die vanuit een ander programma is gedeeld */
+async function gedeeldBestand() {
+  if (!new URLSearchParams(location.search).has('gedeeld')) return;
+  history.replaceState(null, '', location.pathname + location.hash);
+  try {
+    const c = await caches.open('fa-deel'), r = await c.match('/gedeeld');
+    if (!r) return;
+    await c.delete('/gedeeld');
+    const naam = decodeURIComponent(r.headers.get('x-naam') || 'archief.zip');
+    const f = new File([await r.blob()], naam);
+    if (confirm(`Het bestand ${naam} openen in het familiearchief?`)) await leesArchief(f);
+  } catch {}
+}
+
+if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+async function vraagInstalleren() {
+  if (!installeren) return;
+  installeren.prompt(); await installeren.userChoice; installeren = null; toonInstalleer();
+}
+$('#installeer').onclick = vraagInstalleren;
+
+
+addEventListener('load', () => { toonInstalleer(); gedeeldBestand(); opslagTekst().then(t => { const p = $('#opslagstand'); if (p) p.textContent = t; }); });
+
 $('#wis').onclick = async () => {
   if (!confirm('Alle eigen gegevens en foto\'s van dit apparaat wissen? Dit kan niet ongedaan worden gemaakt. Heb je een zip opgeslagen?')) return;
   await Promise.all(['personen', 'fotos', 'taken'].map(v => DB.leeg(v))); try { ['uitgave', 'stam', 'begin', 'verhalen', 'albums', 'brieven'].forEach(k => localStorage.removeItem(k)); } catch {} begin = midden = STAMBOOM.start; stamouder = 'k8'; await laad(); teken(); meld('Alles van dit apparaat is gewist.');
@@ -741,10 +805,19 @@ function tekenWelkom() {
       : `<h2>Welkom bij het familiearchief</h2><p>Hier staan de families Zuijdervliet en Van Zeeland, met de Ivens, Müller, Vogel en vele anderen: schippers, herbergiers, boeren en een meisje van een Pruisisch landgoed. Kijk rond, lees de verhalen en ontdek waar iedereen vandaan kwam.</p><p class="stil">Heb je een eigen bestand gekregen? <a href="#beheer">Open het onder Archief</a>, dan zie je hier je eigen familie.</p>`}
     <div class="rij"><a class="knop hoofd" href="#waaier">Bekijk de stamboom</a><a class="knop" href="#band">Hoe ben ik familie van…?</a><a class="knop" href="#verhalen">Verhalen</a><a class="knop" href="#kaart">Kaart</a></div></div>
     <div id="wjdvak">${wistJeDat(vo)}</div>
+    <div class="appkaart" id="appkaart" hidden>
+      <h3>Zet het archief als app op je telefoon</h3>
+      <p>Dan staat het bij je andere apps, opent het met een tik, werkt het ook zonder internet en blijven je eigen gegevens veel beter bewaard.</p>
+      <button id="appknop" class="knop hoofd" hidden>Nu installeren</button>
+      <p id="appuitleg" class="stil" hidden>Op Android: tik op de drie puntjes rechtsboven in de browser en kies <b>App installeren</b> of <b>Toevoegen aan startscherm</b>. Op een iPhone: tik onderin op het deelteken en kies <b>Zet op beginscherm</b>.</p>
+    </div>
     ${eigen ? kwartier() : ''}
     ${mijnV.length ? `<h3>${eigen ? 'Verhalen over jouw voorouders' : 'Verhalen'}</h3><div class="vlijst">${mijnV.slice(0, 6).map(x => `<a class="vkaart" href="#verhaal-${esc(x.id)}"><img src="${esc(beeldVan(x.beeld)?.src || '')}" alt=""><span><b>${esc(x.titel)}</b><br>${esc(x.ondertitel)}</span></a>`).join('')}</div>` : ''}`;
+  toonInstalleer();
 }
+
 $('#tab-welkom').addEventListener('click', e => {
+  if (e.target.closest('#appknop')) return vraagInstalleren();
   const p = e.target.closest('[data-persoon]'); if (p) toonPersoon(p.dataset.persoon);
   if (e.target.closest('.wjdnog')) { const ik = P.get(begin); $('#wjdvak').innerHTML = wistJeDat(ik && !ik.afgeschermd ? new Map([...voorouders(begin)].filter(([, x]) => x.n > 0).map(([i, x]) => [i, x.n])) : null); }
 });

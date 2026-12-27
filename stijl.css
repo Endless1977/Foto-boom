@@ -215,3 +215,10 @@ a.knop.hoofd{color:var(--zwaan)}
 svg.lijnen{display:block;width:100%;height:1.5rem;margin:.15rem 0 .35rem;min-width:calc(var(--kol) * 5.8rem)}
 svg.lijnen path{fill:none;stroke:var(--golf);stroke-width:2.5;stroke-linejoin:round}
 @media(max-width:640px){.kwartier .gezichten{min-width:calc(var(--kol) * 4.6rem)}svg.lijnen{height:1.1rem}}
+
+/* app-op-telefoon kaart */
+.appkaart{border:2px solid var(--inkt);background:var(--zwaan);padding:1rem 1.1rem;margin:1.2rem 0;border-radius:2px}
+.appkaart h3{margin:0 0 .3rem}
+.appkaart p{margin:.3rem 0 .7rem}
+.appkaart .knop{display:inline-block}
+.appkaart p.stil{margin-bottom:0;font-size:.92rem}
