@@ -56,6 +56,36 @@ function voegSamen() {
 
 const naam = p => p.schakel || p.afgeschermd ? p.schakel || 'Afgeschermd' : [p.voornamen, p.achternaam].filter(Boolean).join(' ') || 'Naam onbekend';
 const jaar = d => (String(d ?? '').match(/\d{4}/) || [''])[0];
+// Leeftijdsteller: hoe oud iemand is, of zou zijn geweest
+const ontleed = d => {
+  const t = String(d ?? '').trim(); if (!t || !/\d{4}/.test(t)) return null;
+  const M = ['januari','februari','maart','april','mei','juni','juli','augustus','september','oktober','november','december'];
+  let m = t.match(/(\d{1,2})-(\d{1,2})-(\d{4})/);
+  if (m) return { j: +m[3], m: +m[2], d: +m[1], precies: !/ca|voor|na|\?/i.test(t) };
+  m = t.match(new RegExp('(' + M.join('|') + ')\\s+(\\d{4})', 'i'));
+  if (m) return { j: +m[2], m: M.indexOf(m[1].toLowerCase()) + 1, d: 1, precies: false };
+  return { j: +t.match(/\d{4}/)[0], m: 7, d: 1, precies: false };
+};
+const verschil = (a, b) => {
+  let j = b.j - a.j, mn = b.m - a.m, dg = b.d - a.d;
+  if (dg < 0) { mn--; dg += new Date(b.j, b.m - 1, 0).getDate(); }
+  if (mn < 0) { j--; mn += 12; }
+  return { j, mn, dg };
+};
+const nuStip = () => { const n = new Date(); return { j: n.getFullYear(), m: n.getMonth() + 1, d: n.getDate() }; };
+function leeftijd(p) {
+  const g = ontleed(p.geb); if (!g) return '';
+  const nu = nuStip(), zou = verschil(g, nu);
+  if (zou.j < 0 || zou.j > 400) return '';
+  const o = ontleed(p.ovl), dood = !!p.ovl, oud = zou.j > 110;
+  const jm = x => `${x.j} jaar` + (x.mn ? ` en ${x.mn} ${x.mn === 1 ? 'maand' : 'maanden'}` : '');
+  const net = x => g.precies ? jm(x) : `ongeveer ${x.j} jaar`;
+  if (!dood && !oud) return `<b>${net(zou)}</b> oud`;
+  let t = `zou nu <b>${net(zou)}</b> zijn`;
+  if (o) { const w = verschil(g, o); if (w.j >= 0 && w.j < 125) t += `, werd ${g.precies && o.precies ? jm(w) : `ongeveer ${w.j} jaar`}`; }
+  else if (!dood) t += ', maar het overlijden is nog niet bekend';
+  return t;
+}
 const jaren = p => { const g = jaar(p.geb), o = jaar(p.ovl); return g || o ? `${g ? (/voor/.test(p.geb) ? 'voor ' : /ca|ged/.test(p.geb) ? 'ca. ' : '') : ''}${g || '?'}${o ? '–' + o : ''}` : ''; };
 // Een onzekere persoon telt pas als bewezen zodra er een akte bij staat.
 // koppeling: de akten kloppen, maar de stap van die persoon naar zijn ouders is nog niet bewezen.
@@ -230,7 +260,7 @@ function toonPersoon(id) {
   const lijst = l => l.map(q => `<li>${plink(q)}</li>`).join('');
   paneel(`<h2>${esc(naam(p))}</h2>
     ${bewezen(p) ? '' : `<p class="zonderakte">${losseLijn(p) ? `Nog niet bevestigd. ${(p.bronnen || []).some(b => b.soort === 'akte') ? 'De akten van deze persoon zijn echt, maar' : 'De gegevens komen uit een online stamboom, en'} het is nog niet bewezen dat ${esc(naam(P.get(p.koppeling)))} van deze familie afstamt.` : onzeker(p) ? 'Onzeker. Het is niet bewezen dat deze persoon bij jullie voorouders hoort. Dit moet verder worden uitgezocht.' : 'Van deze persoon hebben we zelf nog geen akte gezien. Alles hieronder komt uit een online stamboom.'}</p>`}
-    <dl>${rij('Roepnaam', esc(p.roepnaam))}${rij('Geboren', esc([p.geb, p.gebplaats].filter(Boolean).join(', ')))}${rij('Overleden', esc([p.ovl, p.ovlplaats].filter(Boolean).join(', ')))}${rij('Beroep', esc(p.beroep))}
+    <dl>${rij('Roepnaam', esc(p.roepnaam))}${rij('Geboren', esc([p.geb, p.gebplaats].filter(Boolean).join(', ')))}${rij('Overleden', esc([p.ovl, p.ovlplaats].filter(Boolean).join(', ')))}${rij('Beroep', esc(p.beroep))}${rij('Leeftijd', leeftijd(p))}
     ${rij('Vader', va && plink(va))}${rij('Moeder', mo && plink(mo))}
     ${[...partners(p)].map(([q, h]) => rij('Partner', plink(P.get(q)) + (h.datum || h.plaats ? `<br><span class="stil">Getrouwd ${esc([h.datum, h.plaats].filter(Boolean).join(', '))}</span>` : ''))).join('')}</dl>
     ${p.notitie ? `<p>${esc(p.notitie).replace(/\n/g, '<br>')}</p>` : ''}
