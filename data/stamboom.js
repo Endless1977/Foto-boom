@@ -1,7 +1,7 @@
 // Openbare gegevens: alleen mensen die zijn overleden of ruim 100 jaar geleden zijn geboren.
 // De rest staat hier als "afgeschermd". Hun namen komen uit het privébestand, dat nooit in deze repo hoort.
 window.STAMBOOM = {
- "uitgave": "2026-12-28 15:56",
+ "uitgave": "2026-12-28 17:09",
  "start": "k1",
  "personen": [
   {
@@ -4010,7 +4010,7 @@ window.STAMBOOM = {
      "plaats": "Berkel en Rodenrijs"
     }
    ],
-   "notitie": "Vermoedelijke vader van Ko.\n\nWat ervoor pleit: hij trouwde tweeënhalf jaar voor haar geboorte in haar geboorteplaats, en de moeder van zijn vrouw heette Jacoba. Samen met de naam van zijn vrouw Maria geeft dat Jacoba Maria.\n\nIn de familie wordt verteld dat Ko's moeder waarschijnlijk Maria heette, dat het echtpaar in Berkel woonde en in de krant kwam omdat het zo lang getrouwd was, en dat haar vader rond Kerst in de jaren tachtig overleed. Op 4 juli 1979 zouden hij en Maria Bes zestig jaar getrouwd zijn geweest.\n\nIn december 2026 zijn dertien andere echtparen bekeken met een vader of bruidegom Van den Bulk, uit geboorteakten van oktober 1919 tot november 1920 en een huwelijk uit 1920 in Berkel. Bij geen van hen was de eerste voornaam van de vrouw Maria.\n\nWat ontbreekt: een akte waarop Ko en hij samen staan. Een echtpaar dat pas in 1921 trouwde, of ergens anders, kan gemist zijn.\n\nIn oktober 1920 kregen hij en Maria Bes een zoon, Johannes Jacobus.",
+   "notitie": "Vermoedelijke vader van Ko.\n\nWat ervoor pleit: hij trouwde tweeënhalf jaar voor haar geboorte in haar geboorteplaats, en de moeder van zijn vrouw heette Jacoba. Samen met de naam van zijn vrouw Maria geeft dat Jacoba Maria.\n\nIn de familie wordt verteld dat Ko's moeder waarschijnlijk Maria heette, dat het echtpaar in Berkel woonde en in de krant kwam omdat het zo lang getrouwd was, en dat haar vader rond Kerst in de jaren tachtig overleed. Op 4 juli 1979 zouden hij en Maria Bes zestig jaar getrouwd zijn geweest.\n\nIn december 2026 zijn dertien andere echtparen bekeken met een vader of bruidegom Van den Bulk, uit geboorteakten van oktober 1919 tot november 1920 en een huwelijk uit 1920 in Berkel. Bij geen van hen was de eerste voornaam van de vrouw Maria.\n\nWat ontbreekt: een akte waarop Ko en hij samen staan. Een echtpaar dat pas in 1921 trouwde, of ergens anders, kan gemist zijn.\n\nIn oktober 1920 kregen hij en Maria Bes een zoon, Johannes Jacobus.\n\nHij is rond 1980 overleden in Pijnacker en begraven in Berkel en Rodenrijs. De precieze datum is nog niet bekend; overlijdensakten van na 1975 zijn nog niet openbaar, dus die moet uit een rouwkaart, bidprentje of het grafregister komen.",
    "bronnen": [
     {
      "soort": "akte",
@@ -4021,8 +4021,14 @@ window.STAMBOOM = {
      "soort": "akte",
      "tekst": "Geboorte Berkel en Rodenrijs 14-10-1920, akte 98 (Johannes Jacobus)",
      "url": "https://www.openarchieven.nl/srt:A71D1728-8075-4401-A593-1C866764A992"
+    },
+    {
+     "soort": "familie",
+     "tekst": "Verteld door Jos Zuijdervliet, 28 december 2026"
     }
-   ]
+   ],
+   "ovl": "ca. 1980",
+   "ovlplaats": "Pijnacker"
   },
   {
    "id": "k11",
@@ -4034,7 +4040,7 @@ window.STAMBOOM = {
    "gebplaats": "Bergschenhoek",
    "vader": "k22",
    "moeder": "k23",
-   "notitie": "Vermoedelijke moeder van Ko. De trouwakte noemt haar 23 jaar. De geboortedag komt uit een online reconstructie van gezinnen in Zuid-Holland.",
+   "notitie": "Vermoedelijke moeder van Ko. De trouwakte noemt haar 23 jaar. De geboortedag komt uit een online reconstructie van gezinnen in Zuid-Holland.\n\nZij is rond dezelfde tijd overleden als haar man, dus omstreeks 1980, en vermoedelijk ook in Berkel en Rodenrijs begraven.",
    "bronnen": [
     {
      "soort": "akte",
@@ -4045,8 +4051,13 @@ window.STAMBOOM = {
      "soort": "stamboom",
      "tekst": "Bevolkingsreconstructie Zuid-Holland, gezin Bes en Van der Sman",
      "url": "https://genealogie.voorouder.nl/familygroup.php?familyID=F163749&tree=voorouders"
+    },
+    {
+     "soort": "familie",
+     "tekst": "Verteld door Jos Zuijdervliet, 28 december 2026"
     }
-   ]
+   ],
+   "ovl": "ca. 1980"
   },
   {
    "id": "k20",
