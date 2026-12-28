@@ -13,7 +13,7 @@ window.PLAATSEN = {
   roelofarendsveen: [52.200, 4.630], rotterdam: [51.922, 4.480], scheveningen: [52.105, 4.275],
   stompwijk: [52.090, 4.470], stoppeldijk: [51.320, 4.000], venlo: [51.370, 6.170], blerick: [51.370, 6.150],
   voorburg: [52.070, 4.360], waddinxveen: [52.045, 4.650], wateringen: [52.025, 4.270],
-  woithal: [53.930, 17.830], wojtal: [53.930, 17.830], 'zeeland (noord-brabant)': [51.700, 5.670],
+  woithal: [53.9003, 18.0430], wojtal: [53.9003, 18.0430], 'zeeland (noord-brabant)': [51.700, 5.670],
   eerbeek: [52.105, 6.060], haan: [51.193, 7.010], 'heeswijk-dinther': [51.650, 5.470], kwintsheul: [52.015, 4.255],
   ospel: [51.300, 5.780], schiedam: [51.917, 4.400], walsum: [51.530, 6.700], winschoten: [53.140, 7.035],
   zuidbroek: [53.165, 6.860], neudeck: [53.610, 19.270], ugchelen: [52.180, 5.940], vohwinkel: [51.235, 7.070], wolphaertstraat: [51.8925, 4.4870], 'van vlotenstraat': [52.0660, 4.3170]
