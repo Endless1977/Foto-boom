@@ -1,7 +1,7 @@
 // Openbare gegevens: alleen mensen die zijn overleden of ruim 100 jaar geleden zijn geboren.
 // De rest staat hier als "afgeschermd". Hun namen komen uit het privébestand, dat nooit in deze repo hoort.
 window.STAMBOOM = {
- "uitgave": "2026-12-29 16:13",
+ "uitgave": "2026-12-29 16:18",
  "start": "k1",
  "personen": [
   {
@@ -837,7 +837,7 @@ window.STAMBOOM = {
    "beroep": "Wegwerker bij de Nederlandse Spoorwegen",
    "vader": "k28",
    "moeder": "k29",
-   "notitie": "Oudere broer van Petrus Josephus. Hij trouwde op 23 juli 1924 in Rotterdam met Cornelia Steenvoorden. Zijn moeder Prudentia stond bij hen ingeschreven op de gezinskaart van Stompwijk. Hij werd 47 jaar.\n\nVolgens de familie had Alma een broer Adrian, die bij het spoor werkte en jong omkwam bij een treinongeluk. Van die broer is nog geen akte gevonden. Misschien zijn de twee door elkaar gehaald en gaat het verhaal over deze Adrianus, haar zwager. Dat is nog niet bewezen: hoe hij overleed, staat niet in de gegevens.\n\nMarga viel iets op in zijn overlijdensakte: de aangifte is gedaan door een veldwachter. Dat is geen detail maar een aanwijzing.\n\nDe akte is gelezen van een foto van het register. Er staat dat op 24 november 1938 voor de ambtenaar van de burgerlijke stand van Leidschendam verscheen Johan Theodorus (achternaam niet goed leesbaar), oud een en veertig jaren, gemeenteveldwachter, wonende te Leidschendam. Hij verklaarde dat op drie en twintig november, des middags ten half ... uur (het uur is op de foto niet scherp genoeg), in die gemeente is overleden Ivens, Adrianus, echtgenoot van Steenvoorden, Cornelia, oud zeven en veertig jaren, wegwerker Nederlandsche Spoorwegen, geboren te Graauw, zoon van Ivens, Judocus, overleden, en van De Bakker, Prudentia.\n\nNormaal doet een familielid of een buurman aangifte. Een veldwachter wijst erop dat iemand niet thuis is gestorven maar buiten, met de autoriteiten erbij: een ongeval, of een lichaam dat gevonden werd. Hij was wegwerker bij het spoor, hij stierf midden op de dag, en het gezin stond in Stompwijk ingeschreven. Dat past bij een dood langs de lijn, tijdens het werk.\n\nDe toets of dit in Leidschendam gewoon de gang van zaken was, pakt in het voordeel van de waarneming uit. Op dezelfde bladzijde staan de aktes 70 en 71, en bij allebei is de aangever een begrafenisondernemer, niet de politie. De veldwachter is daar de uitzondering. Zeker is het nog niet, want de foto is te grof om alle aangiften op die bladzijde te lezen.\n\nDaarmee ondersteunt die veldwachter het familieverhaal dat Adrianus jong omkwam bij een treinongeluk. Een krantenbericht van eind november 1938 zou het rond kunnen maken.",
+   "notitie": "Oudere broer van Petrus Josephus. Hij trouwde op 23 juli 1924 in Rotterdam met Cornelia Steenvoorden. Zijn moeder Prudentia stond bij hen ingeschreven op de gezinskaart van Stompwijk. Hij werd 47 jaar.\n\nVolgens de familie had Alma een broer Adrian, die bij het spoor werkte en jong omkwam bij een treinongeluk. Van die broer is nog geen akte gevonden. Misschien zijn de twee door elkaar gehaald en gaat het verhaal over deze Adrianus, haar zwager. Dat is nog niet bewezen: hoe hij overleed, staat niet in de gegevens.\n\nMarga viel iets op in zijn overlijdensakte: de aangifte is gedaan door een veldwachter. Dat bleek de sleutel te zijn.\n\nDE AKTE. Op 24 november 1938 verscheen voor de ambtenaar van de burgerlijke stand van Leidschendam Johan Theodorus (achternaam niet goed leesbaar), oud een en veertig jaren, gemeenteveldwachter, wonende te Leidschendam. Hij verklaarde dat op drie en twintig november, des middags, in die gemeente is overleden Ivens, Adrianus, echtgenoot van Steenvoorden, Cornelia, oud zeven en veertig jaren, wegwerker Nederlandsche Spoorwegen, geboren te Graauw, zoon van Ivens, Judocus, overleden, en van De Bakker, Prudentia. Het uur staat er wel maar is op de beschikbare foto niet scherp genoeg te lezen.\n\nWAAROM DIE VELDWACHTER. Normaal doet een familielid of de begrafenisondernemer aangifte. Op dezelfde bladzijde van het register staan de aktes 70 en 71, en daar is de aangever allebei keren een begrafenisondernemer. Adrianus is de uitzondering. Een veldwachter betekent dat de politie erbij kwam: een dood buitenshuis, een ongeval.\n\nWAT ER GEBEURD IS. De kranten van die dagen maken het rond. Hij werkte met enkele anderen aan de spoorlijn Amsterdam-Den Haag onder Leidschendam. Daar werd hij gegrepen door een trein die uit Leiden kwam, en hij was op slag dood. Volgens het bericht had hij de trein blijkbaar niet horen aankomen; op het laatste moment probeerde hij nog weg te springen, maar dat lukte niet meer. Het bericht stond eerst in de Leidsche Courant en werd overgenomen door De Maasbode van 25 november; De avondpost bracht het al op 24 november. De kranten noemden hem alleen met zijn initialen, A. I., zoals toen gebruikelijk was bij ongevallen. Leeftijd, beroep, plaats en datum komen precies overeen met de akte. Op 28 november stond hij in de burgerlijke stand in de Haagsche courant: A. Ivens, 47 j.\n\nDaarmee is het familieverhaal dat Adrianus jong omkwam bij een treinongeluk geen overlevering meer maar vastgelegd. Hij liet zijn vrouw Cornelia Steenvoorden achter.",
    "bronnen": [
     {
      "soort": "akte",
@@ -862,6 +862,21 @@ window.STAMBOOM = {
     {
      "soort": "familie",
      "tekst": "Opgemerkt door Marga van Zeeland, 29 december 2026"
+    },
+    {
+     "soort": "krant",
+     "tekst": "De avondpost, 24 november 1938",
+     "link": "https://resolver.kb.nl/resolve?urn=MMKB27:021093089:mpeg21:a00140"
+    },
+    {
+     "soort": "krant",
+     "tekst": "De Maasbode, 25 november 1938, overgenomen uit de Leidsche Courant",
+     "link": "https://resolver.kb.nl/resolve?urn=MMKB04:000191032:mpeg21:a0089"
+    },
+    {
+     "soort": "krant",
+     "tekst": "Haagsche courant, 28 november 1938, burgerlijke stand",
+     "link": "https://resolver.kb.nl/resolve?urn=MMKB04:000149721:mpeg21:a0051"
     }
    ]
   },
