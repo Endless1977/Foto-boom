@@ -1,7 +1,7 @@
 // Openbare gegevens: alleen mensen die zijn overleden of ruim 100 jaar geleden zijn geboren.
 // De rest staat hier als "afgeschermd". Hun namen komen uit het privébestand, dat nooit in deze repo hoort.
 window.STAMBOOM = {
- "uitgave": "2026-12-29 16:18",
+ "uitgave": "2026-12-29 16:24",
  "start": "k1",
  "personen": [
   {
@@ -837,7 +837,7 @@ window.STAMBOOM = {
    "beroep": "Wegwerker bij de Nederlandse Spoorwegen",
    "vader": "k28",
    "moeder": "k29",
-   "notitie": "Oudere broer van Petrus Josephus. Hij trouwde op 23 juli 1924 in Rotterdam met Cornelia Steenvoorden. Zijn moeder Prudentia stond bij hen ingeschreven op de gezinskaart van Stompwijk. Hij werd 47 jaar.\n\nVolgens de familie had Alma een broer Adrian, die bij het spoor werkte en jong omkwam bij een treinongeluk. Van die broer is nog geen akte gevonden. Misschien zijn de twee door elkaar gehaald en gaat het verhaal over deze Adrianus, haar zwager. Dat is nog niet bewezen: hoe hij overleed, staat niet in de gegevens.\n\nMarga viel iets op in zijn overlijdensakte: de aangifte is gedaan door een veldwachter. Dat bleek de sleutel te zijn.\n\nDE AKTE. Op 24 november 1938 verscheen voor de ambtenaar van de burgerlijke stand van Leidschendam Johan Theodorus (achternaam niet goed leesbaar), oud een en veertig jaren, gemeenteveldwachter, wonende te Leidschendam. Hij verklaarde dat op drie en twintig november, des middags, in die gemeente is overleden Ivens, Adrianus, echtgenoot van Steenvoorden, Cornelia, oud zeven en veertig jaren, wegwerker Nederlandsche Spoorwegen, geboren te Graauw, zoon van Ivens, Judocus, overleden, en van De Bakker, Prudentia. Het uur staat er wel maar is op de beschikbare foto niet scherp genoeg te lezen.\n\nWAAROM DIE VELDWACHTER. Normaal doet een familielid of de begrafenisondernemer aangifte. Op dezelfde bladzijde van het register staan de aktes 70 en 71, en daar is de aangever allebei keren een begrafenisondernemer. Adrianus is de uitzondering. Een veldwachter betekent dat de politie erbij kwam: een dood buitenshuis, een ongeval.\n\nWAT ER GEBEURD IS. De kranten van die dagen maken het rond. Hij werkte met enkele anderen aan de spoorlijn Amsterdam-Den Haag onder Leidschendam. Daar werd hij gegrepen door een trein die uit Leiden kwam, en hij was op slag dood. Volgens het bericht had hij de trein blijkbaar niet horen aankomen; op het laatste moment probeerde hij nog weg te springen, maar dat lukte niet meer. Het bericht stond eerst in de Leidsche Courant en werd overgenomen door De Maasbode van 25 november; De avondpost bracht het al op 24 november. De kranten noemden hem alleen met zijn initialen, A. I., zoals toen gebruikelijk was bij ongevallen. Leeftijd, beroep, plaats en datum komen precies overeen met de akte. Op 28 november stond hij in de burgerlijke stand in de Haagsche courant: A. Ivens, 47 j.\n\nDaarmee is het familieverhaal dat Adrianus jong omkwam bij een treinongeluk geen overlevering meer maar vastgelegd. Hij liet zijn vrouw Cornelia Steenvoorden achter.",
+   "notitie": "Oudere broer van Petrus Josephus. Hij trouwde op 23 juli 1924 in Rotterdam met Cornelia Steenvoorden. Zijn moeder Prudentia stond bij hen ingeschreven op de gezinskaart van Stompwijk. Hij werd 47 jaar.\n\nVolgens de familie had Alma een broer Adrian, die bij het spoor werkte en jong omkwam bij een treinongeluk. Van die broer is nog geen akte gevonden. Misschien zijn de twee door elkaar gehaald en gaat het verhaal over deze Adrianus, haar zwager. Dat is nog niet bewezen: hoe hij overleed, staat niet in de gegevens.\n\nMarga viel iets op in zijn overlijdensakte: de aangifte is gedaan door een veldwachter. Dat bleek de sleutel te zijn. Via de akte en de kranten van die week is het hele ongeluk teruggevonden.\n\nDE AKTE. Op 24 november 1938 verscheen voor de ambtenaar van de burgerlijke stand van Leidschendam Johan Theodorus (achternaam niet goed leesbaar), oud een en veertig jaren, gemeenteveldwachter, wonende te Leidschendam. Hij verklaarde dat op drie en twintig november, des middags, in die gemeente is overleden Ivens, Adrianus, echtgenoot van Steenvoorden, Cornelia, oud zeven en veertig jaren, wegwerker Nederlandsche Spoorwegen, geboren te Graauw, zoon van Ivens, Judocus, overleden, en van De Bakker, Prudentia.\n\nWAAROM EEN VELDWACHTER. Normaal doet een familielid of de begrafenisondernemer aangifte. Op dezelfde bladzijde van het register staan de aktes 70 en 71, en daar is de aangever allebei de keren een begrafenisondernemer. Adrianus is de uitzondering. De kranten verklaren waarom: de politie was snel ter plaatse bij het ongeluk.\n\nWAT ER GEBEURD IS. Op woensdagmiddag 23 november 1938, omstreeks half drie, werkte Adrianus met enkele andere arbeiders aan het baanvak Amsterdam-Den Haag onder de gemeente Leidschendam. Het was stormweer. De sneltrein uit de richting Leiden naderde, die om 14.19 van het station Leiden was vertrokken. Door de storm heeft hij de trein blijkbaar niet horen aankomen. De machinist gaf signalen en probeerde nog te remmen, maar kreeg de trein niet op tijd tot stilstand. Volgens ooggetuigen probeerde Adrianus op het laatste moment nog opzij te springen, maar het was te laat. Hij was op slag dood. De kranten melden dat het lichaam zwaar verminkt was.\n\nWAAR HIJ WOONDE. De Leidsche Courant noemt zijn adres: Prins Hendriklaan 54 te Leidschendam. Let op voor wie verder zoekt: de gemeente Leidschendam bestond pas sinds 1 januari 1938, toen de gemeenten Stompwijk en Veur werden samengevoegd. Papieren van dit gezin van voor 1938 staan daarom onder Stompwijk, en dat is dus dezelfde plek, geen verhuizing.\n\nDE BEGRAFENIS. Op maandag 28 november 1938 werd hij begraven op de rooms-katholieke begraafplaats Sint Agatha te Leidschendam, na een H. Mis van Requiem om half tien. De Leidsche Courant schrijft over grote blijken van deelneming. De R.K. bond van spoor- en tramwegpersoneel Sint Raphael, waar hij bij hoorde, ging de stoet voorop met omfloerst vaandel, en collega's droegen hem naar het graf. Bij het graf sprak de ingenieur der Spoorwegen een laatste woord en noemde hem een buitengewoon plichtsgetrouw man die aan het spoor verknocht was. Namens de familie bedankte de heer Van der Togt de aanwezigen. Er waren kransen, onder meer van zijn collega's.\n\nDE KRANTEN. Het ongeluk stond op 24 november 1938 in de Leidsche Courant (pagina 3), de Nieuwe Leidsche Courant (pagina 1) en het Leidsch Dagblad, en werd diezelfde dag landelijk overgenomen door De avondpost en een dag later door De Maasbode. De landelijke bladen noemden hem alleen met zijn initialen, A. I., zoals toen gebruikelijk was bij ongevallen; de Leidse kranten schreven zijn naam voluit. Op 28 november stond hij in de burgerlijke stand in de Haagsche courant: A. Ivens, 47 j. De begrafenis stond op 29 november in de Leidsche Courant (pagina 11).\n\nDaarmee is het familieverhaal dat Adrianus jong omkwam bij een treinongeluk geen overlevering meer, maar vastgelegd, met de toedracht erbij. Hij liet zijn vrouw Cornelia Steenvoorden achter.",
    "bronnen": [
     {
      "soort": "akte",
@@ -865,12 +865,27 @@ window.STAMBOOM = {
     },
     {
      "soort": "krant",
+     "tekst": "Leidsche Courant, 24 november 1938, pagina 3",
+     "link": "https://leiden.courant.nu/issue/LC/1938-11-24/edition/0/page/3"
+    },
+    {
+     "soort": "krant",
+     "tekst": "Nieuwe Leidsche Courant, 24 november 1938, pagina 1",
+     "link": "https://leiden.courant.nu/issue/NLC/1938-11-24/edition/0/page/1"
+    },
+    {
+     "soort": "krant",
+     "tekst": "Leidsche Courant, 29 november 1938, pagina 11, verslag van de begrafenis",
+     "link": "https://leiden.courant.nu/issue/LC/1938-11-29/edition/0/page/11"
+    },
+    {
+     "soort": "krant",
      "tekst": "De avondpost, 24 november 1938",
      "link": "https://resolver.kb.nl/resolve?urn=MMKB27:021093089:mpeg21:a00140"
     },
     {
      "soort": "krant",
-     "tekst": "De Maasbode, 25 november 1938, overgenomen uit de Leidsche Courant",
+     "tekst": "De Maasbode, 25 november 1938",
      "link": "https://resolver.kb.nl/resolve?urn=MMKB04:000191032:mpeg21:a0089"
     },
     {
