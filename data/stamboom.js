@@ -1,7 +1,7 @@
 // Openbare gegevens: alleen mensen die zijn overleden of ruim 100 jaar geleden zijn geboren.
 // De rest staat hier als "afgeschermd". Hun namen komen uit het privébestand, dat nooit in deze repo hoort.
 window.STAMBOOM = {
- "uitgave": "2026-12-29 14:27",
+ "uitgave": "2026-12-29 14:29",
  "start": "k1",
  "personen": [
   {
@@ -3704,8 +3704,14 @@ window.STAMBOOM = {
     {
      "soort": "stamboom",
      "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijdensakte Petrus Kockx, Naaldwijk 30 augustus 1858, akte 78 (Historisch Archief Westland)",
+     "url": "https://www.openarchieven.nl/haw:5a8d55dd-57ec-4685-9d87-4aa86dad1a27"
     }
-   ]
+   ],
+   "notitie": "Nagekeken in de akte, en die bevestigt alles wat eerder alleen uit een online stamboom kwam. In de overlijdensakte heet hij Petrus Kockx. Hij is geboren op 4 mei 1797 in Roelofarendsveen en werd 61 jaar. De akte noemt zijn vader Adrianus Kocks, zijn moeder Hendrika Castricum en zijn echtgenote Willemina Veerkamp. Daarmee staan vier schakels van deze tak op een akte in plaats van op een stamboom. Let op: de akte dateert het overlijden op 30 augustus 1858, terwijl bij ons 31 augustus stond."
   },
   {
    "id": "k71",
@@ -3723,8 +3729,14 @@ window.STAMBOOM = {
     {
      "soort": "stamboom",
      "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijdensakte Wilhelmina Veerkamp, Wateringen 10 mei 1866, akte 33 (Historisch Archief Westland)",
+     "url": "https://www.openarchieven.nl/haw:abad43d4-8e6f-4a5e-9610-01ce5a7dc234"
     }
-   ]
+   ],
+   "notitie": "Haar overlijdensakte is gevonden: Wateringen, 10 mei 1866, akte 33. Zij was toen 67 jaar en weduwe van Pieter Kockx. De akte noemt haar vader Veerkamp en haar moeder Catharina van Luijk, en daarmee is ook die schakel bewezen. Twee dingen om op te letten. De akte zegt dat zij in Monster geboren is, bij ons stond alleen Westland; Monster ligt in het Westland, dus dat is een verfijning en geen tegenspraak. Maar een leeftijd van 67 in mei 1866 wijst op een geboorte in 1798 of 1799, terwijl bij ons 17 mei 1797 staat. Leeftijden in overlijdensakten zijn vaak bij benadering, dus dit is een aandachtspunt, geen correctie."
   },
   {
    "id": "k136",
@@ -3824,8 +3836,14 @@ window.STAMBOOM = {
     {
      "soort": "stamboom",
      "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijdensakte Petrus Kockx, Naaldwijk 30 augustus 1858, akte 78 (Historisch Archief Westland)",
+     "url": "https://www.openarchieven.nl/haw:5a8d55dd-57ec-4685-9d87-4aa86dad1a27"
     }
-   ]
+   ],
+   "notitie": "Bevestigd in de overlijdensakte van zijn zoon Petrus uit 1858, die hem als vader noemt."
   },
   {
    "id": "k141",
@@ -3841,8 +3859,14 @@ window.STAMBOOM = {
     {
      "soort": "stamboom",
      "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijdensakte Petrus Kockx, Naaldwijk 30 augustus 1858, akte 78 (Historisch Archief Westland)",
+     "url": "https://www.openarchieven.nl/haw:5a8d55dd-57ec-4685-9d87-4aa86dad1a27"
     }
-   ]
+   ],
+   "notitie": "Bevestigd in de overlijdensakte van haar zoon Petrus uit 1858, die haar als moeder noemt."
   },
   {
    "id": "k142",
@@ -3864,8 +3888,14 @@ window.STAMBOOM = {
     {
      "soort": "stamboom",
      "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijdensakte Wilhelmina Veerkamp, Wateringen 10 mei 1866, akte 33 (Historisch Archief Westland)",
+     "url": "https://www.openarchieven.nl/haw:abad43d4-8e6f-4a5e-9610-01ce5a7dc234"
     }
-   ]
+   ],
+   "notitie": "Bevestigd in de overlijdensakte van zijn dochter Wilhelmina uit 1866. Aardig detail: in die akte staat als voornaam van de vader Pieter, maar het archief heeft er zelf een correctie bij gezet dat het Johannes moet zijn. Daarmee klopt de naam die wij al hadden."
   },
   {
    "id": "k143",
@@ -3881,8 +3911,14 @@ window.STAMBOOM = {
     {
      "soort": "stamboom",
      "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijdensakte Wilhelmina Veerkamp, Wateringen 10 mei 1866, akte 33 (Historisch Archief Westland)",
+     "url": "https://www.openarchieven.nl/haw:abad43d4-8e6f-4a5e-9610-01ce5a7dc234"
     }
-   ]
+   ],
+   "notitie": "Bevestigd in de overlijdensakte van haar dochter Wilhelmina uit 1866, die haar als moeder noemt."
   },
   {
    "id": "k256",
