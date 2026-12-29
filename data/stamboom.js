@@ -1,7 +1,7 @@
 // Openbare gegevens: alleen mensen die zijn overleden of ruim 100 jaar geleden zijn geboren.
 // De rest staat hier als "afgeschermd". Hun namen komen uit het privébestand, dat nooit in deze repo hoort.
 window.STAMBOOM = {
- "uitgave": "2026-12-29 15:56",
+ "uitgave": "2026-12-29 16:09",
  "start": "k1",
  "personen": [
   {
@@ -837,7 +837,7 @@ window.STAMBOOM = {
    "beroep": "Wegwerker bij de Nederlandse Spoorwegen",
    "vader": "k28",
    "moeder": "k29",
-   "notitie": "Oudere broer van Petrus Josephus. Hij trouwde op 23 juli 1924 in Rotterdam met Cornelia Steenvoorden. Zijn moeder Prudentia stond bij hen ingeschreven op de gezinskaart van Stompwijk. Hij werd 47 jaar.\n\nVolgens de familie had Alma een broer Adrian, die bij het spoor werkte en jong omkwam bij een treinongeluk. Van die broer is nog geen akte gevonden. Misschien zijn de twee door elkaar gehaald en gaat het verhaal over deze Adrianus, haar zwager. Dat is nog niet bewezen: hoe hij overleed, staat niet in de gegevens.",
+   "notitie": "Oudere broer van Petrus Josephus. Hij trouwde op 23 juli 1924 in Rotterdam met Cornelia Steenvoorden. Zijn moeder Prudentia stond bij hen ingeschreven op de gezinskaart van Stompwijk. Hij werd 47 jaar.\n\nVolgens de familie had Alma een broer Adrian, die bij het spoor werkte en jong omkwam bij een treinongeluk. Van die broer is nog geen akte gevonden. Misschien zijn de twee door elkaar gehaald en gaat het verhaal over deze Adrianus, haar zwager. Dat is nog niet bewezen: hoe hij overleed, staat niet in de gegevens.\n\nMarga viel iets op in zijn overlijdensakte: de aangifte is gedaan door een veldwachter. Dat is geen detail maar een aanwijzing.\n\nNormaal doet een familielid of een buurman aangifte van een overlijden. Een veldwachter als aangever wijst erop dat iemand niet thuis is gestorven, maar buiten, en dat de autoriteiten erbij kwamen: een ongeval, of een lichaam dat gevonden werd. Hij was wegwerker bij de Nederlandsche Spoorwegen, hij stierf op 23 november 1938 in Leidschendam terwijl het gezin in Stompwijk stond ingeschreven, en de akte werd de volgende dag opgemaakt. Dat past allemaal bij een dood langs de lijn, tijdens het werk.\n\nDaarmee ondersteunt die veldwachter het familieverhaal dat hij jong omkwam bij een treinongeluk. Bewezen is het nog niet; de akte zelf en een krantenbericht uit die dagen zouden het rond kunnen maken.",
    "bronnen": [
     {
      "soort": "akte",
@@ -858,6 +858,10 @@ window.STAMBOOM = {
      "soort": "akte",
      "tekst": "Overlijden Leidschendam 1938, akte 72",
      "url": "https://www.openarchieven.nl/hga:133DDFA1-BAD8-45AF-8DC4-B75D3B6E02DE"
+    },
+    {
+     "soort": "familie",
+     "tekst": "Opgemerkt door Marga van Zeeland, 29 december 2026"
     }
    ]
   },
