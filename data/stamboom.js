@@ -1,7 +1,7 @@
 // Openbare gegevens: alleen mensen die zijn overleden of ruim 100 jaar geleden zijn geboren.
 // De rest staat hier als "afgeschermd". Hun namen komen uit het privébestand, dat nooit in deze repo hoort.
 window.STAMBOOM = {
- "uitgave": "2026-12-29 14:21",
+ "uitgave": "2026-12-29 14:27",
  "start": "k1",
  "personen": [
   {
@@ -3649,11 +3649,16 @@ window.STAMBOOM = {
      "plaats": "'s-Gravenzande"
     }
    ],
-   "notitie": "Kwam uit Fulda in Duitsland en trouwde in het Westland. Zijn zoon kreeg dezelfde namen.",
+   "notitie": "Kwam uit Fulda in Duitsland en trouwde in het Westland. Zijn zoon kreeg dezelfde namen.\n\nNagekeken in de overlijdensakte zelf, en die bevestigt wat tot nu toe alleen uit een online stamboom kwam. Hij overleed op 3 januari 1835 in s-Gravenzande, en de akte noemt zijn geboorte op 4 augustus 1777 in Foelta (Dld). Foelta is hoe de ambtenaar Fulda opschreef, op het gehoor. De akte noemt Elizabetha Margaretha Lis als zijn echtgenote; in de index staat bij haar naam de rol weduwnaar, wat in dit soort indexen op de achterblijvende partner slaat, dus zij overleefde hem.",
    "bronnen": [
     {
      "soort": "stamboom",
      "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijdensakte Johannes Valentinus Tangel, s-Gravenzande 3 januari 1835, akte 1 (Historisch Archief Westland)",
+     "url": "https://www.openarchieven.nl/haw:06ae8458-660c-4b05-b7bf-532f6c426aa7"
     }
    ]
   },
@@ -3723,7 +3728,7 @@ window.STAMBOOM = {
   },
   {
    "id": "k136",
-   "voornamen": "Machiel",
+   "voornamen": "Michiel",
    "achternaam": "Tangel",
    "geslacht": "m",
    "koppeling": "k4",
@@ -3739,21 +3744,33 @@ window.STAMBOOM = {
     {
      "soort": "stamboom",
      "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijdensakte Johannes Valentinus Tangel, s-Gravenzande 3 januari 1835, akte 1 (Historisch Archief Westland)",
+     "url": "https://www.openarchieven.nl/haw:06ae8458-660c-4b05-b7bf-532f6c426aa7"
     }
-   ]
+   ],
+   "notitie": "De overlijdensakte van zijn zoon noemt hem Michiel Tangel, niet Machiel. De akte gaat voor op de online stamboom waar de naam eerder vandaan kwam."
   },
   {
    "id": "k137",
-   "voornamen": "Eva",
-   "achternaam": "Schulten",
+   "voornamen": "Maria Eva",
+   "achternaam": "Schooltuis",
    "geslacht": "v",
    "koppeling": "k4",
    "bronnen": [
     {
      "soort": "stamboom",
      "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijdensakte Johannes Valentinus Tangel, s-Gravenzande 3 januari 1835, akte 1 (Historisch Archief Westland)",
+     "url": "https://www.openarchieven.nl/haw:06ae8458-660c-4b05-b7bf-532f6c426aa7"
     }
-   ]
+   ],
+   "notitie": "De overlijdensakte van haar zoon noemt haar Maria Eva Schooltuis. In de online stamboom stond Eva Schulten, en dat is dus niet hetzelfde. Welke vorm de goede is, moet blijken uit een Duitse bron uit Fulda; de Nederlandse akte geeft Schooltuis, mogelijk zelf al een verhollandsing."
   },
   {
    "id": "k138",
