@@ -1,7 +1,7 @@
 // Openbare gegevens: alleen mensen die zijn overleden of ruim 100 jaar geleden zijn geboren.
 // De rest staat hier als "afgeschermd". Hun namen komen uit het privébestand, dat nooit in deze repo hoort.
 window.STAMBOOM = {
- "uitgave": "2026-12-29 13:59",
+ "uitgave": "2026-12-29 14:21",
  "start": "k1",
  "personen": [
   {
@@ -116,7 +116,7 @@ window.STAMBOOM = {
      "plaats": "Den Haag"
     }
    ],
-   "notitie": "In de familie werd 56 jaar als leeftijd genoemd; de overlijdensakte zegt 57. Aktes spellen Hendricus en Hendrikus door elkaar.\n\nMet zijn vrouw Goo en hun kinderen woonde hij in de Van Vlotenstraat 60 in Den Haag (doorgegeven door de familie).\n\nVerteld door zijn achterkleinzoon: in de oorlog bracht en haalde hij als postman postzakken over de IJssel, met een auto die was omgebouwd tot houtgasauto. Bij de IJssel controleerden de Duitsers streng. Toch smokkelde hij meerdere mensen over de rivier, verstopt in of naast de postzakken. Voor wie hij precies reed en over welke brug, is nog niet bekend. (Eerder stond dit verhaal bij zijn zoon Barend; Joris verbeterde dat op 23 december 2026.)",
+   "notitie": "In de familie werd 56 jaar als leeftijd genoemd; de overlijdensakte zegt 57. Aktes spellen Hendricus en Hendrikus door elkaar.\n\nMet zijn vrouw Goo en hun kinderen woonde hij in de Van Vlotenstraat 60 in Den Haag (doorgegeven door de familie).\n\nVerteld door zijn achterkleinzoon: in de oorlog bracht en haalde hij als postman postzakken over de IJssel, met een auto die was omgebouwd tot houtgasauto. Bij de IJssel controleerden de Duitsers streng. Toch smokkelde hij meerdere mensen over de rivier, verstopt in of naast de postzakken. Voor wie hij precies reed en over welke brug, is nog niet bekend. (Eerder stond dit verhaal bij zijn zoon Barend; Joris verbeterde dat op 23 december 2026.)\n\nZijn geboortedatum, 30 januari 1897 in Den Haag, staat ook op de gezinskaart van het gezin.",
    "bronnen": [
     {
      "soort": "akte",
@@ -145,6 +145,11 @@ window.STAMBOOM = {
     {
      "soort": "familie",
      "tekst": "Verteld door familie, december 2026"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Gezinskaart Den Haag van Wilhelmus Hendricus van Zeeland en Margaretha Vogel, archief 0354-01, inventaris 2009, Haags Bevolkingsregister (gezinskaarten)",
+     "url": "https://www.openarchieven.nl/hga:57481267-C4E6-494C-A6D3-08E25AF58236"
     }
    ]
   },
@@ -158,7 +163,7 @@ window.STAMBOOM = {
    "gebplaats": "Den Haag",
    "vader": "k26",
    "moeder": "k27",
-   "notitie": "De familie noemde 1898 als geboortejaar; de gezinskaart geeft 6 mei 1897. In de trouwakte van haar ouders uit 1900 staat zij als kind vermeld.\n\nZij is geboren als Margaretha Brinkman. In haar geboorteakte van 8 mei 1897 staat alleen haar moeder, Johanna Everdina Brinkman, naaister; een vader wordt niet genoemd. In de aantekening erbij staat dat Johannes Karel Vogel haar heeft erkend bij zijn huwelijk met haar moeder. Zij was toen ruim tweeenhalf en kreeg daarmee de naam Vogel. Over die trouwdatum lopen de bronnen een dag uiteen: de trouwakte geeft 31 januari 1900, de aantekening bij de geboorteakte 30 januari 1900.\n\nVolgens de familie was zij wees. De akten van Den Haag passen daarbij: haar vader overleed in 1901, toen zij 4 was, haar broertje Johannes Karel in januari 1902 en haar moeder in december 1906. Goo was toen 9 jaar. Bij wie zij daarna opgroeide, is nog niet bekend.\n\nMet haar man en kinderen woonde zij in de Van Vlotenstraat 60 in Den Haag (doorgegeven door de familie).\n\nVolgens Aldo van Zeeland is Goo in 1981 overleden.",
+   "notitie": "De familie noemde 1898 als geboortejaar; de gezinskaart geeft 6 mei 1897. In de trouwakte van haar ouders uit 1900 staat zij als kind vermeld.\n\nZij is geboren als Margaretha Brinkman. In haar geboorteakte van 8 mei 1897 staat alleen haar moeder, Johanna Everdina Brinkman, naaister; een vader wordt niet genoemd. In de aantekening erbij staat dat Johannes Karel Vogel haar heeft erkend bij zijn huwelijk met haar moeder. Zij was toen ruim tweeenhalf en kreeg daarmee de naam Vogel. Over die trouwdatum lopen de bronnen een dag uiteen: de trouwakte geeft 31 januari 1900, de aantekening bij de geboorteakte 30 januari 1900.\n\nVolgens de familie was zij wees. De akten van Den Haag passen daarbij: haar vader overleed in 1901, toen zij 4 was, haar broertje Johannes Karel in januari 1902 en haar moeder in december 1906. Goo was toen 9 jaar. Bij wie zij daarna opgroeide, is nog niet bekend.\n\nMet haar man en kinderen woonde zij in de Van Vlotenstraat 60 in Den Haag (doorgegeven door de familie).\n\nVolgens Aldo van Zeeland is Goo in 1981 overleden.\n\nDe gezinskaart van haar eigen gezin is gevonden in het Haags Bevolkingsregister. Daarop staan zij en Wilhelmus Hendricus met tien van hun kinderen, van Wilhelmina Hendrika in 1920 tot Dora Martha Elisabeth in 1935. Haar eigen geboortedatum staat er als 6 mei 1897, precies zoals in haar geboorteakte. Astrid en Paul staan er niet op; die zijn van 1939 en 1940, en deze kaartenserie loopt tot 1939.",
    "bronnen": [
     {
      "soort": "akte",
@@ -192,6 +197,11 @@ window.STAMBOOM = {
      "soort": "stamboom",
      "tekst": "Stamboom Van Zeeland (A. v Z.)",
      "url": "https://www.genealogieonline.nl/stamboom_van_zeeland/I45283471.php"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Gezinskaart Den Haag van Wilhelmus Hendricus van Zeeland en Margaretha Vogel, archief 0354-01, inventaris 2009, Haags Bevolkingsregister (gezinskaarten)",
+     "url": "https://www.openarchieven.nl/hga:57481267-C4E6-494C-A6D3-08E25AF58236"
     }
    ],
    "ovl": "1981"
