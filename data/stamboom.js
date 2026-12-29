@@ -1,7 +1,7 @@
 // Openbare gegevens: alleen mensen die zijn overleden of ruim 100 jaar geleden zijn geboren.
 // De rest staat hier als "afgeschermd". Hun namen komen uit het privébestand, dat nooit in deze repo hoort.
 window.STAMBOOM = {
- "uitgave": "2026-12-29 16:24",
+ "uitgave": "2026-12-29 16:34",
  "start": "k1",
  "personen": [
   {
@@ -163,7 +163,7 @@ window.STAMBOOM = {
    "gebplaats": "Den Haag",
    "vader": "k26",
    "moeder": "k27",
-   "notitie": "De familie noemde 1898 als geboortejaar; de gezinskaart geeft 6 mei 1897. In de trouwakte van haar ouders uit 1900 staat zij als kind vermeld.\n\nZij is geboren als Margaretha Brinkman. In haar geboorteakte van 8 mei 1897 staat alleen haar moeder, Johanna Everdina Brinkman, naaister; een vader wordt niet genoemd. In de aantekening erbij staat dat Johannes Karel Vogel haar heeft erkend bij zijn huwelijk met haar moeder. Zij was toen ruim tweeenhalf en kreeg daarmee de naam Vogel. Over die trouwdatum lopen de bronnen een dag uiteen: de trouwakte geeft 31 januari 1900, de aantekening bij de geboorteakte 30 januari 1900.\n\nVolgens de familie was zij wees. De akten van Den Haag passen daarbij: haar vader overleed in 1901, toen zij 4 was, haar broertje Johannes Karel in januari 1902 en haar moeder in december 1906. Goo was toen 9 jaar. Bij wie zij daarna opgroeide, is nog niet bekend.\n\nMet haar man en kinderen woonde zij in de Van Vlotenstraat 60 in Den Haag (doorgegeven door de familie).\n\nVolgens Aldo van Zeeland is Goo in 1981 overleden.\n\nDe gezinskaart van haar eigen gezin is gevonden in het Haags Bevolkingsregister. Daarop staan zij en Wilhelmus Hendricus met tien van hun kinderen, van Wilhelmina Hendrika in 1920 tot Dora Martha Elisabeth in 1935. Haar eigen geboortedatum staat er als 6 mei 1897, precies zoals in haar geboorteakte. Astrid en Paul staan er niet op; die zijn van 1939 en 1940, en deze kaartenserie loopt tot 1939.",
+   "notitie": "De familie noemde 1898 als geboortejaar; de gezinskaart geeft 6 mei 1897. In de trouwakte van haar ouders uit 1900 staat zij als kind vermeld.\n\nZij is geboren als Margaretha Brinkman. In haar geboorteakte van 8 mei 1897 staat alleen haar moeder, Johanna Everdina Brinkman, naaister; een vader wordt niet genoemd. In de aantekening erbij staat dat Johannes Karel Vogel haar heeft erkend bij zijn huwelijk met haar moeder. Zij was toen ruim tweeenhalf en kreeg daarmee de naam Vogel. Over die trouwdatum lopen de bronnen een dag uiteen: de trouwakte geeft 31 januari 1900, de aantekening bij de geboorteakte 30 januari 1900.\n\nVolgens de familie was zij wees. De akten van Den Haag passen daarbij: haar vader overleed in 1901, toen zij 4 was, haar broertje Johannes Karel in januari 1902 en haar moeder in december 1906. Goo was toen 9 jaar. Bij wie zij daarna opgroeide, is nog niet bekend.\n\nMet haar man en kinderen woonde zij in de Van Vlotenstraat 60 in Den Haag (doorgegeven door de familie).\n\nVolgens Aldo van Zeeland is Goo in 1981 overleden.\n\nDe gezinskaart van haar eigen gezin is gevonden in het Haags Bevolkingsregister. Daarop staan zij en Wilhelmus Hendricus met tien van hun kinderen, van Wilhelmina Hendrika in 1920 tot Dora Martha Elisabeth in 1935. Haar eigen geboortedatum staat er als 6 mei 1897, precies zoals in haar geboorteakte. Astrid en Paul staan er niet op; die zijn van 1939 en 1940, en deze kaartenserie loopt tot 1939.\n\nVolgens de parenteel van Aldo van Zeeland is Goo in 1981 overleden. Een akte of advertentie daarbij is nog niet gevonden, dus het jaar staat nog niet vast.",
    "bronnen": [
     {
      "soort": "akte",
@@ -202,6 +202,10 @@ window.STAMBOOM = {
      "soort": "akte",
      "tekst": "Gezinskaart Den Haag van Wilhelmus Hendricus van Zeeland en Margaretha Vogel, archief 0354-01, inventaris 2009, Haags Bevolkingsregister (gezinskaarten)",
      "url": "https://www.openarchieven.nl/hga:57481267-C4E6-494C-A6D3-08E25AF58236"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Parenteel Lambertus Joannes Jacobus Hendrikus van Zeeland, samengesteld door Aldo van Zeeland (PDF, december 2026)"
     }
    ],
    "ovl": "1981"
@@ -265,6 +269,149 @@ window.STAMBOOM = {
      "tekst": "Sleepschip Aschaffenburg (1923), later Damco 127",
      "url": "https://www.binnenvaart.eu/sleepvrachtschip/18563-damco-127.html"
     }
+   ],
+   "route": [
+    {
+     "plaats": "Paal (gemeente Graauw)",
+     "ll": [
+      51.352,
+      4.106
+     ],
+     "jaar": "1895",
+     "wat": "Hier geboren, in het Zeeuws-Vlaamse Paal. Eerst was hij schipper in Zeeland, samen met zijn broer."
+    },
+    {
+     "plaats": "Duisburg-Ruhrort",
+     "ll": [
+      51.455,
+      6.73
+     ],
+     "jaar": "18 oktober, tussen 1920 en 1924",
+     "wat": "Hier trouwde hij met Alma Müller, die in een Wirtshaus in de havens werkte. Een dag later trouwden zij in Duisburg voor de katholieke kerk. Hij stond toen te boek als Schiffsfuehrer, wonend in Graauw."
+    },
+    {
+     "plaats": "Rotterdam",
+     "ll": [
+      51.922,
+      4.48
+     ],
+     "jaar": "tot 1965",
+     "wat": "Thuishaven van de rijnaak en van het gezin. Hier is hij in 1965 overleden."
+    }
+   ],
+   "vaart": [
+    {
+     "naam": "De Rijn, Rotterdam-Basel",
+     "uitleg": "Als schipper voer hij heen en weer tussen Rotterdam en Basel op de grote rijnaak Bamberg, een sleepschip van bijna 87 meter uit 1923. De blauwe lijn volgt de loop van de Rijn tussen die twee eindpunten; het is geen vaarschema, want welke reizen hij precies maakte is niet bekend.",
+     "punten": [
+      [
+       51.922,
+       4.48
+      ],
+      [
+       51.81,
+       4.67
+      ],
+      [
+       51.83,
+       4.97
+      ],
+      [
+       51.84,
+       5.86
+      ],
+      [
+       51.83,
+       6.25
+      ],
+      [
+       51.66,
+       6.62
+      ],
+      [
+       51.455,
+       6.73
+      ],
+      [
+       51.23,
+       6.77
+      ],
+      [
+       50.94,
+       6.96
+      ],
+      [
+       50.73,
+       7.1
+      ],
+      [
+       50.36,
+       7.6
+      ],
+      [
+       49.97,
+       7.9
+      ],
+      [
+       50.0,
+       8.27
+      ],
+      [
+       49.63,
+       8.37
+      ],
+      [
+       49.49,
+       8.47
+      ],
+      [
+       49.32,
+       8.44
+      ],
+      [
+       49.03,
+       8.31
+      ],
+      [
+       48.58,
+       7.79
+      ],
+      [
+       48.03,
+       7.58
+      ],
+      [
+       47.558,
+       7.588
+      ]
+     ],
+     "halt": [
+      {
+       "plaats": "Rotterdam",
+       "ll": [
+        51.922,
+        4.48
+       ],
+       "wat": "Thuishaven. Hij woonde met Alma in het achterschip, bij de stuurbrug; in het voorschip woonden de knecht en diens vrouw."
+      },
+      {
+       "plaats": "Duisburg-Ruhrort",
+       "ll": [
+        51.455,
+        6.73
+       ],
+       "wat": "De Rijnhaven waar hij Alma leerde kennen en waar zij trouwden."
+      },
+      {
+       "plaats": "Basel",
+       "ll": [
+        47.558,
+        7.588
+       ],
+       "wat": "Het zuidelijke eindpunt van de vaart, waar de Rijn voor grote schepen ophoudt."
+      }
+     ]
+    }
    ]
   },
   {
@@ -277,7 +424,7 @@ window.STAMBOOM = {
    "beroep": "Hausangestellte (dienstbode)",
    "vader": "k30",
    "moeder": "k31",
-   "notitie": "Verteld door haar kleindochter: als kind woonde zij op het riddergoed (Rittergut) van Paul von Hindenburg, voluit Von Beneckendorff und von Hindenburg, waar haar vader knecht was. Alma noemde de naam Von Hindenburg zelf, maar heeft nooit gezegd hoe het landgoed heette. Ze noemde hem Reichskanzler. Dat was hij niet: hij was veldmaarschalk en van 1925 tot 1934 Reichspräsident. Ze beschreef een herenhuis met een groot ingangsportaal in het midden.\n\nHaar kleindochter denkt daarom aan het riddergoed Neudeck. Zeker is dat niet. Neudeck lag in de Kreis Rosenberg, nu Ogrodzieniec in Polen. Het was sinds 1755 van de familie Von Hindenburg. In Alma's jeugd was het eerst van Pauls broer Otto (overleden in 1908) en diens vrouw Lina, en vanaf 1927 van Paul zelf. Het herenhuis werd in 1945 in brand gestoken en rond 1950 gesloopt. Dat was het nieuwe huis uit 1928. Als Alma er als kind woonde, stond er nog het oude landhuis. Ook dat had een ingangsportaal in het midden, zoals Alma beschreef.\n\nNeudeck was klein: bij de volksstemming van 1920 stemden er 139 inwoners voor Duitsland. Een akte of lijst waarop het gezin Müller in Neudeck voorkomt, is nog niet gevonden.\n\n\"We waren slaven\", zei Alma zelf over die tijd: het gezin werkte op het goed zonder loon. Ze kregen wel onderdak en verbouwden hun eigen groente. Eén keer per jaar mochten alle knechtenkinderen naar het herenhuis voor warme chocolademelk en feestbrood. Haar eerste schoenen kreeg ze toen ze 13 was. De vader van de knecht, dus Alma's grootvader, was volgens haar kleindochter waarschijnlijk molenaar bij het landgoed. Dat is nog niet bevestigd.\n\nRond 1913 of 1914 trok ze met haar moeder en haar broers Gustaf en Adrian weg, in de winter over een bevroren rivier: de Weichsel of de Oder. Dat kan de winter van 1914 op 1915 zijn geweest. Toen vluchtten honderdduizenden mensen uit Oost-Pruisen voor het Russische leger. Neudeck lag vlak bij Oost-Pruisen en ten oosten van de Weichsel, dus wie naar het westen ging, moest die rivier over. Of het gezin om de oorlog vertrok of om het werk, is niet zeker. Ze vestigden zich in het Ruhrgebied, in de buurt van Wuppertal, omdat daar werk was. Gustaf woonde in Vohwinkel bij Wuppertal. Adrian werkte bij het spoor en kwam jong om het leven bij een treinongeluk. Van hem is nog geen akte gevonden. Opvallend is dat haar zwager Adrianus Ivens wegwerker bij het spoor was en op zijn 47e overleed. Misschien zijn die twee in de verhalen door elkaar gehaald.\n\nIn het Ruhrgebied werkte Alma in een Wirtshaus, een herberg met café. Daar leerde ze de schipper Petrus Josephus Ivens kennen, met wie ze trouwde. Volgens de familie moet dat ergens in de havens zijn geweest. Dat past bij het Familienbuch: daarin staat zij als Hausangestellte (dienstbode), wonend in Duisburg-Ruhrort, een havenplaats aan de Rijn. Daar trouwden ze op 18 oktober, en een dag later in Duisburg voor de katholieke kerk. Het laatste cijfer van het jaar is niet meer te lezen, maar uit het boek volgt dat het tussen 1920 en 1924 was: het formulier is van na juni 1920, en hun eerste kind werd in november 1924 geboren. De naam van het Wirtshaus is nog niet bekend.\n\nIn de Tweede Wereldoorlog woonde zij als Duitse in Rotterdam. Haar man en haar oudste zoon moesten weg voor de Arbeitseinsatz, en er was honger. Goed Nederlands heeft ze nooit geleerd; ze sprak het gebrekkig, en thuis sprak ze Duits met de kinderen. Haar achterkleinzoon heeft als jong kind nog met haar gepraat. Op de Rijn kende ze elke burcht en ruïne bij naam, en bij de Loreley zong ze het lied van de vrouw met het gouden haar die de schippers op de rotsen liet lopen (verteld door Joris). Op haar gehuurde etagewoning met één koudwaterkraan was ze trots. Ze is ongeveer 89 jaar geworden.\n\nIn het Familienbuch staat haar geboorteplaats als Woythal. Haar kleindochter noemde die plaats ook, als Woital of Wojtal, tussen Königsberg en Danzig. Het gaat om Woithal, nu Wojtal bij Czersk in Polen. Het viel in 1900 onder de Kreis Berent in het Regierungsbezirk Danzig, dus West-Pruisen, en onder het Standesamt Grenzort. Als het landgoed Neudeck was, ging het gezin daar pas later naartoe.\n\nHaar geboorte staat in het register van Standesamt Grenzort: 1900, akte 4. Zij was minstens het vijfde kind van Emil Carl Müller en Henriette Marie Mathilde Althaus. Adrian, die vroeger als broer werd genoemd, was waarschijnlijk de man van een van haar zussen.\n\nOver Woithal zelf is nu meer bekend. Het was geen dorp maar een wohnplaats met een Forsterei, een boswachterswoning, die hoorde bij het Forstgutsbezirk Konigswiese I in de Landkreis Berent, Regierungsbezirk Danzig. En het was er klein: in 1885 woonden er acht mensen en in 1905 nog zes. Let wel: in de geboorteakten staan rond 1900 meerdere gezinnen Muller als wonend in Woithal, dus dat inwonertal slaat waarschijnlijk op de boswachterswoning zelf en niet op alles wat er onder viel. Dat een boswachterswoning bij een groot landgoed hoorde, past bij het familieverhaal dat haar vader knecht was op een riddergoed.\n\nDe plaats viel onder het Standesamt Grenzort, het Amtsgericht Preussisch Stargard, de evangelische kerk van Mockrau en de katholieke kerk van Alt Kischau. Na het Verdrag van Versailles kwam de Landkreis Berent op 10 januari 1920 bij Polen; Woithal heet sindsdien Wojtal.\n\nHet genealogische plaatsregister GOV maakt het nog duidelijker: de officiele naam van het plaatsje was tot 24 juni 1942 letterlijk \"Forsterei Woithal\", dus boswachterij Woithal. Op 25 juni 1942 werd het door de Duitse bezetter hernoemd tot Woital. Tot 1920 hoorde het bij het Forstgutsbezirk Hutta, Konigswiese I. Tegenwoordig valt Wojtal onder de gemeente Czersk; de Poolse Wikipedia noemt het een osada lesna, een bosnederzetting. Alma is dus geboren in een boswachterswoning midden in het bos, als een van de zes bewoners van de plek.\n\nMarga zocht uit hoe ver Woithal van Rittergut Neudeck ligt, het landgoed dat Hindenburg in 1927 cadeau kreeg: ongeveer 130 kilometer, met de Weichsel (Wisla) er dwars tussendoor van zuid naar noord. Dat is te ver om het landgoed uit het familieverhaal te zijn. Het bos bij Woithal hoorde bij het Forstgutsbezirk Hutta, Konigswiese I. Wie dat in Alma-s jeugd bezat, is nog niet bekend; het kan zijn dat de naam Hindenburg in het verhaal later is blijven hangen omdat iedereen die naam kende.\n\nMarga zocht uit hoe het zit met het riddergoed. Neudeck heet tegenwoordig Ogrodzieniec, ligt in de gemeente Kisielice in Warmie-Mazurie, en er staat nu nog een ruine van het landhuis. Hemelsbreed is dat 90 kilometer van Woithal, en over de weg ongeveer 130, want de Wisla loopt er dwars tussendoor van zuid naar noord en je moet om naar een brug. Het lag bovendien in een andere Kreis en een ander Regierungsbezirk: Rosenberg en Marienwerder, tegenover Berent en Danzig voor Woithal.\n\nToch klopt het familieverhaal beter dan het leek. Rond 1900, het jaar dat Alma werd geboren, was Neudeck eigendom van Lina von Beneckendorff und von Hindenburg en haar man Otto Ludwig, een broer van Paul von Hindenburg. Otto Ludwig stierf in 1908, daarna was Lina alleen eigenaar. Pas in 1927 kwam het goed via een inzamelingsactie bij Paul terecht. De familie bezat ook het naburige goed Langenau, dat in 1933 samen met het Forst Preussenwald aan Hindenburg werd geschonken.\n\nAlma noemde dus waarschijnlijk niet de beroemde Paul maar gewoon de familienaam van de eigenaars. En let op het verschil tussen geboren en opgegroeid: Alma is in 1900 in Woithal geboren, maar waar zij als kind woonde is een andere vraag. Als het gezin daarna is verhuisd, kunnen beide verhalen waar zijn.\n\nDe geboorteakte zelf is nu gevonden en gelezen. Op 25 juli 1900 verscheen in Woithal voor de ambtenaar van de burgerlijke stand de arbeidersvrouw Anna Muller, wonend in Woithal, van evangelische religie. Zij gaf aan dat Heinrette Muller geboren Althaus, echtgenote van de arbeider Emil Muller, beiden evangelisch, wonend bij haar echtgenoot, te Woithal in diens woning op negentien juli negentienhonderd om een uur in de ochtend een meisje had gebaard, dat de voornamen Alma Heinrette kreeg. De geboortedatum die in de familie werd doorgegeven klopt dus precies, tot op het uur.\n\nOver Neudeck is nu ook het praktische uitgezocht. Het was een Gutsbezirk in de Kreis Rosenberg, Regierungsbezirk Marienwerder, en viel onder het Amtsbezirk en het Standesamt Langenau, de evangelische kerk van Freystadt en de katholieke kerk van Schwarzenau. Het was geen gehucht: er woonden 284 mensen in 1885, 239 in 1905 en 229 in 1910. Een landgoed met tweehonderd bewoners heeft arbeiders nodig, en Emil was arbeider. Dat maakt het verhaal over het riddergoed juist geloofwaardiger dan toen we dachten dat het om een boswachterij ging.\n\nMarga zocht uit hoe Langenau en Neudeck zich tot elkaar verhielden. Gut Langenau was het grotere en oudere bezit, dat al langer in de familie Von Beneckendorff und von Hindenburg was. Neudeck was het jongere en kleinere, meer een zomerverblijf, met het dorp en het Gutshof samen zo-n 250 inwoners. Dat laatste klopt met de telling: 239 inwoners in 1905.\n\nDe erfgang leek eerst tegenstrijdig, maar valt op zijn plaats als je de volgorde aanhoudt. Lina kreeg het kleinere Neudeck en haar broer Gunther erfde Langenau. Na het overlijden van Gunther ging Langenau over op hun neef Otto, dezelfde Otto met wie Lina getrouwd was. Doordat Lina en Otto als neef en nicht met elkaar trouwden, kwamen de twee goederen daarna weer in een hand. Beiden voerden de naam Von Hindenburg.\n\nVoor onze zoektocht betekent dit dat Neudeck en Langenau in de jaren na 1900 bij hetzelfde gezin hoorden. Wie daar werkte, werkte in feite voor dezelfde familie.\n\nAlma heeft verteld dat zij tijdens haar vlucht de Weichsel is overgestoken. Dat ene zinnetje is belangrijker dan het lijkt, want de Weichsel ligt niet zomaar ergens.\n\nWoithal ligt op ongeveer 18,04 graden oosterlengte, de Weichsel loopt op die hoogte rond 18,8 graden, en Neudeck ligt op 19,32 graden. De rivier ligt dus precies tussen Woithal en Neudeck in, op zo-n vijftig kilometer ten oosten van Woithal. Marga merkte dat zelf al op: de Wisla loopt er midden tussen, van zuid naar noord.\n\nVanuit Woithal naar het westen, richting het Ruhrgebied, hoef je de Weichsel niet over. Die ligt de andere kant op. Een vlucht waarbij je de Weichsel oversteekt kan dus eigenlijk maar twee dingen betekenen: ofwel het gezin trok na 1900 naar het oosten, de rivier over, richting Neudeck en Langenau, ofwel het gezin zat toen al ten oosten van de rivier en vluchtte later naar het westen weer terug. In beide gevallen wijst het naar dezelfde kant: ze hebben ten oosten van de Weichsel gewoond.\n\nEn dat past bij de datering. In de familie wordt verteld dat Henriette rond 1913 of 1914 met haar kinderen naar het Ruhrgebied trok. In augustus 1914 vielen Russische legers Oost-Pruisen binnen en sloegen honderdduizenden burgers op de vlucht naar het westen. Wie toen bij Neudeck woonde en wegtrok, moest de Weichsel over. Bewezen is dat niet, maar drie losse gegevens wijzen dezelfde richting op: het verhaal over het riddergoed, het verdwijnen uit de registers van Woithal na 1900, en nu deze rivier.\n\nOver de titel die Alma noemde. Zij hield stellig vol dat de man al maarschalk was en dat zij op het Rittergut Hindenburg woonde. In de familie is die titel verschillend doorverteld: Reichskanzler, veldmaarschalk en Reichsmarschall.\n\nGeen van die drie klopt zoals ze bedoeld zijn. Reichsmarschall is de minst mogelijke: die rang werd in 1940 eenmalig ingesteld voor Hermann Goering en niemand anders heeft hem ooit gedragen. Alma woonde toen allang in Nederland. Reichskanzler is hij evenmin geweest; hij was Reichspraesident, van 1925 tot 1934. Generalfeldmarschall werd Paul von Hindenburg wel, maar pas in november 1914, en Neudeck kreeg hij pas in 1927 cadeau. In Alma-s jeugd was het goed van Otto von Beneckendorff und von Hindenburg, een Pruisisch officier die in 1908 overleed, en daarna van zijn weduwe Lina.\n\nToch zegt dit patroon iets. Wat in alle versies overeind blijft is niet de rang maar de naam, en die gaf Alma voluit: Von Beneckendorff und von Hindenburg. Dat is geen naam die je verzint of verwart. In mondelinge overlevering slijten titels af en blijven namen staan, en hier gebeurt precies dat. De kern van haar verhaal, dat zij woonde op een riddergoed van de familie Von Hindenburg, wordt door de verwarde titels niet ontkracht.\n\nEen ding is wel het overwegen waard. Als Alma de maarschalk-titel koppelde aan haar eigen herinnering en niet aan latere verhalen, dan zat zij daar nog toen die naam beroemd werd, dus in of na november 1914. Dat zou betekenen dat de vlucht later viel dan de 1913 die in de familie circuleert, en midden in de oorlog plaatsvond. Dat is een gok, geen vaststelling, maar het is wel te toetsen.\n\nIn de familie wordt ook verteld dat het landgoed van een maarschalk was. Dat klopt niet voor de tijd dat Alma er woonde.\n\nPaul von Hindenburg werd pas generaal-veldmaarschalk in november 1914, na Tannenberg, en hij kreeg Neudeck pas in 1927 cadeau. In Alma-s jeugd was het goed van Otto von Beneckendorff und von Hindenburg, een Pruisisch officier die in 1908 overleed, en daarna van zijn weduwe Lina. Een officier dus, geen maarschalk.\n\nDit is precies hetzelfde patroon als bij de titel Reichskanzler, die Alma ook noemde en die evenmin klopte; hij was Reichspraesident. De familie had het goed van de Hindenburgs, en de beroemdste Hindenburg werd later maarschalk. Die twee dingen zijn in het navertellen samengevallen. Dat maakt het verhaal niet onwaar, alleen de titels zijn er later bij gekomen.",
+   "notitie": "Verteld door haar kleindochter: als kind woonde zij op het riddergoed (Rittergut) van Paul von Hindenburg, voluit Von Beneckendorff und von Hindenburg, waar haar vader knecht was. Alma noemde de naam Von Hindenburg zelf, maar heeft nooit gezegd hoe het landgoed heette. Ze noemde hem Reichskanzler. Dat was hij niet: hij was veldmaarschalk en van 1925 tot 1934 Reichspräsident. Ze beschreef een herenhuis met een groot ingangsportaal in het midden.\n\nHaar kleindochter denkt daarom aan het riddergoed Neudeck. Zeker is dat niet. Neudeck lag in de Kreis Rosenberg, nu Ogrodzieniec in Polen. Het was sinds 1755 van de familie Von Hindenburg. In Alma's jeugd was het eerst van Pauls broer Otto (overleden in 1908) en diens vrouw Lina, en vanaf 1927 van Paul zelf. Het herenhuis werd in 1945 in brand gestoken en rond 1950 gesloopt. Dat was het nieuwe huis uit 1928. Als Alma er als kind woonde, stond er nog het oude landhuis. Ook dat had een ingangsportaal in het midden, zoals Alma beschreef.\n\nNeudeck was klein: bij de volksstemming van 1920 stemden er 139 inwoners voor Duitsland. Een akte of lijst waarop het gezin Müller in Neudeck voorkomt, is nog niet gevonden.\n\n\"We waren slaven\", zei Alma zelf over die tijd: het gezin werkte op het goed zonder loon. Ze kregen wel onderdak en verbouwden hun eigen groente. Eén keer per jaar mochten alle knechtenkinderen naar het herenhuis voor warme chocolademelk en feestbrood. Haar eerste schoenen kreeg ze toen ze 13 was. De vader van de knecht, dus Alma's grootvader, was volgens haar kleindochter waarschijnlijk molenaar bij het landgoed. Dat is nog niet bevestigd.\n\nRond 1913 of 1914 trok ze met haar moeder en haar broers Gustaf en Adrian weg, in de winter over een bevroren rivier: de Weichsel of de Oder. Dat kan de winter van 1914 op 1915 zijn geweest. Toen vluchtten honderdduizenden mensen uit Oost-Pruisen voor het Russische leger. Neudeck lag vlak bij Oost-Pruisen en ten oosten van de Weichsel, dus wie naar het westen ging, moest die rivier over. Of het gezin om de oorlog vertrok of om het werk, is niet zeker. Ze vestigden zich in het Ruhrgebied, in de buurt van Wuppertal, omdat daar werk was. Gustaf woonde in Vohwinkel bij Wuppertal. Adrian werkte bij het spoor en kwam jong om het leven bij een treinongeluk. Van hem is nog geen akte gevonden. Haar zwager Adrianus Ivens was wegwerker bij het spoor en is op 23 november 1938 bij Leidschendam door een trein gegrepen en op slag gedood; dat staat nu vast uit de akte en uit drie Leidse kranten. Het verhaal over een Adrian die bij het spoor omkwam past daar woordelijk op, dus zeer waarschijnlijk zijn die twee in de familie door elkaar gehaald.\n\nIn het Ruhrgebied werkte Alma in een Wirtshaus, een herberg met café. Daar leerde ze de schipper Petrus Josephus Ivens kennen, met wie ze trouwde. Volgens de familie moet dat ergens in de havens zijn geweest. Dat past bij het Familienbuch: daarin staat zij als Hausangestellte (dienstbode), wonend in Duisburg-Ruhrort, een havenplaats aan de Rijn. Daar trouwden ze op 18 oktober, en een dag later in Duisburg voor de katholieke kerk. Het laatste cijfer van het jaar is niet meer te lezen, maar uit het boek volgt dat het tussen 1920 en 1924 was: het formulier is van na juni 1920, en hun eerste kind werd in november 1924 geboren. De naam van het Wirtshaus is nog niet bekend.\n\nIn de Tweede Wereldoorlog woonde zij als Duitse in Rotterdam. Haar man en haar oudste zoon moesten weg voor de Arbeitseinsatz, en er was honger. Goed Nederlands heeft ze nooit geleerd; ze sprak het gebrekkig, en thuis sprak ze Duits met de kinderen. Haar achterkleinzoon heeft als jong kind nog met haar gepraat. Op de Rijn kende ze elke burcht en ruïne bij naam, en bij de Loreley zong ze het lied van de vrouw met het gouden haar die de schippers op de rotsen liet lopen (verteld door Joris). Op haar gehuurde etagewoning met één koudwaterkraan was ze trots. Ze is ongeveer 89 jaar geworden.\n\nIn het Familienbuch staat haar geboorteplaats als Woythal. Haar kleindochter noemde die plaats ook, als Woital of Wojtal, tussen Königsberg en Danzig. Het gaat om Woithal, nu Wojtal bij Czersk in Polen. Het viel in 1900 onder de Kreis Berent in het Regierungsbezirk Danzig, dus West-Pruisen, en onder het Standesamt Grenzort. Als het landgoed Neudeck was, ging het gezin daar pas later naartoe.\n\nHaar geboorte staat in het register van Standesamt Grenzort: 1900, akte 4. Zij was minstens het vijfde kind van Emil Carl Müller en Henriette Marie Mathilde Althaus. Adrian, die vroeger als broer werd genoemd, was waarschijnlijk de man van een van haar zussen.\n\nOver Woithal zelf is nu meer bekend. Het was geen dorp maar een wohnplaats met een Forsterei, een boswachterswoning, die hoorde bij het Forstgutsbezirk Konigswiese I in de Landkreis Berent, Regierungsbezirk Danzig. En het was er klein: in 1885 woonden er acht mensen en in 1905 nog zes. Let wel: in de geboorteakten staan rond 1900 meerdere gezinnen Muller als wonend in Woithal, dus dat inwonertal slaat waarschijnlijk op de boswachterswoning zelf en niet op alles wat er onder viel. Dat een boswachterswoning bij een groot landgoed hoorde, past bij het familieverhaal dat haar vader knecht was op een riddergoed.\n\nDe plaats viel onder het Standesamt Grenzort, het Amtsgericht Preussisch Stargard, de evangelische kerk van Mockrau en de katholieke kerk van Alt Kischau. Na het Verdrag van Versailles kwam de Landkreis Berent op 10 januari 1920 bij Polen; Woithal heet sindsdien Wojtal.\n\nHet genealogische plaatsregister GOV maakt het nog duidelijker: de officiele naam van het plaatsje was tot 24 juni 1942 letterlijk \"Forsterei Woithal\", dus boswachterij Woithal. Op 25 juni 1942 werd het door de Duitse bezetter hernoemd tot Woital. Tot 1920 hoorde het bij het Forstgutsbezirk Hutta, Konigswiese I. Tegenwoordig valt Wojtal onder de gemeente Czersk; de Poolse Wikipedia noemt het een osada lesna, een bosnederzetting. Alma is dus geboren in een boswachterswoning midden in het bos, als een van de zes bewoners van de plek.\n\nMarga zocht uit hoe ver Woithal van Rittergut Neudeck ligt, het landgoed dat Hindenburg in 1927 cadeau kreeg: ongeveer 130 kilometer, met de Weichsel (Wisla) er dwars tussendoor van zuid naar noord. Dat is te ver om het landgoed uit het familieverhaal te zijn. Het bos bij Woithal hoorde bij het Forstgutsbezirk Hutta, Konigswiese I. Wie dat in Alma-s jeugd bezat, is nog niet bekend; het kan zijn dat de naam Hindenburg in het verhaal later is blijven hangen omdat iedereen die naam kende.\n\nMarga zocht uit hoe het zit met het riddergoed. Neudeck heet tegenwoordig Ogrodzieniec, ligt in de gemeente Kisielice in Warmie-Mazurie, en er staat nu nog een ruine van het landhuis. Hemelsbreed is dat 90 kilometer van Woithal, en over de weg ongeveer 130, want de Wisla loopt er dwars tussendoor van zuid naar noord en je moet om naar een brug. Het lag bovendien in een andere Kreis en een ander Regierungsbezirk: Rosenberg en Marienwerder, tegenover Berent en Danzig voor Woithal.\n\nToch klopt het familieverhaal beter dan het leek. Rond 1900, het jaar dat Alma werd geboren, was Neudeck eigendom van Lina von Beneckendorff und von Hindenburg en haar man Otto Ludwig, een broer van Paul von Hindenburg. Otto Ludwig stierf in 1908, daarna was Lina alleen eigenaar. Pas in 1927 kwam het goed via een inzamelingsactie bij Paul terecht. De familie bezat ook het naburige goed Langenau, dat in 1933 samen met het Forst Preussenwald aan Hindenburg werd geschonken.\n\nAlma noemde dus waarschijnlijk niet de beroemde Paul maar gewoon de familienaam van de eigenaars. En let op het verschil tussen geboren en opgegroeid: Alma is in 1900 in Woithal geboren, maar waar zij als kind woonde is een andere vraag. Als het gezin daarna is verhuisd, kunnen beide verhalen waar zijn.\n\nDe geboorteakte zelf is nu gevonden en gelezen. Op 25 juli 1900 verscheen in Woithal voor de ambtenaar van de burgerlijke stand de arbeidersvrouw Anna Muller, wonend in Woithal, van evangelische religie. Zij gaf aan dat Heinrette Muller geboren Althaus, echtgenote van de arbeider Emil Muller, beiden evangelisch, wonend bij haar echtgenoot, te Woithal in diens woning op negentien juli negentienhonderd om een uur in de ochtend een meisje had gebaard, dat de voornamen Alma Heinrette kreeg. De geboortedatum die in de familie werd doorgegeven klopt dus precies, tot op het uur.\n\nOver Neudeck is nu ook het praktische uitgezocht. Het was een Gutsbezirk in de Kreis Rosenberg, Regierungsbezirk Marienwerder, en viel onder het Amtsbezirk en het Standesamt Langenau, de evangelische kerk van Freystadt en de katholieke kerk van Schwarzenau. Het was geen gehucht: er woonden 284 mensen in 1885, 239 in 1905 en 229 in 1910. Een landgoed met tweehonderd bewoners heeft arbeiders nodig, en Emil was arbeider. Dat maakt het verhaal over het riddergoed juist geloofwaardiger dan toen we dachten dat het om een boswachterij ging.\n\nMarga zocht uit hoe Langenau en Neudeck zich tot elkaar verhielden. Gut Langenau was het grotere en oudere bezit, dat al langer in de familie Von Beneckendorff und von Hindenburg was. Neudeck was het jongere en kleinere, meer een zomerverblijf, met het dorp en het Gutshof samen zo-n 250 inwoners. Dat laatste klopt met de telling: 239 inwoners in 1905.\n\nDe erfgang leek eerst tegenstrijdig, maar valt op zijn plaats als je de volgorde aanhoudt. Lina kreeg het kleinere Neudeck en haar broer Gunther erfde Langenau. Na het overlijden van Gunther ging Langenau over op hun neef Otto, dezelfde Otto met wie Lina getrouwd was. Doordat Lina en Otto als neef en nicht met elkaar trouwden, kwamen de twee goederen daarna weer in een hand. Beiden voerden de naam Von Hindenburg.\n\nVoor onze zoektocht betekent dit dat Neudeck en Langenau in de jaren na 1900 bij hetzelfde gezin hoorden. Wie daar werkte, werkte in feite voor dezelfde familie.\n\nAlma heeft verteld dat zij tijdens haar vlucht de Weichsel is overgestoken. Dat ene zinnetje is belangrijker dan het lijkt, want de Weichsel ligt niet zomaar ergens.\n\nWoithal ligt op ongeveer 18,04 graden oosterlengte, de Weichsel loopt op die hoogte rond 18,8 graden, en Neudeck ligt op 19,32 graden. De rivier ligt dus precies tussen Woithal en Neudeck in, op zo-n vijftig kilometer ten oosten van Woithal. Marga merkte dat zelf al op: de Wisla loopt er midden tussen, van zuid naar noord.\n\nVanuit Woithal naar het westen, richting het Ruhrgebied, hoef je de Weichsel niet over. Die ligt de andere kant op. Een vlucht waarbij je de Weichsel oversteekt kan dus eigenlijk maar twee dingen betekenen: ofwel het gezin trok na 1900 naar het oosten, de rivier over, richting Neudeck en Langenau, ofwel het gezin zat toen al ten oosten van de rivier en vluchtte later naar het westen weer terug. In beide gevallen wijst het naar dezelfde kant: ze hebben ten oosten van de Weichsel gewoond.\n\nEn dat past bij de datering. In de familie wordt verteld dat Henriette rond 1913 of 1914 met haar kinderen naar het Ruhrgebied trok. In augustus 1914 vielen Russische legers Oost-Pruisen binnen en sloegen honderdduizenden burgers op de vlucht naar het westen. Wie toen bij Neudeck woonde en wegtrok, moest de Weichsel over. Bewezen is dat niet, maar drie losse gegevens wijzen dezelfde richting op: het verhaal over het riddergoed, het verdwijnen uit de registers van Woithal na 1900, en nu deze rivier.\n\nOver de titel die Alma noemde. Zij hield stellig vol dat de man al maarschalk was en dat zij op het Rittergut Hindenburg woonde. In de familie is die titel verschillend doorverteld: Reichskanzler, veldmaarschalk en Reichsmarschall.\n\nGeen van die drie klopt zoals ze bedoeld zijn. Reichsmarschall is de minst mogelijke: die rang werd in 1940 eenmalig ingesteld voor Hermann Goering en niemand anders heeft hem ooit gedragen. Alma woonde toen allang in Nederland. Reichskanzler is hij evenmin geweest; hij was Reichspraesident, van 1925 tot 1934. Generalfeldmarschall werd Paul von Hindenburg wel, maar pas in november 1914, en Neudeck kreeg hij pas in 1927 cadeau. In Alma-s jeugd was het goed van Otto von Beneckendorff und von Hindenburg, een Pruisisch officier die in 1908 overleed, en daarna van zijn weduwe Lina.\n\nToch zegt dit patroon iets. Wat in alle versies overeind blijft is niet de rang maar de naam, en die gaf Alma voluit: Von Beneckendorff und von Hindenburg. Dat is geen naam die je verzint of verwart. In mondelinge overlevering slijten titels af en blijven namen staan, en hier gebeurt precies dat. De kern van haar verhaal, dat zij woonde op een riddergoed van de familie Von Hindenburg, wordt door de verwarde titels niet ontkracht.\n\nEen ding is wel het overwegen waard. Als Alma de maarschalk-titel koppelde aan haar eigen herinnering en niet aan latere verhalen, dan zat zij daar nog toen die naam beroemd werd, dus in of na november 1914. Dat zou betekenen dat de vlucht later viel dan de 1913 die in de familie circuleert, en midden in de oorlog plaatsvond. Dat is een gok, geen vaststelling, maar het is wel te toetsen.\n\nIn de familie wordt ook verteld dat het landgoed van een maarschalk was. Dat klopt niet voor de tijd dat Alma er woonde.\n\nPaul von Hindenburg werd pas generaal-veldmaarschalk in november 1914, na Tannenberg, en hij kreeg Neudeck pas in 1927 cadeau. In Alma-s jeugd was het goed van Otto von Beneckendorff und von Hindenburg, een Pruisisch officier die in 1908 overleed, en daarna van zijn weduwe Lina. Een officier dus, geen maarschalk.\n\nDit is precies hetzelfde patroon als bij de titel Reichskanzler, die Alma ook noemde en die evenmin klopte; hij was Reichspraesident. De familie had het goed van de Hindenburgs, en de beroemdste Hindenburg werd later maarschalk. Die twee dingen zijn in het navertellen samengevallen. Dat maakt het verhaal niet onwaar, alleen de titels zijn er later bij gekomen.",
    "bronnen": [
     {
      "soort": "akte",
@@ -367,6 +514,63 @@ window.STAMBOOM = {
     {
      "soort": "familie",
      "tekst": "Verteld door Alma aan haar familie, doorgegeven door Marga van Zeeland, 29 december 2026"
+    }
+   ],
+   "route": [
+    {
+     "plaats": "Woithal (nu Wojtal)",
+     "ll": [
+      53.9003,
+      18.043
+     ],
+     "jaar": "1900",
+     "wat": "Hier geboren, als dochter van de arbeider Emil Müller en Heinrette Althaus. Haar geboorteakte is gevonden: Woithal, 19 juli 1900."
+    },
+    {
+     "plaats": "Neudeck (nu Ogrodzieniec)",
+     "ll": [
+      53.61,
+      19.27
+     ],
+     "jaar": "als kind",
+     "wat": "Op het riddergoed waar haar vader knecht was. Alma noemde de naam Von Hindenburg; dat het om Neudeck ging is aannemelijk maar niet bewezen."
+    },
+    {
+     "plaats": "Over de Weichsel",
+     "ll": [
+      53.52,
+      18.8
+     ],
+     "jaar": "rond 1914-1915",
+     "wat": "In de winter met haar moeder en haar broers Gustaf en Adrian over de bevroren rivier naar het westen. De plek waar zij overstaken is niet bekend; deze stip is alleen bij benadering.",
+     "bijbenadering": true
+    },
+    {
+     "plaats": "Vohwinkel bij Wuppertal",
+     "ll": [
+      51.235,
+      7.07
+     ],
+     "jaar": "vanaf ongeveer 1915",
+     "wat": "Het gezin streek neer in het Ruhrgebied, waar werk was. Haar broer Gustaf woonde in Vohwinkel."
+    },
+    {
+     "plaats": "Duisburg-Ruhrort",
+     "ll": [
+      51.455,
+      6.73
+     ],
+     "jaar": "tussen 1920 en 1924",
+     "wat": "Zij werkte als dienstbode en in een Wirtshaus in de havens. Hier leerde zij de schipper Petrus Josephus Ivens kennen; op 18 oktober trouwden zij hier, een dag later in Duisburg voor de kerk."
+    },
+    {
+     "plaats": "Rotterdam",
+     "ll": [
+      51.922,
+      4.48
+     ],
+     "jaar": "vanaf de jaren twintig",
+     "wat": "Met haar man voer zij mee op de Rijn; het gezin kwam in Rotterdam te wonen. Daar woonde zij in de oorlog als Duitse, aan de Wolphaertstraat."
     }
    ]
   },
@@ -570,7 +774,7 @@ window.STAMBOOM = {
      "plaats": "Den Haag"
     }
    ],
-   "notitie": "Een online stamboom geeft als overlijden 7 juni 1939 in Den Haag. De akte is nog niet gevonden.\n\nVolgens de kwartierstaat van Wouter van Zeeland: overleden in Den Haag op 7 juni 1939. Het gezinsblad noemt de ondertrouw op 4 oktober 1893 en het huwelijk op 11 oktober 1893.\n\nVolgens de stamboom van Aldo van Zeeland was Wilhelmus Hendricus steendrukker en later magazijnmeester bij de chocoladefabriek van Rademakers. Zijn geboortedatum is 20 september 1861; dat staat op de gezinskaart, en Aldo van Zeeland heeft zijn eigen stamboom daarop gecorrigeerd.",
+   "notitie": "Een online stamboom geeft als overlijden 7 juni 1939 in Den Haag. De akte is nog niet gevonden.\n\nVolgens de kwartierstaat van Wouter van Zeeland: overleden in Den Haag op 7 juni 1939. Het gezinsblad noemt de ondertrouw op 4 oktober 1893 en het huwelijk op 11 oktober 1893.\n\nVolgens de parenteel van Aldo van Zeeland overleed hij op 7 juni 1939, bijna 78 jaar oud. Dat is nog niet met een akte bevestigd: in de open index van Open Archieven staat voor 1939 geen overlijden op deze naam.\n\nVolgens de stamboom van Aldo van Zeeland was Wilhelmus Hendricus steendrukker en later magazijnmeester bij de chocoladefabriek van Rademakers. Zijn geboortedatum is 20 september 1861; dat staat op de gezinskaart, en Aldo van Zeeland heeft zijn eigen stamboom daarop gecorrigeerd.",
    "bronnen": [
     {
      "soort": "akte",
@@ -597,6 +801,10 @@ window.STAMBOOM = {
      "tekst": "Kwartierlijst Van Zeeland 's-Gravenhage, samengesteld door W. van Zeeland, uitgave 8 november 1988, met hoofdkwartierstaat en gezinsbladen uit 1974 (scans via de familie, december 2026)"
     },
     {
+     "soort": "stamboom",
+     "tekst": "Parenteel Lambertus Joannes Jacobus Hendrikus van Zeeland, samengesteld door Aldo van Zeeland (PDF, december 2026)"
+    },
+    {
      "soort": "familie",
      "tekst": "Stamboom Van Zeeland van Aldo van Zeeland op Genealogie Online",
      "url": "https://www.genealogieonline.nl/stamboom_van_zeeland/"
@@ -614,7 +822,7 @@ window.STAMBOOM = {
    "gebplaats": "Hazerswoude",
    "vader": "k50",
    "moeder": "k51",
-   "notitie": "Had een eerdere partner, Cornelis Bos. Een online stamboom geeft als overlijden 10 februari 1936 in Den Haag. De akte is nog niet gevonden.\n\nVolgens de kwartierstaat van Wouter van Zeeland: overleden in Den Haag op 10 februari 1936.",
+   "notitie": "Had een eerdere partner, Cornelis Bos. Een online stamboom geeft als overlijden 10 februari 1936 in Den Haag. De akte is nog niet gevonden.\n\nVolgens de parenteel van Aldo van Zeeland overleed zij op 10 februari 1936 in Den Haag, bijna 77 jaar oud. Ook dat is nog niet met een akte bevestigd.\n\nVolgens de kwartierstaat van Wouter van Zeeland: overleden in Den Haag op 10 februari 1936.",
    "bronnen": [
     {
      "soort": "akte",
@@ -630,6 +838,10 @@ window.STAMBOOM = {
      "soort": "stamboom",
      "tekst": "Kwartierstaat Gijsje Jansen (vpoortvliet.nl)",
      "url": "http://www.genealogie.vpoortvliet.nl/Kwartierstaten-all/KWS_Gijsje_Jansen/KWS_Gijsje_Jansen.htm"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Parenteel Lambertus Joannes Jacobus Hendrikus van Zeeland, samengesteld door Aldo van Zeeland (PDF, december 2026)"
     },
     {
      "soort": "publicatie",
@@ -837,7 +1049,7 @@ window.STAMBOOM = {
    "beroep": "Wegwerker bij de Nederlandse Spoorwegen",
    "vader": "k28",
    "moeder": "k29",
-   "notitie": "Oudere broer van Petrus Josephus. Hij trouwde op 23 juli 1924 in Rotterdam met Cornelia Steenvoorden. Zijn moeder Prudentia stond bij hen ingeschreven op de gezinskaart van Stompwijk. Hij werd 47 jaar.\n\nVolgens de familie had Alma een broer Adrian, die bij het spoor werkte en jong omkwam bij een treinongeluk. Van die broer is nog geen akte gevonden. Misschien zijn de twee door elkaar gehaald en gaat het verhaal over deze Adrianus, haar zwager. Dat is nog niet bewezen: hoe hij overleed, staat niet in de gegevens.\n\nMarga viel iets op in zijn overlijdensakte: de aangifte is gedaan door een veldwachter. Dat bleek de sleutel te zijn. Via de akte en de kranten van die week is het hele ongeluk teruggevonden.\n\nDE AKTE. Op 24 november 1938 verscheen voor de ambtenaar van de burgerlijke stand van Leidschendam Johan Theodorus (achternaam niet goed leesbaar), oud een en veertig jaren, gemeenteveldwachter, wonende te Leidschendam. Hij verklaarde dat op drie en twintig november, des middags, in die gemeente is overleden Ivens, Adrianus, echtgenoot van Steenvoorden, Cornelia, oud zeven en veertig jaren, wegwerker Nederlandsche Spoorwegen, geboren te Graauw, zoon van Ivens, Judocus, overleden, en van De Bakker, Prudentia.\n\nWAAROM EEN VELDWACHTER. Normaal doet een familielid of de begrafenisondernemer aangifte. Op dezelfde bladzijde van het register staan de aktes 70 en 71, en daar is de aangever allebei de keren een begrafenisondernemer. Adrianus is de uitzondering. De kranten verklaren waarom: de politie was snel ter plaatse bij het ongeluk.\n\nWAT ER GEBEURD IS. Op woensdagmiddag 23 november 1938, omstreeks half drie, werkte Adrianus met enkele andere arbeiders aan het baanvak Amsterdam-Den Haag onder de gemeente Leidschendam. Het was stormweer. De sneltrein uit de richting Leiden naderde, die om 14.19 van het station Leiden was vertrokken. Door de storm heeft hij de trein blijkbaar niet horen aankomen. De machinist gaf signalen en probeerde nog te remmen, maar kreeg de trein niet op tijd tot stilstand. Volgens ooggetuigen probeerde Adrianus op het laatste moment nog opzij te springen, maar het was te laat. Hij was op slag dood. De kranten melden dat het lichaam zwaar verminkt was.\n\nWAAR HIJ WOONDE. De Leidsche Courant noemt zijn adres: Prins Hendriklaan 54 te Leidschendam. Let op voor wie verder zoekt: de gemeente Leidschendam bestond pas sinds 1 januari 1938, toen de gemeenten Stompwijk en Veur werden samengevoegd. Papieren van dit gezin van voor 1938 staan daarom onder Stompwijk, en dat is dus dezelfde plek, geen verhuizing.\n\nDE BEGRAFENIS. Op maandag 28 november 1938 werd hij begraven op de rooms-katholieke begraafplaats Sint Agatha te Leidschendam, na een H. Mis van Requiem om half tien. De Leidsche Courant schrijft over grote blijken van deelneming. De R.K. bond van spoor- en tramwegpersoneel Sint Raphael, waar hij bij hoorde, ging de stoet voorop met omfloerst vaandel, en collega's droegen hem naar het graf. Bij het graf sprak de ingenieur der Spoorwegen een laatste woord en noemde hem een buitengewoon plichtsgetrouw man die aan het spoor verknocht was. Namens de familie bedankte de heer Van der Togt de aanwezigen. Er waren kransen, onder meer van zijn collega's.\n\nDE KRANTEN. Het ongeluk stond op 24 november 1938 in de Leidsche Courant (pagina 3), de Nieuwe Leidsche Courant (pagina 1) en het Leidsch Dagblad, en werd diezelfde dag landelijk overgenomen door De avondpost en een dag later door De Maasbode. De landelijke bladen noemden hem alleen met zijn initialen, A. I., zoals toen gebruikelijk was bij ongevallen; de Leidse kranten schreven zijn naam voluit. Op 28 november stond hij in de burgerlijke stand in de Haagsche courant: A. Ivens, 47 j. De begrafenis stond op 29 november in de Leidsche Courant (pagina 11).\n\nDaarmee is het familieverhaal dat Adrianus jong omkwam bij een treinongeluk geen overlevering meer, maar vastgelegd, met de toedracht erbij. Hij liet zijn vrouw Cornelia Steenvoorden achter.",
+   "notitie": "Oudere broer van Petrus Josephus. Hij trouwde op 23 juli 1924 in Rotterdam met Cornelia Steenvoorden. Zijn moeder Prudentia stond bij hen ingeschreven op de gezinskaart van Stompwijk. Hij werd 47 jaar.\n\nVolgens de familie had Alma een broer Adrian, die bij het spoor werkte en jong omkwam bij een treinongeluk. Van die broer is nog geen akte gevonden. Van deze Adrianus, haar zwager, nu wel: hij is op 23 november 1938 bij Leidschendam door een trein gegrepen en op slag gedood. Zie hieronder. Het is dus goed mogelijk dat de twee in de verhalen door elkaar zijn gehaald.\n\nMarga viel iets op in zijn overlijdensakte: de aangifte is gedaan door een veldwachter. Dat bleek de sleutel te zijn. Via de akte en de kranten van die week is het hele ongeluk teruggevonden.\n\nDE AKTE. Op 24 november 1938 verscheen voor de ambtenaar van de burgerlijke stand van Leidschendam Johan Theodorus (achternaam niet goed leesbaar), oud een en veertig jaren, gemeenteveldwachter, wonende te Leidschendam. Hij verklaarde dat op drie en twintig november, des middags, in die gemeente is overleden Ivens, Adrianus, echtgenoot van Steenvoorden, Cornelia, oud zeven en veertig jaren, wegwerker Nederlandsche Spoorwegen, geboren te Graauw, zoon van Ivens, Judocus, overleden, en van De Bakker, Prudentia.\n\nWAAROM EEN VELDWACHTER. Normaal doet een familielid of de begrafenisondernemer aangifte. Op dezelfde bladzijde van het register staan de aktes 70 en 71, en daar is de aangever allebei de keren een begrafenisondernemer. Adrianus is de uitzondering. De kranten verklaren waarom: de politie was snel ter plaatse bij het ongeluk.\n\nWAT ER GEBEURD IS. Op woensdagmiddag 23 november 1938, omstreeks half drie, werkte Adrianus met enkele andere arbeiders aan het baanvak Amsterdam-Den Haag onder de gemeente Leidschendam. Het was stormweer. De sneltrein uit de richting Leiden naderde, die om 14.19 van het station Leiden was vertrokken. Door de storm heeft hij de trein blijkbaar niet horen aankomen. De machinist gaf signalen en probeerde nog te remmen, maar kreeg de trein niet op tijd tot stilstand. Volgens ooggetuigen probeerde Adrianus op het laatste moment nog opzij te springen, maar het was te laat. Hij was op slag dood. De kranten melden dat het lichaam zwaar verminkt was.\n\nWAAR HIJ WOONDE. De Leidsche Courant noemt zijn adres: Prins Hendriklaan 54 te Leidschendam. Let op voor wie verder zoekt: de gemeente Leidschendam bestond pas sinds 1 januari 1938, toen de gemeenten Stompwijk en Veur werden samengevoegd. Papieren van dit gezin van voor 1938 staan daarom onder Stompwijk, en dat is dus dezelfde plek, geen verhuizing.\n\nDE BEGRAFENIS. Op maandag 28 november 1938 werd hij begraven op de rooms-katholieke begraafplaats Sint Agatha te Leidschendam, na een H. Mis van Requiem om half tien. De Leidsche Courant schrijft over grote blijken van deelneming. De R.K. bond van spoor- en tramwegpersoneel Sint Raphael, waar hij bij hoorde, ging de stoet voorop met omfloerst vaandel, en collega's droegen hem naar het graf. Bij het graf sprak de ingenieur der Spoorwegen een laatste woord en noemde hem een buitengewoon plichtsgetrouw man die aan het spoor verknocht was. Namens de familie bedankte de heer Van der Togt de aanwezigen. Er waren kransen, onder meer van zijn collega's.\n\nDE KRANTEN. Het ongeluk stond op 24 november 1938 in de Leidsche Courant (pagina 3), de Nieuwe Leidsche Courant (pagina 1) en het Leidsch Dagblad, en werd diezelfde dag landelijk overgenomen door De avondpost en een dag later door De Maasbode. De landelijke bladen noemden hem alleen met zijn initialen, A. I., zoals toen gebruikelijk was bij ongevallen; de Leidse kranten schreven zijn naam voluit. Op 28 november stond hij in de burgerlijke stand in de Haagsche courant: A. Ivens, 47 j. De begrafenis stond op 29 november in de Leidsche Courant (pagina 11).\n\nDaarmee is het familieverhaal dat Adrianus jong omkwam bij een treinongeluk geen overlevering meer, maar vastgelegd, met de toedracht erbij. Hij liet zijn vrouw Cornelia Steenvoorden achter.",
    "bronnen": [
     {
      "soort": "akte",
@@ -892,6 +1104,35 @@ window.STAMBOOM = {
      "soort": "krant",
      "tekst": "Haagsche courant, 28 november 1938, burgerlijke stand",
      "link": "https://resolver.kb.nl/resolve?urn=MMKB04:000149721:mpeg21:a0051"
+    }
+   ],
+   "route": [
+    {
+     "plaats": "Graauw en Langendam",
+     "ll": [
+      51.334,
+      4.08
+     ],
+     "jaar": "1891",
+     "wat": "Hier geboren als oudere broer van Petrus Josephus."
+    },
+    {
+     "plaats": "Rotterdam",
+     "ll": [
+      51.922,
+      4.48
+     ],
+     "jaar": "23 juli 1924",
+     "wat": "Hier trouwde hij met Cornelia Steenvoorden."
+    },
+    {
+     "plaats": "Leidschendam",
+     "ll": [
+      52.085,
+      4.39
+     ],
+     "jaar": "1938",
+     "wat": "Het gezin woonde aan de Prins Hendriklaan 54. Op 23 november 1938 kwam hij hier om het leven bij zijn werk aan de spoorlijn; hij werd begraven op de rooms-katholieke begraafplaats Sint Agatha."
     }
    ]
   },
@@ -2810,7 +3051,36 @@ window.STAMBOOM = {
      "url": "https://www.oorlogsbronnen.nl/tijdlijn/e2044e11-3654-4ddb-9933-99b8c7263017"
     }
    ],
-   "ovl": "10-06-1986"
+   "ovl": "10-06-1986",
+   "route": [
+    {
+     "plaats": "Naaldwijk",
+     "ll": [
+      51.994,
+      4.21
+     ],
+     "jaar": "1917",
+     "wat": "Hier geboren, vlak bij de grens met de gemeente Monster."
+    },
+    {
+     "plaats": "Pijnacker",
+     "ll": [
+      52.02,
+      4.43
+     ],
+     "jaar": "1940",
+     "wat": "Na de mobilisatie van 1939 werd hij hier ingekwartierd aan de Oostlaan 33, bij de familie Van den Bulk."
+    },
+    {
+     "plaats": "Loosduinse duinen",
+     "ll": [
+      52.05,
+      4.23
+     ],
+     "jaar": "in de oorlog",
+     "wat": "Bij Kranenkamp vluchtte hij uit de rij bij een razzia. Er is op hem geschoten; daarna dook hij onder en ging hij in het verzet, vooral in de wapensmokkel."
+    }
+   ]
   },
   {
    "id": "k5",
@@ -3337,6 +3607,26 @@ window.STAMBOOM = {
     {
      "soort": "familie",
      "tekst": "Verteld door Jos Zuijdervliet, 29 december 2026"
+    }
+   ],
+   "route": [
+    {
+     "plaats": "Nieuwkoop",
+     "ll": [
+      52.15,
+      4.78
+     ],
+     "jaar": "1811",
+     "wat": "Woonde hier als schipper. De Nieuwkoopse Plassen zijn ontstaan door het uitvenen van het veen; turf was waar die streek om draaide."
+    },
+    {
+     "plaats": "Naaldwijk",
+     "ll": [
+      51.994,
+      4.21
+     ],
+     "jaar": "1843",
+     "wat": "Hier overleden. Hoe en wanneer hij naar het Westland trok, is niet bekend; de lijn geeft alleen begin- en eindpunt."
     }
    ]
   },

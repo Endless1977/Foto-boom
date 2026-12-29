@@ -270,7 +270,34 @@ function toonPersoon(id) {
     ${broers.length ? `<h3>Broers en zussen</h3><ul>${lijst(broers)}</ul>` : ''}
     ${verhalenVan(id).length ? `<h3>Verhalen</h3><ul>${verhalenVan(id).map(v => { const t = (v.tijdlijn || []).find(x => (x.personen || []).includes(id)); return `<li><a href="#verhaal-${esc(v.id)}" data-sluit>${esc(v.titel)}</a>${t ? ` <span class="stil">of</span> <a href="#verhaal-${esc(v.id)}:${esc(t.id)}" data-sluit>op de tijdlijn: ${esc(t.datum)}</a>` : ''}</li>`; }).join('')}</ul>` : ''}
     ${zelf.length ? `<h3>Foto's</h3><div class="mini">${zelf.map(f => `<button data-doe="foto" data-id="${esc(f.id)}"><img src="${fotoUrl(f, 'klein')}" alt="${esc(f.titel || f.bestand)}"></button>`).join('')}</div>` : ''}
+    ${(p.route || []).length || (p.vaart || []).length ? `<h3>${p.geslacht === 'v' ? 'Haar' : 'Zijn'} reis</h3><p class="stil">De stippellijn volgt de route zoals die uit de akten en de verhalen bekend is. Het is geen precieze reisweg: de lijn loopt recht van stip naar stip.</p><div id="persroute" class="routekaart"><p class="stil">De kaart wordt geladen...</p></div><ol class="routelijst">${(p.route || []).map(x => `<li><b>${esc(x.plaats)}</b>${x.jaar ? ` <span class="stil">${esc(x.jaar)}</span>` : ''}${x.bijbenadering ? ' <span class="stil">(plek bij benadering)</span>' : ''}${x.wat ? `<br>${esc(x.wat)}` : ''}</li>`).join('')}</ol>${(p.vaart || []).map(v => `<p class="vaartuitleg"><b>${esc(v.naam)}</b>${v.uitleg ? `<br>${esc(v.uitleg)}` : ''}</p>`).join('')}` : ''}
     ${(p.bronnen || []).length ? `<h3>Bronnen</h3><ul>${p.bronnen.map(b => `<li><b>${SOORT[b.soort] || 'Bron'}:</b> ${veiligeUrl(b.url) ? `<a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.tekst)}</a>` : esc(b.tekst)}</li>`).join('')}</ul>` : '<p class="stil">Nog geen bron vermeld.</p>'}`);
+  if ((p.route || []).length || (p.vaart || []).length) tekenRoute(p.route || [], p.vaart || []);
+}
+
+/* ---------- reisroute van een persoon ---------- */
+async function tekenRoute(route, vaart = []) {
+  const el = $('#persroute'); if (!el) return;
+  try { await laadLeaflet(); } catch { el.innerHTML = '<p class="stil">De kaart kon niet worden geladen. Is er internet? De plaatsen staan hieronder.</p>'; return; }
+  if (!$('#persroute')) return;
+  el.innerHTML = '';
+  const m = L.map(el, { scrollWheelZoom: false });
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' }).addTo(m);
+  const punten = route.map(x => x.ll), alles = [...punten];
+  vaart.forEach(v => {
+    alles.push(...v.punten);
+    L.polyline(v.punten, { color: '#1d6f8b', weight: 3, dashArray: '2 7', opacity: .9 }).addTo(m).bindPopup(`<b class="kplek">${esc(v.naam)}</b>${v.uitleg ? `<p>${esc(v.uitleg)}</p>` : ''}`);
+    (v.halt || []).forEach(x => L.circleMarker(x.ll, { radius: 6, color: '#1d6f8b', weight: 2.5, fillColor: '#fff', fillOpacity: 1 }).addTo(m)
+      .bindPopup(`<b class="kplek">${esc(x.plaats)}</b>${x.wat ? `<p>${esc(x.wat)}</p>` : ''}`));
+  });
+  if (punten.length > 1) L.polyline(punten, { color: '#6a58b5', weight: 3, dashArray: '5 9', opacity: .95 }).addTo(m);
+  route.forEach((x, i) => {
+    L.circleMarker(x.ll, { radius: 11, color: '#6a58b5', weight: 2.5, fillColor: x.bijbenadering ? '#efeaff' : '#fff', fillOpacity: 1, dashArray: x.bijbenadering ? '3 3' : null }).addTo(m)
+      .bindTooltip(String(i + 1), { permanent: true, direction: 'center', className: 'routenr' })
+      .bindPopup(`<b class="kplek">${esc(x.plaats)}</b>${x.jaar ? `<br><span class="stil">${esc(x.jaar)}</span>` : ''}${x.wat ? `<p>${esc(x.wat)}</p>` : ''}`);
+  });
+  m.fitBounds(L.latLngBounds(alles).pad(.18));
+  setTimeout(() => m.invalidateSize(), 80);
 }
 
 /* ---------- persoon bewerken ---------- */

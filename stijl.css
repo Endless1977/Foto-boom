@@ -222,3 +222,9 @@ svg.lijnen path{fill:none;stroke:var(--golf);stroke-width:2.5;stroke-linejoin:ro
 .appkaart p{margin:.3rem 0 .7rem}
 .appkaart .knop{display:inline-block}
 .appkaart p.stil{margin-bottom:0;font-size:.92rem}
+.routekaart{height:min(52vh,420px);border:1.5px solid var(--inkt);background:#dfe6ea;margin:.6rem 0}
+.routekaart .leaflet-popup-content{font:400 16px/1.4 "Alegreya Sans",sans-serif;margin:.7rem .9rem}
+.routenr{background:none;border:0;box-shadow:none;color:#6a58b5;font:700 13px/1 "Alegreya Sans",sans-serif;padding:0}
+.routenr::before{display:none}
+.routelijst{padding-left:1.3rem}.routelijst li{margin:.45rem 0}
+.vaartuitleg{border-left:3px solid #1d6f8b;padding-left:.7rem;margin:.6rem 0}
