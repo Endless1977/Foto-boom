@@ -1,6 +1,6 @@
 /* Service worker: de site offline beschikbaar houden en gedeelde zips opvangen.
    Er gaat niets naar een server; alles blijft in deze browser. */
-const VERSIE = 'fa-20261229c';
+const VERSIE = 'fa-20261229d';
 const SCHIL = ['./', './index.html', './app.js', './stijl.css', './zip.js',
   './data/stamboom.js', './data/verhalen.js', './data/wistjedat.js',
   './img/wapen.png', './img/app-192.png', './img/app-512.png', './manifest.json'];
