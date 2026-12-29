@@ -1,7 +1,7 @@
 // Openbare gegevens: alleen mensen die zijn overleden of ruim 100 jaar geleden zijn geboren.
 // De rest staat hier als "afgeschermd". Hun namen komen uit het privébestand, dat nooit in deze repo hoort.
 window.STAMBOOM = {
- "uitgave": "2026-12-29 16:36",
+ "uitgave": "2026-12-29 20:38",
  "start": "k1",
  "personen": [
   {
@@ -1185,7 +1185,7 @@ window.STAMBOOM = {
    "ovl": "23-03-1945",
    "ovlplaats": "Graauw en Langendam",
    "vader": "k28",
-   "notitie": "Halfzus van Petrus Josephus. Haar moeder was Louisa Blondina de Valck, de tweede vrouw van Judocus. Trouwde op 27 januari 1905 in Graauw.",
+   "notitie": "Halfzus van Petrus Josephus. Haar moeder was Louisa Blondina de Valck, de tweede vrouw van Judocus. Trouwde op 27 januari 1905 in Graauw.\n\nHaar voornaam klinkt vreemd voor een meisje uit Graauw, maar hij komt uit Rome en hij dateert zichzelf.\n\nPhilomena gaat terug op het Oudgriekse philoumene, beminde. Op 24 en 25 mei 1802 werd in de catacombe van Priscilla in Rome een graf geopend. Drie tegels droegen de letters LUMENA PAX TE CUM FI; men ging ervan uit dat ze verkeerd om lagen en dat er PAX TECUM FILUMENA had moeten staan, vrede zij met je, Philomena. De resten gingen in 1805 naar Mugnano del Cardinale, waar een grote verering ontstond, met toegeschreven wonderen waaronder de genezing van Pauline Jaricot in 1835. In 1837 verklaarde paus Gregorius XVI haar heilig.\n\nDaarmee is de naam een tijdsaanwijzing. Voor 1805 heette in Nederland vrijwel niemand zo; de golf begint met die verering en zwelt aan na 1837. Phelomina is geboren in 1877 in Graauw, midden in de hoogtijdagen, in een door en door katholiek dorp. Wie in de katholieke tak een Philomena tegenkomt, zit daarmee vrijwel zeker in de negentiende eeuw of later.\n\nVan de heilige zelf is historisch niets bekend. Een kanunnik in Mugnano, Di Lucia, schreef haar levensverhaal op grond van beweerde openbaringen aan een non in Napels; dat verhaal is verzonnen, en zij komt in geen enkele oude bron voor. Ook de aanname waarop alles rustte, dat een glazen flesje in een graf op een martelaar wees, is later verworpen. In 1961 is haar verering geschrapt.\n\nDe schrijfwijze Phelomina met een e en een i is vrijwel zeker de ambtenaar die de naam op gehoor opschreef. Dat komt in die registers vaker voor.",
    "bronnen": [
     {
      "soort": "akte",
@@ -1201,6 +1201,16 @@ window.STAMBOOM = {
      "soort": "akte",
      "tekst": "Overlijden Graauw 1945",
      "url": "https://www.openarchieven.nl/zar:34B4D502-FC64-46CA-B995-3AC7A6629E6B"
+    },
+    {
+     "soort": "naslag",
+     "tekst": "Catholic Encyclopedia (New Advent) over de heilige Philomena",
+     "url": "https://www.newadvent.org/cathen/12025b.htm"
+    },
+    {
+     "soort": "naslag",
+     "tekst": "Vatican News over de heilige Philomena",
+     "url": "https://www.vaticannews.va/en/saints/08/13/saint-philomena.html"
     }
    ]
   },
