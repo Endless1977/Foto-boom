@@ -1,7 +1,7 @@
 // Openbare gegevens: alleen mensen die zijn overleden of ruim 100 jaar geleden zijn geboren.
 // De rest staat hier als "afgeschermd". Hun namen komen uit het privébestand, dat nooit in deze repo hoort.
 window.STAMBOOM = {
- "uitgave": "2026-12-29 20:47",
+ "uitgave": "2026-12-29 21:57",
  "start": "k1",
  "personen": [
   {
@@ -784,7 +784,7 @@ window.STAMBOOM = {
      "plaats": "Den Haag"
     }
    ],
-   "notitie": "Een online stamboom geeft als overlijden 7 juni 1939 in Den Haag. De akte is nog niet gevonden.\n\nVolgens de kwartierstaat van Wouter van Zeeland: overleden in Den Haag op 7 juni 1939. Het gezinsblad noemt de ondertrouw op 4 oktober 1893 en het huwelijk op 11 oktober 1893.\n\nVolgens de parenteel van Aldo van Zeeland overleed hij op 7 juni 1939, bijna 78 jaar oud. Dat is nog niet met een akte bevestigd: in de open index van Open Archieven staat voor 1939 geen overlijden op deze naam.\n\nVolgens de stamboom van Aldo van Zeeland was Wilhelmus Hendricus steendrukker en later magazijnmeester bij de chocoladefabriek van Rademakers. Zijn geboortedatum is 20 september 1861; dat staat op de gezinskaart, en Aldo van Zeeland heeft zijn eigen stamboom daarop gecorrigeerd.",
+   "notitie": "Een online stamboom geeft als overlijden 7 juni 1939 in Den Haag. De akte is nog niet gevonden.\n\nVolgens de kwartierstaat van Wouter van Zeeland: overleden in Den Haag op 7 juni 1939. Het gezinsblad noemt de ondertrouw op 4 oktober 1893 en het huwelijk op 11 oktober 1893.\n\nVolgens de parenteel van Aldo van Zeeland overleed hij op 7 juni 1939, bijna 78 jaar oud. Dat is nog niet met een akte bevestigd: in de open index van Open Archieven staat voor 1939 geen overlijden op deze naam.\n\nZijn werkgever is nu bekend. Volgens een stamboomrapport van Aldo van Zeeland uit 2022 was hij steendrukker en daarna magazijnmeester bij de chocoladefabriek van Rademaker in Den Haag, de fabriek van de Haagsche Hopjes. In de akten stond alleen magazijnbediende, zonder werkgever.\n\nEen klein verschil om in de gaten te houden: dat rapport geeft als geboortedag 21 september 1861, terwijl hier 20 september staat. Een van beide is een overschrijffout; de akte zelf moet dat beslissen.\n\nVolgens de stamboom van Aldo van Zeeland was Wilhelmus Hendricus steendrukker en later magazijnmeester bij de chocoladefabriek van Rademakers. Zijn geboortedatum is 20 september 1861; dat staat op de gezinskaart, en Aldo van Zeeland heeft zijn eigen stamboom daarop gecorrigeerd.",
    "bronnen": [
     {
      "soort": "akte",
@@ -813,6 +813,10 @@ window.STAMBOOM = {
     {
      "soort": "stamboom",
      "tekst": "Parenteel Lambertus Joannes Jacobus Hendrikus van Zeeland, samengesteld door Aldo van Zeeland (PDF, december 2026)"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Stamboomrapport van een jongere tak van de familie, opgesteld door Aldo van Zeeland, 31 oktober 2022"
     },
     {
      "soort": "familie",
@@ -2406,7 +2410,7 @@ window.STAMBOOM = {
      "plaats": "Rijswijk"
     }
    ],
-   "notitie": "Zou eerst op 21 mei 1685 in Nieuwkuijk (Brabant) zijn getrouwd met Jenneke Daniels Pullen. De trouw- en doopboeken van Nieuwkuijk en omgeving zijn de plek om verder te zoeken. Een tweede stamboom noemt ook Den Bosch als woonplaats.\n\nDat Emmeke zijn vrouw was en hun kinderen erfden van haar oom Joost de Weijer, staat volgens die stamboom in een akte van notaris Tukker in Vianen, 17 mei 1723 (inv. nr. 7838). De akte zelf moet nog worden bekeken.\n\nVolgens Wouter van Zeeland (1998): geboren ca. 1662, hovenier in Voorburg (1733), overleden in Den Haag op 11 januari 1742, 80 jaar oud. Hij trouwde op 26 oktober 1704 katholiek in Rijswijk (ondertrouw 24 oktober) met Emmeke Cornelis de Weijer, allebei wonend in Den Bosch. Opvallend: in die akte staat hij als jongeman, dus ongetrouwd. Dat maakt het minder waarschijnlijk dat hij dezelfde is als de Gerard Dirksz van Zeeland, ruiter in garnizoen in Den Bosch, die op 21 mei 1685 in Nieuwkuijk trouwde met Jenneke Daniels Pullen. Wouter noemde dat zelf een aanname zonder bewijs, en Aldo van Zeeland heeft het ook nooit kunnen bewijzen. Gerrit Dircks is de oudste voorvader die met archiefstukken vaststaat.\n\nIn zijn kwartierlijst van 1988 schreef Wouter van Zeeland het stelliger dan tien jaar later: Geerart Dirksx van Zeelant zou waarschijnlijk uit Boxtel-Gemonde komen, ruiter in Staatse dienst zijn geweest in het garnizoen van Den Bosch, en met attestatie uit Boxtel zijn vertrokken op of na 16 november 1703. Hij zou twee keer getrouwd zijn: eerst op 21 mei 1685 in Nieuwkuijk met Jenneke Danielsse Pullen, later met Emmerije Cornelisse. In 1998 noemde hij dat verband zelf een aanname zonder bewijs.",
+   "notitie": "Zou eerst op 21 mei 1685 in Nieuwkuijk (Brabant) zijn getrouwd met Jenneke Daniels Pullen. De trouw- en doopboeken van Nieuwkuijk en omgeving zijn de plek om verder te zoeken. Een tweede stamboom noemt ook Den Bosch als woonplaats.\n\nDat Emmeke zijn vrouw was en hun kinderen erfden van haar oom Joost de Weijer, staat volgens die stamboom in een akte van notaris Tukker in Vianen, 17 mei 1723 (inv. nr. 7838). De akte zelf moet nog worden bekeken.\n\nVolgens Wouter van Zeeland (1998): geboren ca. 1662, hovenier in Voorburg (1733), overleden in Den Haag op 11 januari 1742, 80 jaar oud. Hij trouwde op 26 oktober 1704 katholiek in Rijswijk (ondertrouw 24 oktober) met Emmeke Cornelis de Weijer, allebei wonend in Den Bosch. Opvallend: in die akte staat hij als jongeman, dus ongetrouwd. Dat maakt het minder waarschijnlijk dat hij dezelfde is als de Gerard Dirksz van Zeeland, ruiter in garnizoen in Den Bosch, die op 21 mei 1685 in Nieuwkuijk trouwde met Jenneke Daniels Pullen. Wouter noemde dat zelf een aanname zonder bewijs, en Aldo van Zeeland heeft het ook nooit kunnen bewijzen. Gerrit Dircks is de oudste voorvader die met archiefstukken vaststaat.\n\nOok het stamboomrapport dat Aldo van Zeeland in 2022 opstelde neemt deze schakel als vaststaand mee: daar staat Jenneke Daniels Pullen gewoon als partner van Gerrit Dircks van Zeeland vermeld. Dat is dus dezelfde aanname die Wouter van Zeeland in 1998 zelf zonder bewijs noemde, en waar het DNA-onderzoek van 2016 tegenin ging. De lijn tot en met Gerrit Dircks, hovenier te Voorburg, is goed onderbouwd; de stap daarna naar de Brabantse Van Zeelanden blijft onzeker, hoe vaak die ook wordt overgenomen.\n\nIn zijn kwartierlijst van 1988 schreef Wouter van Zeeland het stelliger dan tien jaar later: Geerart Dirksx van Zeelant zou waarschijnlijk uit Boxtel-Gemonde komen, ruiter in Staatse dienst zijn geweest in het garnizoen van Den Bosch, en met attestatie uit Boxtel zijn vertrokken op of na 16 november 1703. Hij zou twee keer getrouwd zijn: eerst op 21 mei 1685 in Nieuwkuijk met Jenneke Danielsse Pullen, later met Emmerije Cornelisse. In 1998 noemde hij dat verband zelf een aanname zonder bewijs.",
    "bronnen": [
     {
      "soort": "stamboom",
@@ -2421,6 +2425,10 @@ window.STAMBOOM = {
     {
      "soort": "publicatie",
      "tekst": "W. van Zeeland, \"Genealogie Van Zeeland, Den Bosch-Den Haag\", ingezonden bij Gens Haga, 8 juli 1998 (kopie via Aldo van Zeeland, december 2026; Gens Haga staat bij het CBG in Den Haag)"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Stamboomrapport van een jongere tak van de familie, opgesteld door Aldo van Zeeland, 31 oktober 2022"
     },
     {
      "soort": "publicatie",
