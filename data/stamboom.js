@@ -1,7 +1,7 @@
 // Openbare gegevens: alleen mensen die zijn overleden of ruim 100 jaar geleden zijn geboren.
 // De rest staat hier als "afgeschermd". Hun namen komen uit het privébestand, dat nooit in deze repo hoort.
 window.STAMBOOM = {
- "uitgave": "2026-12-29 14:32",
+ "uitgave": "2026-12-29 14:39",
  "start": "k1",
  "personen": [
   {
@@ -359,6 +359,7 @@ window.STAMBOOM = {
    "voornamen": "Emil Carl",
    "achternaam": "Müller",
    "geslacht": "m",
+   "vader": "k60",
    "huwelijken": [
     {
      "partner": "k31",
@@ -366,7 +367,7 @@ window.STAMBOOM = {
      "plaats": "Karsin (West-Pruisen)"
     }
    ],
-   "notitie": "Vader van Alma. Hij trouwde in 1890 in Karsin met Henriette Althaus. Hun kinderen werden aangegeven bij het Standesamt Grenzort, waar Woithal onder viel: Reinhold Paul (1890), Max Gustav (1892), Robert Emil (1893), Agnes Bertha (1895) en Alma Henriette (1900). Het oudste kind stierf in 1891, negen maanden oud.\n\nWoithal telde veel Müllers: in de registers van het Standesamt staan er ruim honderd geboorten met die naam. Wie de ouders van Emil waren, is nog niet bekend. Dat staat normaal wel op de trouwakte.\n\nIn de index van de overlijdens in Grenzort van 1885 tot 1916 komen Emil en Henriette niet voor. Dat past bij het verhaal dat het gezin na 1900 is weggetrokken. Er overleden daar wel vier mannen met de naam Müller die qua leeftijd zijn vader kunnen zijn geweest: Ernst (1891, 58 jaar), Gottlieb (1912, 81 jaar), Karl (1913, 80 jaar) en Paul (1915, 81 jaar). Welke van hen, of geen van hen, is niet bekend.\n\nVolgens de familie was hij later knecht op een landgoed van de familie Von Hindenburg, waarschijnlijk Neudeck. Alma noemde de naam van het landgoed zelf niet. Neudeck was toen van Otto von Hindenburg, de broer van Paul, en na zijn dood in 1908 van diens weduwe Lina. Paul von Hindenburg kreeg het pas in 1927. Zijn geboorte en overlijden zijn nog niet gevonden.\n\nWoithal was een boswachterswoning bij het Forstgutsbezirk Konigswiese I, met zes tot acht inwoners. Als Emil daar knecht of boswachtersknecht was, verklaart dat waarom het hele gezin in zo-n klein gehucht woonde.\n\nDe akte van 1900 noemt zijn beroep: arbeider. Niet boswachter of houtvester, gewoon Arbeiter. Hij woonde wel in de boswachterij Woithal, maar wat hij daar precies deed staat er niet bij. Opvallend is verder dat er rond 1900 meer gezinnen Muller in Woithal woonden: naast Emil ook Ferdinand, August, Carl, Gustav, Adolf en Ernst, allemaal met kinderen in hetzelfde register. Dat ziet eruit als een familie die met meerdere broers op dezelfde plek werkte.",
+   "notitie": "Vader van Alma. Hij trouwde in 1890 in Karsin met Henriette Althaus. Hun kinderen werden aangegeven bij het Standesamt Grenzort, waar Woithal onder viel: Reinhold Paul (1890), Max Gustav (1892), Robert Emil (1893), Agnes Bertha (1895) en Alma Henriette (1900). Het oudste kind stierf in 1891, negen maanden oud.\n\nWoithal telde veel Müllers: in de registers van het Standesamt staan er ruim honderd geboorten met die naam. Wie de ouders van Emil waren, is nog niet bekend. Dat staat normaal wel op de trouwakte.\n\nIn de index van de overlijdens in Grenzort van 1885 tot 1916 komen Emil en Henriette niet voor. Dat past bij het verhaal dat het gezin na 1900 is weggetrokken. Er overleden daar wel vier mannen met de naam Müller die qua leeftijd zijn vader kunnen zijn geweest: Ernst (1891, 58 jaar), Gottlieb (1912, 81 jaar), Karl (1913, 80 jaar) en Paul (1915, 81 jaar). Welke van hen, of geen van hen, is niet bekend.\n\nVolgens de familie was hij later knecht op een landgoed van de familie Von Hindenburg, waarschijnlijk Neudeck. Alma noemde de naam van het landgoed zelf niet. Neudeck was toen van Otto von Hindenburg, de broer van Paul, en na zijn dood in 1908 van diens weduwe Lina. Paul von Hindenburg kreeg het pas in 1927. Zijn geboorte en overlijden zijn nog niet gevonden.\n\nWoithal was een boswachterswoning bij het Forstgutsbezirk Konigswiese I, met zes tot acht inwoners. Als Emil daar knecht of boswachtersknecht was, verklaart dat waarom het hele gezin in zo-n klein gehucht woonde.\n\nDe akte van 1900 noemt zijn beroep: arbeider. Niet boswachter of houtvester, gewoon Arbeiter. Hij woonde wel in de boswachterij Woithal, maar wat hij daar precies deed staat er niet bij. Opvallend is verder dat er rond 1900 meer gezinnen Muller in Woithal woonden: naast Emil ook Ferdinand, August, Carl, Gustav, Adolf en Ernst, allemaal met kinderen in hetzelfde register. Dat ziet eruit als een familie die met meerdere broers op dezelfde plek werkte.\n\nDe huwelijksakte is gevonden en gelezen, en die lost in een keer bijna alles op. Karsin, 15 januari 1890, akte 2. Emil Carl Müller staat erin als Eigenthuemerssohn, van evangelische religie, geboren op 25 februari 1858 te Woithal in de Kreis Berent, en wonend te Woithal. Zijn ouders waren de Eigenthümer Ludwig Müller en diens echtgenote Wilhelmine geboren Pieblik, eveneens wonend te Woithal. Dat verandert het beeld: de Mullers in Woithal bezaten daar iets. De vraag wie zijn ouders waren is hiermee beantwoord.",
    "bronnen": [
     {
      "soort": "akte",
@@ -400,15 +401,23 @@ window.STAMBOOM = {
      "soort": "akte",
      "tekst": "Geboorteakte Alma Henriette Muller, Standesamt Grenzort, Woithal 25 juli 1900, akte 4; scan van het Staatsarchief Gdansk via GenBaza",
      "url": "https://genbaza.pl/metryki/x33bxwmnnr/ap-gdansk-10/wojtal-3260/0031-1900-ur/5"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijksakte Emil Carl Müller en Henriette Marie Mathilde Althaus, Standesamt Karsin 15 januari 1890, akte 2; scan van het Staatsarchief Gdansk via GenBaza",
+     "url": "https://genbaza.pl/metryki/6fjnxx3jgz/ap-gdansk-10/karsin-2018/0044-1890-sl/4"
     }
-   ]
+   ],
+   "geb": "25-02-1858",
+   "gebplaats": "Woithal (nu Wojtal, Polen)",
+   "moeder": "k61"
   },
   {
    "id": "k31",
    "voornamen": "Henriette Marie Mathilde",
    "achternaam": "Althaus",
    "geslacht": "v",
-   "notitie": "Moeder van Alma. Zij trouwde in 1890 in Karsin met Emil Carl Müller. Tussen 1890 en 1900 kreeg zij in Woithal minstens vijf kinderen. Haar eerste kind verloor ze in 1891, negen maanden oud.\n\nVolgens de familie trok zij rond 1913 of 1914 met haar kinderen naar het Ruhrgebied; genoemd worden Alma en Gustaf. Adrian, die vroeger ook als zoon werd genoemd, was volgens Joris (december 2026) waarschijnlijk de man van een zus van Alma.\n\nIn het buurdorp Wielle overleden twee mensen die haar ouders zouden kunnen zijn: Albertine Althaus-Schmidt (1901, 71 jaar) en Johann Just Althaus (1903, 73 jaar). Dat is niet bewezen: alleen de naam, de leeftijd en de streek passen. Haar geboorte en overlijden zijn nog niet gevonden.\n\nHet gezin viel kerkelijk onder Mockrau (evangelisch) of Alt Kischau (katholiek). Hun huwelijk van 1890 was in Karsin.\n\nIn de geboorteakte van Alma staat zij als Heinrette Muller geboren Althaus, echtgenote van de arbeider Emil Muller, en uitdrukkelijk van evangelische religie. Dat bevestigt dat het gezin protestants was, en dus dat de evangelische kerkboeken van Mockrau de juiste zijn om verder te zoeken.",
+   "notitie": "Moeder van Alma. Zij trouwde in 1890 in Karsin met Emil Carl Müller. Tussen 1890 en 1900 kreeg zij in Woithal minstens vijf kinderen. Haar eerste kind verloor ze in 1891, negen maanden oud.\n\nVolgens de familie trok zij rond 1913 of 1914 met haar kinderen naar het Ruhrgebied; genoemd worden Alma en Gustaf. Adrian, die vroeger ook als zoon werd genoemd, was volgens Joris (december 2026) waarschijnlijk de man van een zus van Alma.\n\nIn het buurdorp Wielle overleden twee mensen die haar ouders zouden kunnen zijn: Albertine Althaus-Schmidt (1901, 71 jaar) en Johann Just Althaus (1903, 73 jaar). Dat is niet bewezen: alleen de naam, de leeftijd en de streek passen. Haar geboorte en overlijden zijn nog niet gevonden.\n\nHet gezin viel kerkelijk onder Mockrau (evangelisch) of Alt Kischau (katholiek). Hun huwelijk van 1890 was in Karsin.\n\nIn de geboorteakte van Alma staat zij als Heinrette Muller geboren Althaus, echtgenote van de arbeider Emil Muller, en uitdrukkelijk van evangelische religie. Dat bevestigt dat het gezin protestants was, en dus dat de evangelische kerkboeken van Mockrau de juiste zijn om verder te zoeken.\n\nUit dezelfde huwelijksakte van 1890: zij staat erin als de arbeidster Henriette Marie Mathilde Althaus, van evangelische religie, geboren op 4 november 1859 te Dombrowo en daar ook wonend. Haar ouders waren de arbeider Johann Althaus en diens echtgenote Albertine geboren Schmidt, wonend te Dombrowo. Daarmee is bewezen wat eerder alleen een vermoeden was: de twee Althausen die in 1901 en 1903 in Wielle overleden zijn haar ouders geweest.",
    "bronnen": [
     {
      "soort": "akte",
@@ -437,8 +446,17 @@ window.STAMBOOM = {
      "soort": "akte",
      "tekst": "Geboorteakte Alma Henriette Muller, Standesamt Grenzort, Woithal 25 juli 1900, akte 4; scan van het Staatsarchief Gdansk via GenBaza",
      "url": "https://genbaza.pl/metryki/x33bxwmnnr/ap-gdansk-10/wojtal-3260/0031-1900-ur/5"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijksakte Emil Carl Müller en Henriette Marie Mathilde Althaus, Standesamt Karsin 15 januari 1890, akte 2; scan van het Staatsarchief Gdansk via GenBaza",
+     "url": "https://genbaza.pl/metryki/6fjnxx3jgz/ap-gdansk-10/karsin-2018/0044-1890-sl/4"
     }
-   ]
+   ],
+   "geb": "04-11-1859",
+   "gebplaats": "Dombrowo",
+   "vader": "k62",
+   "moeder": "k63"
   },
   {
    "id": "b301",
@@ -4523,6 +4541,64 @@ window.STAMBOOM = {
      "soort": "akte",
      "tekst": "Huwelijksakte 's-Gravenhage 12-06-1889, aktenr. 554, Haags Gemeentearchief",
      "url": "https://www.openarchieven.nl/hga:1EA9E5E5-0AE8-404B-AC71-C37CD19054CA"
+    }
+   ]
+  },
+  {
+   "id": "k60",
+   "voornamen": "Ludwig",
+   "achternaam": "Müller",
+   "geslacht": "m",
+   "beroep": "Eigenthümer (eigenaar)",
+   "notitie": "Vader van Emil. Hij staat in de huwelijksakte van zijn zoon uit 1890 als Eigenthümer, dus eigenaar, wonend te Woithal. Dat is een belangrijk detail: het gezin Muller in Woithal was dus niet landloos maar bezat daar iets, een huis of grond. Emil zelf wordt in diezelfde akte Eigenthuemerssohn genoemd.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijksakte Emil Carl Müller en Henriette Marie Mathilde Althaus, Standesamt Karsin 15 januari 1890, akte 2; scan van het Staatsarchief Gdansk via GenBaza",
+     "url": "https://genbaza.pl/metryki/6fjnxx3jgz/ap-gdansk-10/karsin-2018/0044-1890-sl/4"
+    }
+   ]
+  },
+  {
+   "id": "k61",
+   "voornamen": "Wilhelmine",
+   "achternaam": "Pieblik",
+   "geslacht": "v",
+   "notitie": "Moeder van Emil. In de huwelijksakte van haar zoon staat zij als Wilhelmine geborene Pieblik, wonend te Woithal. De achternaam is met moeite te lezen en loopt over twee regels; Pleblik is ook mogelijk. Dat moet uit een tweede akte blijken.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijksakte Emil Carl Müller en Henriette Marie Mathilde Althaus, Standesamt Karsin 15 januari 1890, akte 2; scan van het Staatsarchief Gdansk via GenBaza",
+     "url": "https://genbaza.pl/metryki/6fjnxx3jgz/ap-gdansk-10/karsin-2018/0044-1890-sl/4"
+    }
+   ]
+  },
+  {
+   "id": "k62",
+   "voornamen": "Johann",
+   "achternaam": "Althaus",
+   "geslacht": "m",
+   "beroep": "Arbeider",
+   "notitie": "Vader van Henriette. De huwelijksakte van zijn dochter uit 1890 noemt hem de arbeider Johann Althaus, wonend te Dombrowo. Daarmee is het vermoeden bevestigd dat de Johann Just Althaus die in 1903 in Wielle overleed, 73 jaar oud, haar vader was.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijksakte Emil Carl Müller en Henriette Marie Mathilde Althaus, Standesamt Karsin 15 januari 1890, akte 2; scan van het Staatsarchief Gdansk via GenBaza",
+     "url": "https://genbaza.pl/metryki/6fjnxx3jgz/ap-gdansk-10/karsin-2018/0044-1890-sl/4"
+    }
+   ]
+  },
+  {
+   "id": "k63",
+   "voornamen": "Albertine",
+   "achternaam": "Schmidt",
+   "geslacht": "v",
+   "notitie": "Moeder van Henriette. De huwelijksakte van haar dochter uit 1890 noemt haar Albertine geborene Schmidt, wonend te Dombrowo. Daarmee is het vermoeden bevestigd dat de Albertine Althaus-Schmidt die in 1901 in Wielle overleed, 71 jaar oud, haar moeder was.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijksakte Emil Carl Müller en Henriette Marie Mathilde Althaus, Standesamt Karsin 15 januari 1890, akte 2; scan van het Staatsarchief Gdansk via GenBaza",
+     "url": "https://genbaza.pl/metryki/6fjnxx3jgz/ap-gdansk-10/karsin-2018/0044-1890-sl/4"
     }
    ]
   },
