@@ -1,7 +1,7 @@
 // Openbare gegevens: alleen mensen die zijn overleden of ruim 100 jaar geleden zijn geboren.
 // De rest staat hier als "afgeschermd". Hun namen komen uit het privébestand, dat nooit in deze repo hoort.
 window.STAMBOOM = {
- "uitgave": "2026-12-29 15:16",
+ "uitgave": "2026-12-29 15:18",
  "start": "k1",
  "personen": [
   {
@@ -641,7 +641,7 @@ window.STAMBOOM = {
      "plaats": "Den Haag"
     }
    ],
-   "notitie": "Werd maar 27 jaar. De index van de overlijdensakte noemt zijn ouders en vrouw niet, maar naam, leeftijd en plaats passen.",
+   "notitie": "Werd maar 27 jaar. De index van de overlijdensakte noemt zijn ouders en vrouw niet, maar naam, leeftijd en plaats passen.\n\nJos vertelt dat de Vogels uit de richting van Scheveningen kwamen. Dat is te toetsen: zijn vader Hendrik Leendert Willem Vogel was stoker, en de akten van dat gezin moeten laten zien of zij uit Scheveningen of uit Den Haag zelf kwamen. Scheveningen was tot 1923 geen aparte gemeente maar hoorde bij Den Haag, dus in de burgerlijke stand staat alles onder s-Gravenhage; alleen de adressen en de kerkelijke registers maken het onderscheid.",
    "bronnen": [
     {
      "soort": "akte",
@@ -657,6 +657,10 @@ window.STAMBOOM = {
      "soort": "akte",
      "tekst": "Overlijden Den Haag 1901, akte 2517",
      "url": "https://www.openarchieven.nl/hga:0CF831FC-1DFA-48F2-911A-61AFDA5C8343"
+    },
+    {
+     "soort": "familie",
+     "tekst": "Verteld door Jos Zuijdervliet, 29 december 2026"
     }
    ]
   },
@@ -2722,7 +2726,7 @@ window.STAMBOOM = {
      "plaats": "Pijnacker"
     }
    ],
-   "notitie": "Opa van Joris. Volgens de familie woonde het gezin in Poeldijk. Zijn geboortedatum en daarmee de aansluiting op deze lijn zijn in december 2026 door de familie bevestigd. Zijn trouwdatum en overlijdensdatum komen uit een stamboom van de familie. De akten zijn nog niet gezien, en de plaats van overlijden is nog niet bekend.\n\nEr is een oude foto op een ijzeren plaatje (een ferrotypie) van opa Toon als jongetje, voorop de fiets. De man achter hem is waarschijnlijk zijn vader Kees, maar dat is niet zeker.\n\nJos vertelt zijn oorlogsverhaal. Toon werd in 1939 gemobiliseerd omdat er oorlogsdreiging was, en ingekwartierd in Pijnacker op de Oostlaan 33. Op dat adres woonde de familie Van den Bulk. Daar heeft hij dus Ko leren kennen, de vrouw met wie hij later trouwde. Na de Duitse inval werd hij gedemobiliseerd en later bij een razzia opgepakt. In de Loosduinse duinen, bij Kranenkamp, is hij uit de rij gevlucht; er is op hem geschoten en hij is ondergedoken. Daarna ging hij het verzet in, vooral in de wapensmokkel.\n\nEen deel daarvan is bevestigd buiten de familie om. In de database van de Documentatiegroep 40-45 staat een Anthonius Zuijdervliet, geboren 2 april 1917, onder het thema Verzet. De bron die daarbij staat is het Gedenkboek Verzetsherdenkingskruis. Dat kruis werd in 1980 ingesteld en ging naar mensen van wie het verzetswerk aantoonbaar was. De geboortedatum komt exact overeen en de naam is alleen anders gespeld, Anthonius in plaats van Antonius. Daarmee is zijn verzetswerk dus officieel erkend geweest, nog bij zijn leven.",
+   "notitie": "Opa van Joris. Volgens de familie woonde het gezin in Poeldijk. Zijn geboortedatum en daarmee de aansluiting op deze lijn zijn in december 2026 door de familie bevestigd. Zijn trouwdatum en overlijdensdatum komen uit een stamboom van de familie. De akten zijn nog niet gezien, en de plaats van overlijden is nog niet bekend.\n\nEr is een oude foto op een ijzeren plaatje (een ferrotypie) van opa Toon als jongetje, voorop de fiets. De man achter hem is waarschijnlijk zijn vader Kees, maar dat is niet zeker.\n\nJos vertelt zijn oorlogsverhaal. Toon werd in 1939 gemobiliseerd omdat er oorlogsdreiging was, en ingekwartierd in Pijnacker op de Oostlaan 33. Op dat adres woonde de familie Van den Bulk. Daar heeft hij dus Ko leren kennen, de vrouw met wie hij later trouwde. Na de Duitse inval werd hij gedemobiliseerd en later bij een razzia opgepakt. In de Loosduinse duinen, bij Kranenkamp, is hij uit de rij gevlucht; er is op hem geschoten en hij is ondergedoken. Daarna ging hij het verzet in, vooral in de wapensmokkel. Dat deed hij met fruitkisten uit het Westland waarin een dubbele bodem was gemaakt; daaronder gingen de wapens. Een kar met Westlands fruit was het gewoonste gezicht van de wereld, en zo is hij diverse controleposten doorgekomen. Zijn eigen woorden daarover, zoals Jos ze doorvertelt: als ze me gezien hadden, hadden ze me doodgeschoten.\n\nEen deel daarvan is bevestigd buiten de familie om. In de database van de Documentatiegroep 40-45 staat een Anthonius Zuijdervliet, geboren 2 april 1917, onder het thema Verzet. De bron die daarbij staat is het Gedenkboek Verzetsherdenkingskruis. Dat kruis werd in 1980 ingesteld en ging naar mensen van wie het verzetswerk aantoonbaar was. De geboortedatum komt exact overeen en de naam is alleen anders gespeld, Anthonius in plaats van Antonius. Daarmee is zijn verzetswerk dus officieel erkend geweest, nog bij zijn leven.",
    "bronnen": [
     {
      "soort": "akte",
