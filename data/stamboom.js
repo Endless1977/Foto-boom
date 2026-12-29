@@ -1,7 +1,7 @@
 // Openbare gegevens: alleen mensen die zijn overleden of ruim 100 jaar geleden zijn geboren.
 // De rest staat hier als "afgeschermd". Hun namen komen uit het privébestand, dat nooit in deze repo hoort.
 window.STAMBOOM = {
- "uitgave": "2026-12-29 15:13",
+ "uitgave": "2026-12-29 15:16",
  "start": "k1",
  "personen": [
   {
@@ -2722,7 +2722,7 @@ window.STAMBOOM = {
      "plaats": "Pijnacker"
     }
    ],
-   "notitie": "Opa van Joris. Volgens de familie woonde het gezin in Poeldijk. Zijn geboortedatum en daarmee de aansluiting op deze lijn zijn in december 2026 door de familie bevestigd. Zijn trouwdatum en overlijdensdatum komen uit een stamboom van de familie. De akten zijn nog niet gezien, en de plaats van overlijden is nog niet bekend.\n\nEr is een oude foto op een ijzeren plaatje (een ferrotypie) van opa Toon als jongetje, voorop de fiets. De man achter hem is waarschijnlijk zijn vader Kees, maar dat is niet zeker.",
+   "notitie": "Opa van Joris. Volgens de familie woonde het gezin in Poeldijk. Zijn geboortedatum en daarmee de aansluiting op deze lijn zijn in december 2026 door de familie bevestigd. Zijn trouwdatum en overlijdensdatum komen uit een stamboom van de familie. De akten zijn nog niet gezien, en de plaats van overlijden is nog niet bekend.\n\nEr is een oude foto op een ijzeren plaatje (een ferrotypie) van opa Toon als jongetje, voorop de fiets. De man achter hem is waarschijnlijk zijn vader Kees, maar dat is niet zeker.\n\nJos vertelt zijn oorlogsverhaal. Toon werd in 1939 gemobiliseerd omdat er oorlogsdreiging was, en ingekwartierd in Pijnacker op de Oostlaan 33. Op dat adres woonde de familie Van den Bulk. Daar heeft hij dus Ko leren kennen, de vrouw met wie hij later trouwde. Na de Duitse inval werd hij gedemobiliseerd en later bij een razzia opgepakt. In de Loosduinse duinen, bij Kranenkamp, is hij uit de rij gevlucht; er is op hem geschoten en hij is ondergedoken. Daarna ging hij het verzet in, vooral in de wapensmokkel.\n\nEen deel daarvan is bevestigd buiten de familie om. In de database van de Documentatiegroep 40-45 staat een Anthonius Zuijdervliet, geboren 2 april 1917, onder het thema Verzet. De bron die daarbij staat is het Gedenkboek Verzetsherdenkingskruis. Dat kruis werd in 1980 ingesteld en ging naar mensen van wie het verzetswerk aantoonbaar was. De geboortedatum komt exact overeen en de naam is alleen anders gespeld, Anthonius in plaats van Antonius. Daarmee is zijn verzetswerk dus officieel erkend geweest, nog bij zijn leven.",
    "bronnen": [
     {
      "soort": "akte",
@@ -2745,6 +2745,15 @@ window.STAMBOOM = {
     {
      "soort": "familie",
      "tekst": "Prentjes van Valesca, 22 december 2026"
+    },
+    {
+     "soort": "familie",
+     "tekst": "Verteld door Jos Zuijdervliet, 29 december 2026"
+    },
+    {
+     "soort": "naslag",
+     "tekst": "Anthonius Zuijdervliet, geboren 2 april 1917, in de database van de Documentatiegroep 40-45, met als bron het Gedenkboek Verzetsherdenkingskruis",
+     "url": "https://www.oorlogsbronnen.nl/tijdlijn/e2044e11-3654-4ddb-9933-99b8c7263017"
     }
    ],
    "ovl": "10-06-1986"
@@ -2759,7 +2768,7 @@ window.STAMBOOM = {
    "gebplaats": "Berkel en Rodenrijs",
    "ovl": "25-03-2016",
    "ovlplaats": "Venlo",
-   "notitie": "Oma van Joris. Haar geboorteakte staat nog niet in Open Archieven. Volgens het Gemeentearchief Venlo staat er een foto op haar bidprentje.\n\nOver de sterfdatum is er twijfel: de index van het Gemeentearchief Venlo geeft 25 maart 2016, maar op het gedachtenisprentje zelf staat 26 maart 2016. Het afscheid was op 31 maart 2016 in 't Raodhoes in Venlo-Blerick, daarna is zij in stilte gecremeerd. Op het prentje heet zij Co Zuijdervliet-van den Bulk, echtgenote van Toon Zuijdervliet.\n\nHaar ouders zijn nog niet bewezen. Wat hier achter haar staat, is een vermoeden. In 1922 woonden er in Berkel veel gezinnen Van den Bulk. Eén echtpaar past goed bij haar namen: Jacobus Cornelis van den Bulk en Maria Bes. Zij trouwden daar op 4 juli 1919, kregen in oktober 1920 een zoon, en de moeder van Maria heette Jacoba. In de familie wordt verteld dat haar moeder waarschijnlijk Maria heette. Dat zijn aanwijzingen en geen bewijs. Haar geboorteakte uit 1922 kan het uitwijzen.\n\nDe proefdruk van haar gedachtenisprentje noemt 26 maart 2016 als dag van overlijden, het Venlose archief 25 maart. Op 31 maart 2016 nam de familie afscheid in Venlo-Blerick.",
+   "notitie": "Oma van Joris. Haar geboorteakte staat nog niet in Open Archieven. Volgens het Gemeentearchief Venlo staat er een foto op haar bidprentje.\n\nOver de sterfdatum is er twijfel: de index van het Gemeentearchief Venlo geeft 25 maart 2016, maar op het gedachtenisprentje zelf staat 26 maart 2016. Het afscheid was op 31 maart 2016 in 't Raodhoes in Venlo-Blerick, daarna is zij in stilte gecremeerd. Op het prentje heet zij Co Zuijdervliet-van den Bulk, echtgenote van Toon Zuijdervliet.\n\nHaar ouders zijn nog niet bewezen. Wat hier achter haar staat, is een vermoeden. In 1922 woonden er in Berkel veel gezinnen Van den Bulk. Eén echtpaar past goed bij haar namen: Jacobus Cornelis van den Bulk en Maria Bes. Zij trouwden daar op 4 juli 1919, kregen in oktober 1920 een zoon, en de moeder van Maria heette Jacoba. In de familie wordt verteld dat haar moeder waarschijnlijk Maria heette. Dat zijn aanwijzingen en geen bewijs. Haar geboorteakte uit 1922 kan het uitwijzen.\n\nDe proefdruk van haar gedachtenisprentje noemt 26 maart 2016 als dag van overlijden, het Venlose archief 25 maart. Op 31 maart 2016 nam de familie afscheid in Venlo-Blerick.\n\nToon werd in 1939 ingekwartierd op de Oostlaan 33 in Pijnacker, bij de familie Van den Bulk. Zo hebben zij elkaar leren kennen. Dat past bij wat Jos verder vertelde: haar vader Jacobus van den Bulk is rond 1980 in Pijnacker overleden.",
    "bronnen": [
     {
      "soort": "familie",
@@ -2778,6 +2787,10 @@ window.STAMBOOM = {
     {
      "soort": "stamboom",
      "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
+    },
+    {
+     "soort": "familie",
+     "tekst": "Verteld door Jos Zuijdervliet, 29 december 2026"
     }
    ],
    "ouderTwijfel": true,
