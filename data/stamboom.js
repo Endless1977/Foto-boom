@@ -1,7 +1,7 @@
 // Openbare gegevens: alleen mensen die zijn overleden of ruim 100 jaar geleden zijn geboren.
 // De rest staat hier als "afgeschermd". Hun namen komen uit het privébestand, dat nooit in deze repo hoort.
 window.STAMBOOM = {
- "uitgave": "2026-12-29 14:39",
+ "uitgave": "2026-12-29 15:13",
  "start": "k1",
  "personen": [
   {
@@ -3026,7 +3026,7 @@ window.STAMBOOM = {
      "plaats": "Naaldwijk"
     }
    ],
-   "notitie": "Mama vond deze trouwakte in 2025. Zijn naam staat er als Zuijdervlied.",
+   "notitie": "Mama vond deze trouwakte in 2025. Zijn naam staat er als Zuijdervlied.\n\nHij was schipper, net als zijn vader Nikolaas de turfschipper. Jos vertelt dat verhaal nog steeds, met de Nieuwkoopse Plassen erbij.",
    "bronnen": [
     {
      "soort": "akte",
@@ -3042,6 +3042,10 @@ window.STAMBOOM = {
      "soort": "akte",
      "tekst": "Overlijden Monster 01-04-1879, akte 31",
      "url": "https://www.openarchieven.nl/haw:11c6bdef-fe0f-4864-82b4-01b32c76ea72"
+    },
+    {
+     "soort": "familie",
+     "tekst": "Verteld door Jos Zuijdervliet, 29 december 2026"
     }
    ]
   },
@@ -3242,7 +3246,7 @@ window.STAMBOOM = {
      "plaats": "Nieuwkoop en Noorden"
     }
    ],
-   "notitie": "Heet in de akten Klaas, Claas en Nikolaas. In 1811 woonde hij als schipper in Nieuwkoop.\n\nEen stamboom van de familie geeft als geboorte 28 oktober 1780 in Aarlanderveen, en als huwelijk 3 februari 1806 in Nieuwkoop en Noorden. De akten noemen Nieuwkoop als geboorteplaats.",
+   "notitie": "Heet in de akten Klaas, Claas en Nikolaas. In 1811 woonde hij als schipper in Nieuwkoop.\n\nEen stamboom van de familie geeft als geboorte 28 oktober 1780 in Aarlanderveen, en als huwelijk 3 februari 1806 in Nieuwkoop en Noorden. De akten noemen Nieuwkoop als geboorteplaats.\n\nJos vertelt het verhaal van Klaas Zuijdervliet de turfschipper, en over de Nieuwkoopse Plassen. Dat verhaal klopt met de akten: deze Nikolaas heet in de akten ook Klaas en Claas, hij staat te boek als schipper en turfschipper, en in 1811 woonde hij als schipper in Nieuwkoop. De Nieuwkoopse Plassen zijn ontstaan door het uitvenen van het veen, dus turf is precies waar die streek om draaide. Zijn zoon Cornelis was ook schipper, dus het vak ging over van vader op zoon. Dit is een van de weinige plekken waar een familieverhaal en een akte elkaar woordelijk dekken.",
    "bronnen": [
     {
      "soort": "akte",
@@ -3262,6 +3266,10 @@ window.STAMBOOM = {
     {
      "soort": "stamboom",
      "tekst": "Voorouders van Kees Zuijdervliet (PDF), via nicht en neef in de familie, december 2026"
+    },
+    {
+     "soort": "familie",
+     "tekst": "Verteld door Jos Zuijdervliet, 29 december 2026"
     }
    ]
   },
